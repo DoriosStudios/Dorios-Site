@@ -101,6 +101,13 @@ jobs:
         run: |
           test -f website/build/index.html
           test -f website/build/CNAME
+          du -sh website/build
+          oversized_files="$(find website/build -type f -size +104857600c -printf '%s bytes  %p\n')"
+          if [[ -n "$oversized_files" ]]; then
+            echo "::error::The gh-pages branch cannot accept files larger than 100 MiB."
+            printf '%s\n' "$oversized_files"
+            exit 1
+          fi
 
       - name: Upload website artifact
         uses: actions/upload-artifact@v4

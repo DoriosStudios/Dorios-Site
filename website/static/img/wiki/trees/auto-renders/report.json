@@ -1,0 +1,408 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 36,
+    "reused": 0,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "bountiful_trees:coal_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_coal_leaves-cef56c0e0673-32ad0d5cdfb9fe08739d2c79.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:coal_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_coal_log-b959e9e17070-0950389593be1a3cd0e60eac.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:coal_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_coal_sapling-e8552333835a-75a3824cde5f3ba260d3c959.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:copper_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_copper_leaves-b8efeed3b215-8ccc4d7fafd442f92575be02.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:copper_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_copper_log-e84f9b76d999-25a2ae0157d13fa2fcab9e94.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:copper_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_copper_sapling-9f928a8e03d4-e43baa6f4846b9d8a877272f.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:diamond_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_diamond_leaves-7b4878cf47b2-10736e7ad3ac9d89a790e4ce.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:diamond_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_diamond_log-004a2e2a7ba6-20d766fe95e054d47147956e.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:diamond_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_diamond_sapling-3e7af151f173-ab45f3d8c350e2ecf7574708.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:emerald_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_emerald_leaves-9fb5fedb53be-1f6c935a16f0312926f864ba.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:emerald_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_emerald_log-43a265a46a92-5363a48c5099f762ab7f8e22.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:emerald_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_emerald_sapling-2c887f2f94a0-3634460cc836037f864b70eb.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:energized_iron_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_energized_iron_leaves-1a262b33800d-920a346d66935d7c51b6a778.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:energized_iron_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_energized_iron_log-4bf8f7cd673a-8215f5429bd98a8765e4b2ac.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:energized_iron_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_energized_iron_sapling-5d8f1f3b867d-2e440fa9d4a37ec2199cead2.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:gold_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_gold_leaves-871fef1fcf90-1ccda0d4fa4b483fee1b1b92.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:gold_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_gold_log-f71d6ee17172-3ab851ee2f32989df4673ed6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:gold_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_gold_sapling-79a6e1e963c1-2d9503e8a43c52473a94a5a5.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:iron_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_iron_leaves-7b671cda2392-fccafb990db13a52a54f0cb7.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:iron_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_iron_log-d04516856240-8675883b1c797dc1e221a548.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:iron_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_iron_sapling-8fbdc25b0db8-dcbe2184d266df090ded5162.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:lapis_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_lapis_leaves-0619a7f1ce87-e620350b833adf1bc7c91705.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:lapis_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_lapis_log-7bc1a2338952-bed9c34751466736b8de6dff.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:lapis_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_lapis_sapling-ee76b614a858-10369c00f0e7726e52b159e8.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:netherite_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_netherite_leaves-36d2823616fc-c50399180c820fa18065dff1.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:netherite_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_netherite_log-d0d378cae77e-7caae212aa2bd43dd221f468.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:netherite_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_netherite_sapling-1fd3ef7e6973-31feced749c123c90b131af9.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:quartz_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_quartz_leaves-9a88e476ec77-863de6b03ec9fbfbe6cc0967.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:quartz_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_quartz_log-8708b87d423e-287f24e759a5a222214f8ff3.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:quartz_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_quartz_sapling-15fcfb69252d-bf578932518df4f4266e1f71.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:redstone_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_redstone_leaves-d748e90df7d6-3a7f504e1e451da09b3acf7d.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:redstone_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_redstone_log-c9fcec62c3a8-8e4cde01fb3a396f22f785fd.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:redstone_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_redstone_sapling-89d09787377c-069921bdf07786ad7a2ded22.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "bountiful_trees:steel_leaves",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_steel_leaves-12c642b4ea19-dd50975c535bc7620febb589.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "bountiful_trees:steel_log",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_steel_log-949e50a3bd48-f0bf74aed36280699a11065b.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "bountiful_trees:steel_sapling",
+      "status": "generated",
+      "path": "auto-renders/bountiful_trees_steel_sapling-0a54b6c2456d-77386b2bc220c508da9e386c.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    }
+  ],
+  "resourceIssues": []
+}

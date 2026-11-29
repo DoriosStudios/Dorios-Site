@@ -122,11 +122,12 @@ const config = {
         indexPages: true,
         language: ['en', 'pt', 'es'],
         docsRouteBasePath: ['docs', 'documentation'],
-        // These routes are retained for direct links, but duplicate the
-        // generated wiki and must not outrank its current entries in search.
+        // Index canonical entries once. The secondary tabs remain available
+        // from each entry and have their own direct links.
         ignoreFiles: [
           /^docs\/utilitycraft\/wiki(?:\/|$)/i,
           /^docs\/ascendant_technology\/wiki(?:\/|$)/i,
+          /^wiki\/[^/]+\/(?:items|blocks|machines|generators)\/[^/]+\/(?:specs|recipes|drops|uses|related|notes|locations|modifiers|sieving)$/i,
         ],
       },
     ],
