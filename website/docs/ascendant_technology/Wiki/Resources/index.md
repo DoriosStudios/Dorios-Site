@@ -19,7 +19,7 @@ sidebar_label: Resources
 ## Browse the resource wiki
 
 ### [Ores](./Ores/)
-Material lines such as **Titanium**, **Aetherium**, and the planned **Tungsten** branch, with notes on mining, refinement, and major crafting roles.
+Material lines such as **Titanium**, **Aetherium**, and **Tungsten**, with notes on mining, refinement, and major crafting roles.
 
 ### [Fluids](./Fluids/)
 Factory liquids such as **Cryofluid**, **Liquified Aetherium**, **Dark Matter**, and **Steam**, each with its own production chain and machine role.
@@ -31,4 +31,4 @@ Factory liquids such as **Cryofluid**, **Liquified Aetherium**, **Dark Matter**,
 - how each resource is obtained
 - what machines or crafting branches it supports
 - which forms matter most in progression
-- availability warnings for content that is planned but not playable yet
+- [versioned ore generation and sieve inputs](/wiki/mining/)

@@ -2,6 +2,8 @@ import manifest from './manifest.json';
 import {createGeneratedProject} from '../createGeneratedProject';
 import dependency0 from '../utilitycraft';
 import documentationProfiles from './documentationProfiles.generated.json';
+import {itemGuideProfiles} from '../../../i18n/wikiItemGuides';
+import {digitalStorageBlockProfiles} from '../../../i18n/wikiDigitalStorageBlocks';
 
 const panelDescriptions = {
   'utilitycraft:wireless_panel_off': 'Use the panel on an online Storage Center to pair it. The linked panel opens the network inventory while its Storage Center is online.',
@@ -11,8 +13,13 @@ const panelDescriptions = {
   'utilitycraft:storage_filler': 'Internal interface item that fills unused storage menu slots.',
 };
 
+const guides = itemGuideProfiles('digital-storage');
 const itemProfiles = Object.fromEntries(Object.entries(documentationProfiles.items).map(([id, profile]) =>
-  [id, panelDescriptions[id] ? {...profile, description: panelDescriptions[id]} : profile]));
+  [id, {
+    ...profile,
+    ...(panelDescriptions[id] ? {description: panelDescriptions[id]} : {}),
+    documentation: {...profile.documentation, ...guides[id]?.documentation},
+  }]));
 
 const project = createGeneratedProject({
   manifest,
@@ -21,13 +28,16 @@ const project = createGeneratedProject({
   repository: "https://github.com/DoriosStudios/UtilityCraft-Digital-Storage",
   dependencyProjects: [dependency0],
   itemProfiles,
+  blockProfiles: digitalStorageBlockProfiles,
+  machineProfiles: Object.fromEntries(Object.entries(digitalStorageBlockProfiles).map(([id, profile]) =>
+    [id, {...profile, howItWorks: []}])),
   machineFilter: (block) => block.componentKeys?.includes('tag:dorios:machine'),
   overview: {
     eyebrow: 'Storage networks',
     description: 'Build a network around a Storage Center, install storage cells, and access its inventory from terminals or linked wireless panels.',
     stepsTitle: 'Set up a storage network',
     steps: [
-      {title: 'Install storage cells', copy: 'Use Storage Cells to add capacity to the network. The Storage Cell page lists each tier and its recipe.'},
+      {title: 'Install storage cells', copy: 'Use Storage Cells to add capacity to the network. The item catalog lists each cell with its own capacity and recipe.'},
       {title: 'Access the network', copy: 'Open the network inventory at a Storage Terminal or pair a wireless panel with an online Storage Center.'},
       {title: 'Automate item transfer', copy: 'Use importers and exporters to move items between the network and other inventories.'},
     ],

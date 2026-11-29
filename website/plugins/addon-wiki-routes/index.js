@@ -3,16 +3,21 @@ const {pathToFileURL} = require('node:url');
 const {normalizeUrl} = require('@docusaurus/utils');
 const {registerRoutes} = require('./route-data');
 const {sectionsForEntry, detailSectionPath} = require('../../src/wiki/detailSections');
+const {addonWikiRouteParams, atelierRouteParams} = require('../../src/wiki/routeParams');
 
 module.exports = function doriosGeneratedRoutesPlugin(context) {
   return {
     name: 'dorios-generated-routes',
     async contentLoaded({actions}) {
       const routes = [];
-      const addLocalizedRoute = (route) => routes.push({
-        ...route,
-        path: normalizeUrl([context.siteConfig.baseUrl, route.path]),
-      });
+      const addLocalizedRoute = (route, readParams) => {
+        const pathname = normalizeUrl([context.siteConfig.baseUrl, route.path]);
+        const {props, ...options} = route;
+        // Static entry URLs already contain their parameters. Keep a separate
+        // data module only when the URL cannot reproduce the original props.
+        const fromPath = readParams && JSON.stringify(readParams(pathname)) === JSON.stringify(props);
+        routes.push({...options, path: pathname, ...(!fromPath && props && {props})});
+      };
       const projectRoot = path.join(__dirname, '..', '..', 'src', 'wiki', 'projects');
       const {publicEntityEntries} = await import(pathToFileURL(path.join(projectRoot, '../entityVisual.mjs')).href);
       const genericProjectIds = require(path.join(projectRoot, 'generatedProjects.json'));
@@ -20,13 +25,13 @@ module.exports = function doriosGeneratedRoutesPlugin(context) {
       const projectCatalog = require(path.join(__dirname, '..', '..', 'src', 'data', 'projectCatalog.json'));
       const atelier = require('../../src/data/atelierWiki.json');
       const atelierComponent = path.join(__dirname, '../../src/components/AtelierWiki/index.js');
-      addLocalizedRoute({path:'/wiki/atelier',component:atelierComponent,exact:true,props:{}});
+      addLocalizedRoute({path:'/wiki/atelier',component:atelierComponent,exact:true});
       atelier.materials.forEach(material => addLocalizedRoute({path:`/wiki/atelier/materials/${material.id}`,
-        component:atelierComponent,exact:true,props:{materialId:material.id}}));
+        component:atelierComponent,exact:true,props:{materialId:material.id}}, atelierRouteParams));
       atelier.records.forEach(record => {
         const blockId = atelier.ids[record[0]];
         addLocalizedRoute({path:`/wiki/atelier/blocks/${blockId.replace(':','/')}`,
-          component:atelierComponent,exact:true,props:{blockId}});
+          component:atelierComponent,exact:true,props:{blockId}}, atelierRouteParams);
       });
       const containers = require('../../src/data/betterContainersWiki.json').records;
       const containerWiki = path.join(__dirname, '../../src/components/BetterContainersWiki/index.js');
@@ -70,7 +75,7 @@ module.exports = function doriosGeneratedRoutesPlugin(context) {
             exact: true,
             priority: 20,
             props: {projectId, entryType, slug, detailSection},
-          })));
+          }, addonWikiRouteParams)));
         });
       };
       const addSectionRoutes = (projectId, sections) => {

@@ -1,0 +1,70 @@
+const copy = {
+  en: {
+    title: 'Where to mine?', lead: 'Find the Y levels for ores from UtilityCraft, Heavy Machinery and Ascendant Technology, plus ways to get the materials by sieving.',
+    search: 'Search ores', placeholder: 'Titanium, tin…', addon: 'Add-on', allAddons: 'All add-ons', dimension: 'Dimension',
+    allDimensions: 'All dimensions', unknownDimension: 'No verified Y range', reference: 'Mining reference',
+    chart: 'Ore distribution by height', axis: 'Expected attempts per 100 chunks at each Y level', series: 'Ore series',
+    selectAll: 'Select all', total: 'Total', logarithmic: 'Logarithmic scale', inspectHeight: 'Inspect height',
+    tungstenTerrain: 'Overworld tungsten targets deepslate at Y 48–60, above its normal range in vanilla terrain. Try the Nether or the sieve in a standard world.',
+    rangeNote: 'Each rule contributes its attempts multiplied by its chance and spread evenly across its configured Y range. These are starting positions. The terrain and the feature determine which blocks actually generate.',
+    dense: 'Dense deposit', details: 'Generation details', ores: 'Ores',
+    ore: 'Ore', height: 'Y range', tool: 'Pickaxe tier', alternative: 'Sieve inputs', unknown: 'No verified range',
+    empty: 'No ores match these filters.', clear: 'Clear filters', count: '{count} ores shown', oneOre: '1 ore shown',
+    oneAttempt: '1 attempt per chunk when the rule runs',
+    attempts: '{count} attempts per chunk when the rule runs', scatter: 'Rule chance {chance}', vein: 'Vein size up to {size}',
+    sieve: 'Tier {tier}+ · {chance} base chance', requires: 'Requires {pack}',
+    sieveNote: 'Sieve chances refer to materials such as chunks or shards. Mesh modifiers can change the result.',
+    versions: 'Versions and sources', versionNote: 'Tool tiers come from the block settings. The listed UtilityCraft and Heavy Machinery packs contain no world generation rules for their ores, so their rows show the sieve routes.',
+    stone: 'Stone', iron: 'Iron', diamond: 'Diamond', gravel: 'Gravel', deepslate: 'Crushed Cobbled Deepslate',
+    endStone: 'Crushed End Stone', netherrack: 'Crushed Netherrack',
+  },
+  'pt-BR': {
+    title: 'Onde minerar?', lead: 'Consulte a altura dos minérios de UtilityCraft, Heavy Machinery e Ascendant Technology e veja quais materiais você pode obter na peneira.',
+    search: 'Buscar minério', placeholder: 'Titânio, estanho…', addon: 'Addon', allAddons: 'Todos os addons', dimension: 'Dimensão',
+    allDimensions: 'Todas as dimensões', unknownDimension: 'Sem faixa de Y confirmada', reference: 'Referência de mineração',
+    chart: 'Distribuição por altura', axis: 'Tentativas esperadas a cada 100 chunks, por nível Y', series: 'Séries de minérios',
+    selectAll: 'Selecionar tudo', total: 'Total', logarithmic: 'Escala logarítmica', inspectHeight: 'Consultar altura',
+    tungstenTerrain: 'O tungstênio da Superfície tenta substituir ardósia entre Y 48 e 60, acima da faixa normal desse bloco. Em terreno vanilla, procure no Nether ou use a peneira.',
+    rangeNote: 'Cada regra distribui suas tentativas, ponderadas pela chance de execução, ao longo da faixa de Y configurada. São posições iniciais. O terreno e a estrutura do veio determinam quais blocos de fato aparecem.',
+    dense: 'Depósito denso', details: 'Detalhes de geração', ores: 'Minérios',
+    ore: 'Minério', height: 'Faixa de Y', tool: 'Nível da picareta', alternative: 'Materiais para peneirar', unknown: 'Sem faixa confirmada',
+    empty: 'Nenhum minério corresponde aos filtros.', clear: 'Limpar filtros', count: '{count} minérios exibidos', oneOre: '1 minério exibido',
+    oneAttempt: '1 tentativa por chunk quando a regra é executada',
+    attempts: '{count} tentativas por chunk quando a regra é executada', scatter: 'Chance da regra {chance}', vein: 'Veio de até {size} blocos',
+    sieve: 'Nível {tier}+ · {chance} de chance base', requires: 'Requer {pack}',
+    sieveNote: 'As chances da peneira se referem a materiais como pedaços ou fragmentos. Os modificadores da malha podem alterar o resultado.',
+    versions: 'Versões e fontes', versionNote: 'O nível da picareta vem da configuração do bloco. Os pacotes listados de UtilityCraft e Heavy Machinery não incluem regras de geração natural para esses minérios. As linhas correspondentes mostram como obter os materiais na peneira.',
+    stone: 'Pedra', iron: 'Ferro', diamond: 'Diamante', gravel: 'Cascalho', deepslate: 'Pedregulho de ardósia triturado',
+    endStone: 'Pedra do End triturada', netherrack: 'Netherrack triturada',
+  },
+  'es-MX': {
+    title: '¿Dónde minar?', lead: 'Consulta la altura de las menas de UtilityCraft, Heavy Machinery y Ascendant Technology y descubre qué materiales puedes obtener en el tamiz.',
+    search: 'Buscar mena', placeholder: 'Titanio, estaño…', addon: 'Complemento', allAddons: 'Todos los complementos', dimension: 'Dimensión',
+    allDimensions: 'Todas las dimensiones', unknownDimension: 'Sin rango de Y confirmado', reference: 'Referencia de minería',
+    chart: 'Distribución por altura', axis: 'Intentos esperados cada 100 chunks, por nivel Y', series: 'Series de menas',
+    selectAll: 'Seleccionar todo', total: 'Total', logarithmic: 'Escala logarítmica', inspectHeight: 'Consultar altura',
+    tungstenTerrain: 'El tungsteno de la Superficie intenta reemplazar pizarra profunda entre Y 48 y 60, por encima del rango normal de ese bloque. En terreno vanilla, busca en el Nether o usa el tamiz.',
+    rangeNote: 'Cada regla reparte sus intentos, ponderados por la probabilidad de ejecución, a lo largo de su rango de Y. Son posiciones iniciales. El terreno y la estructura de la veta determinan qué bloques aparecen.',
+    dense: 'Depósito denso', details: 'Detalles de generación', ores: 'Menas',
+    ore: 'Mena', height: 'Rango de Y', tool: 'Nivel del pico', alternative: 'Materiales para tamizar', unknown: 'Sin rango confirmado',
+    empty: 'Ninguna mena coincide con los filtros.', clear: 'Limpiar filtros', count: '{count} menas visibles', oneOre: '1 mena visible',
+    oneAttempt: '1 intento por chunk cuando se ejecuta la regla',
+    attempts: '{count} intentos por chunk cuando se ejecuta la regla', scatter: 'Probabilidad de la regla {chance}', vein: 'Veta de hasta {size} bloques',
+    sieve: 'Nivel {tier}+ · {chance} de probabilidad base', requires: 'Requiere {pack}',
+    sieveNote: 'Las probabilidades del tamiz corresponden a materiales como trozos o fragmentos. Los modificadores de la malla pueden cambiar el resultado.',
+    versions: 'Versiones y fuentes', versionNote: 'El nivel del pico se toma de la configuración del bloque. Los paquetes indicados de UtilityCraft y Heavy Machinery no incluyen reglas de generación natural para esas menas. Sus filas muestran cómo obtener los materiales con el tamiz.',
+    stone: 'Piedra', iron: 'Hierro', diamond: 'Diamante', gravel: 'Grava', deepslate: 'Pizarra rocosa triturada',
+    endStone: 'Piedra del End triturada', netherrack: 'Netherrack triturada',
+  },
+};
+
+export function miningCopy(locale) {
+  const text = copy[locale] ?? copy.en;
+  const nameIndex = locale === 'pt-BR' ? 1 : locale === 'es-MX' ? 2 : 0;
+  return {
+    t: (key, values = {}) => Object.entries(values).reduce(
+      (message, [name, value]) => message.replaceAll(`{${name}}`, String(value)), text[key],
+    ),
+    label: (labels) => labels[nameIndex],
+  };
+}

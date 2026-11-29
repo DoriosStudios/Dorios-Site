@@ -2,6 +2,7 @@ const assert = require('node:assert/strict');
 const {test} = require('node:test');
 const {registerRoutes} = require('./route-data');
 const plugin = require('./index');
+const {addonWikiRouteParams, atelierRouteParams} = require('../../src/wiki/routeParams');
 const {detailSectionPath, legacyDetailSection, sectionsForEntry,navigationSectionsForEntry,navigationDetailSection} = require('../../src/wiki/detailSections');
 const leafRoutes = routes => routes.flatMap(route => route.routes ? leafRoutes(route.routes) : [route]);
 
@@ -64,17 +65,27 @@ test('sectors have distinct static paths and migrate old hashes explicitly', () 
   assert.ok(sectionsForEntry('machines').includes('recipes'));
 });
 
-test('the actual project catalogs generate direct sector pages using short internal modules', async () => {
+test('the actual project catalogs generate direct sector pages without per-entry data modules', async () => {
   const recorded = recorder();
   await plugin({siteConfig: {baseUrl: '/pt-BR/'}}).contentLoaded({actions: recorded.actions});
   const leaves = leafRoutes(recorded.routes);
   const byPath = new Map(leaves.map((route) => [route.path.replace(/\/$/, ''), route]));
   assert.equal(byPath.size, leaves.length, 'public routes must be unique');
-  for (const pathname of ['/wiki/atelier','/wiki/atelier/materials/andesite','/wiki/atelier/blocks/dorios_atelier/chiseled_andesite']) assert.ok(byPath.has('/pt-BR'+pathname),pathname);
+  for (const [path, params] of [
+    ['/wiki/atelier', {}],
+    ['/wiki/atelier/materials/andesite', {materialId: 'andesite'}],
+    ['/wiki/atelier/blocks/dorios_atelier/chiseled_andesite', {blockId: 'dorios_atelier:chiseled_andesite'}],
+  ]) {
+    const route = byPath.get('/pt-BR' + path);
+    assert.ok(route, path);
+    assert.equal(route.modules?.routeData, undefined);
+    assert.deepEqual(atelierRouteParams(route.path), params);
+  }
   for (const section of ['specs', 'recipes', 'drops']) {
     const route = byPath.get(`/pt-BR/wiki/utilitycraft/machines/autosieve/${section}`);
     assert.ok(route, `missing Autosieve ${section} page`);
-    const props = recorded.data.get(route.modules.routeData.replace('/generated/', ''));
+    assert.equal(route.modules?.routeData, undefined);
+    const props = addonWikiRouteParams(route.path);
     assert.equal(props.detailSection, section);
     assert.equal(props.projectId, 'utilitycraft');
     assert.equal(props.slug, 'autosieve');
@@ -91,6 +102,11 @@ test('the actual project catalogs generate direct sector pages using short inter
     }
   }
   assert.ok(byPath.has('/pt-BR/wiki/utilitycraft/how-to-play/primitive-forge'));
+  for (const tier of ['', 'basic-', 'advanced-', 'expert-', 'ultimate-']) {
+    const cellPath = `/pt-BR/wiki/digital-storage/items/${tier}storage-cell`;
+    assert.ok(byPath.has(cellPath), cellPath);
+    assert.ok(byPath.has(`${cellPath}/recipes`), `${cellPath}/recipes`);
+  }
   for (const route of [
     '/wiki/ascendant-technology/machines/alchemical_station/specs',
     '/wiki/ascendant-technology/machines/steam_boiler/recipes',
@@ -101,5 +117,6 @@ test('the actual project catalogs generate direct sector pages using short inter
     '/wiki/heavy-machinery/items/stabilized_nuclear_matter/recipes',
   ]) assert.ok(byPath.has(`/pt-BR${route}`), `missing current project route: ${route}`);
   assert.ok(recorded.routes.every((route) => !route.path.includes('#')));
+  assert.ok(recorded.data.size < leaves.length / 10, 'most routes should reuse their path as data');
   console.log(`${leaves.length} public routes; ${recorded.data.size} short parameter modules`);
 });

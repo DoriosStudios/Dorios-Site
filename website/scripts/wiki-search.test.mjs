@@ -58,7 +58,7 @@ test('generated search indexes preserve localized names and direct links without
     const index = JSON.parse(JSON.stringify(buildGlobalWikiSearchIndex(locale)));
     assert.equal(searchWikiIndex(index, drawer)[0].href, basePath);
     assert.equal(searchWikiIndex(index, 'expert storage cell')[0].href,
-      '/wiki/digital-storage/items/storage-cell?variant=utilitycraft%3Aexpert_storage_cell');
+      '/wiki/digital-storage/items/expert-storage-cell');
     assert.ok(index.flatMap(project => project.entries)
       .every(entry => Object.keys(entry).every(key => ['name', 'type', 'href', 'title', 'familyHref', 'keys', 'category'].includes(key))));
   }

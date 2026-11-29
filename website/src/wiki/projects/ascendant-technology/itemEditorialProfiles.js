@@ -1,6 +1,9 @@
+import {itemGuideProfiles} from '../../../i18n/wikiItemGuides';
+
 const recipe = (station, result, input) => ({station, result, input});
 
 const itemEditorialProfiles = {
+  ...itemGuideProfiles('ascendant-technology'),
   'utilitycraft:enderling_tear': {
     documentation: {
       description: 'Enderling Tear has a 0.01% drop chance from Endermen and a 1% drop chance from compatible Enderling mobs. Enderman Essence also provides a source. Used to brew Soul Collector potions in the Alchemical Station.',

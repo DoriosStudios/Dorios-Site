@@ -644,7 +644,8 @@ def build_manifest(
     if config.get('identifierSlugs'):
         for entry in [*items, *blocks, *entities]:
             entry['slug'] = entry['id']
-    catalog_items, variant_groups = group_variants(items)
+    separate_bases = frozenset({"utilitycraft:storage_cell"}) if project_id == "digital-storage" else frozenset()
+    catalog_items, variant_groups = group_variants(items, separate_bases)
     pack_manifest = load(behavior_pack / 'manifest.json') if (behavior_pack / 'manifest.json').is_file() else {}
     version = '.'.join(map(str, pack_manifest.get('header', {}).get('version', []))) or None
     revision = subprocess.run(

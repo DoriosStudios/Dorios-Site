@@ -2749,6 +2749,11 @@
 }
 .machineTabPanel,
 .itemTabPanel { min-width: 0; }
+.entryOverviewDescription {
+	max-width: 68ch;
+	margin: 1rem 0 0;
+	line-height: 1.65;
+}
 .detailSectionNav {
 	display: flex;
 	flex-wrap: wrap;

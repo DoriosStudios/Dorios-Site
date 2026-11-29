@@ -40,7 +40,8 @@ function groupWikiRoutes(routes) {
 // repeating that hierarchy in a filename (which can exceed Windows path limits).
 async function registerRoutes(actions, routes) {
   const dataById = new Map();
-  const prepared = routes.map(({props = {}, ...route}) => {
+  const prepared = routes.map(({props, ...route}) => {
+    if (props === undefined) return {route};
     const data = JSON.stringify(props);
     const id = createHash('sha256').update(data).digest('hex').slice(0, 20);
     const existing = dataById.get(id);
@@ -58,7 +59,7 @@ async function registerRoutes(actions, routes) {
   // Enter the matching wiki project/section before checking its individual
   // pages. A flat list makes every static render scan thousands of unrelated
   // paths and exceeds React Router's compiled-path cache.
-  const registered = prepared.map(({route, id}) => ({
+  const registered = prepared.map(({route, id}) => id === undefined ? route : ({
     ...route,
     modules: {...route.modules, routeData: dataById.get(id).path},
   }));

@@ -1,0 +1,51 @@
+.axisLabel { color: var(--ds-muted); }
+.dimensions, .series {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .55rem .9rem;
+  margin-bottom: .9rem;
+}
+.dimensions { gap: .4rem; }
+.dimensions button {
+  min-height: 2.4rem;
+  padding: .35rem .75rem;
+  border: 1px solid var(--ds-border);
+  border-radius: .5rem;
+  background: var(--ds-bg);
+  color: var(--ds-text);
+  font: inherit;
+  cursor: pointer;
+}
+.dimensions button[aria-pressed="true"] {
+  background: var(--ds-surface-raised);
+  border-color: var(--ds-accent);
+  font-weight: 680;
+}
+.series label, .scale {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  font-size: .95rem;
+  cursor: pointer;
+}
+:is(.series, .scale, .readout) input { accent-color: var(--ds-accent); }
+.seriesLine { width: .9rem; height: 3px; border-radius: 3px; flex: none; }
+.plotFrame { width: 100%; min-width: 0; }
+.plot { display: block; width: 100%; height: auto; color: var(--ds-muted); cursor: crosshair; }
+.plot text { fill: currentColor; font-size: .78rem; font-variant-numeric: tabular-nums; }
+.plotGrid { stroke: var(--ds-border); }
+.plotLine { stroke-width: 2.2; fill: none; stroke-linejoin: round; }
+.crosshair { stroke: var(--ds-muted); stroke-dasharray: 4; }
+.readout {
+  margin: .35rem 0 .75rem;
+  padding: .65rem .8rem;
+  border-radius: .5rem;
+  background: var(--ds-bg);
+}
+.readout label { display: flex; align-items: center; flex-wrap: wrap; gap: .3rem .9rem; }
+.readout input { flex: 1 1 8rem; min-width: 6rem; }
+.readout ul { display: flex; flex-wrap: wrap; gap: .3rem 1rem; list-style: none; padding: 0; margin: .45rem 0 0; }
+.readout li > span { margin-right: .2rem; }
+.readout li strong { margin-left: .25rem; font-variant-numeric: tabular-nums; }
+.method { margin: .5rem 0 0; color: var(--ds-muted); }

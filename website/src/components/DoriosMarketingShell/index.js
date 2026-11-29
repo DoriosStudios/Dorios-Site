@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "@docusaurus/Link";
 import useBaseUrl from "@docusaurus/useBaseUrl";
+import useDocusaurusContext from "@docusaurus/useDocusaurusContext";
 import {useLocation} from '@docusaurus/router';
 import { useColorMode } from "@docusaurus/theme-common";
 import { IconBrandDiscord, IconMenu2, IconSearch, IconX } from "@tabler/icons-react";
@@ -30,7 +31,7 @@ function writeCookie(name, value) {
   document.cookie = `${encodeURIComponent(name)}=${encodeURIComponent(value)}; Max-Age=${THEME_COOKIE_MAX_AGE}; Path=/; SameSite=Lax`;
 }
 
-function navigationFor(project, t) {
+function navigationFor(project, t, newsEnabled) {
   return [
     { label: t("projects"), to: "/projects", key: "projects" },
     { label: t("wiki"), to: project?.routes.wiki ?? "/wiki", key: "wiki" },
@@ -39,6 +40,7 @@ function navigationFor(project, t) {
       to: "/documentation/dorios_core/",
       key: "documentation",
     },
+    newsEnabled && { label: t("news"), to: "/blog/", key: "blog" },
     { label: t("studio"), to: "/studio", key: "studio" },
     { label: t("support"), to: "/support", key: "support" },
   ].filter(Boolean);
@@ -125,7 +127,8 @@ function DoriosMark({ footer = false, active = false }) {
 
 export function DoriosHeader({ activePage, project, onSearch, onMenuOpen, searchOpen }) {
   const { t } = useSiteI18n();
-  const navigation = navigationFor(project, t);
+  const {siteConfig: {customFields}} = useDocusaurusContext();
+  const navigation = navigationFor(project, t, customFields.newsEnabled);
   const location = useLocation();
   const [menuOpen, setMenuOpen] = React.useState(false);
   const [globalSearchOpen, setGlobalSearchOpen] = React.useState(false);
@@ -214,6 +217,7 @@ export function DoriosHeader({ activePage, project, onSearch, onMenuOpen, search
 
 export function DoriosFooter() {
   const { t } = useSiteI18n();
+  const {siteConfig: {customFields}} = useDocusaurusContext();
   return (
     <footer className={styles.siteFooter}>
       <BrandLink className={styles.footerBrand} to="/" footer>
@@ -222,6 +226,7 @@ export function DoriosFooter() {
       <p>{t("footerTagline")}</p>
       <div className={styles.footerLinks}>
         <Link to="/projects">{t("projects")}</Link>
+        {customFields.newsEnabled && <Link to="/blog/">{t("news")}</Link>}
         <Link to="/studio">{t("studio")}</Link>
         <Link to="/support">{t("support")}</Link>
         <a

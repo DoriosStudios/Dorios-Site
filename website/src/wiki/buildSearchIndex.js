@@ -7,6 +7,22 @@ import {wikiProjects, getWikiProject} from './projects';
 import {wikiGuideEntries} from './guideSearch.mjs';
 import {createWikiSearchIndex} from './search.mjs';
 
+export function buildWikiCardSummaries() {
+  return Object.fromEntries(Object.values(wikiProjects).map(project => {
+    const imagePath = source => source && (source.startsWith('/') ? source : `${project.assetRoot}/${source}`);
+    return [project.id, {
+      cardImage: imagePath(project.overview?.cardImage),
+      fallbackImage: imagePath(project.fallbackImage),
+      metrics: {
+        items: project.items?.length,
+        blocks: project.blocks?.length,
+        recipes: (project.craftingRecipeDetails?.length ?? 0) + (project.processingRecipes?.length ?? 0),
+        machines: project.machines?.length,
+      },
+    }];
+  }));
+}
+
 export function buildGlobalWikiSearchIndex(locale) {
   const label = value => localizedLabel(value, locale);
   const copy = atelierCopy(locale);

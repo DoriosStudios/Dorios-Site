@@ -6,8 +6,10 @@ import DoriosMarketingShell from '../../components/DoriosMarketingShell';
 import {projectCardPalette} from '../../data/cardPalettes';
 import {listedProjects} from '../../data/projects';
 import {useSiteI18n} from '../../i18n/site';
+import {miningCopy} from '../../i18n/mining';
+import {miningRoute} from '../../wiki/miningReference.mjs';
 import {localizeProjects} from '../../i18n/projects';
-import {wikiProjects} from '../../wiki/projects';
+import wikiCardSummaries from '@generated/dorios-wiki-search-index/default/cards.json';
 import styles from './wikiHub.module.css';
 
 const wikis = listedProjects.filter((project) => project.routes.wiki);
@@ -21,13 +23,11 @@ function ArrowIcon() {
 }
 
 function cardImages(wiki) {
-  const project = wikiProjects[wiki.id];
-  const source = project?.overview?.cardImage;
-  const resolvedSource = source && (source.startsWith('/') ? source : `${project.assetRoot}/${source}`);
+  const summary = wikiCardSummaries[wiki.id];
   return [...new Set([
     wiki.media.icon,
-    resolvedSource,
-    project?.fallbackImage && (project.fallbackImage.startsWith('/') ? project.fallbackImage : `${project.assetRoot}/${project.fallbackImage}`),
+    summary?.cardImage,
+    summary?.fallbackImage,
     wiki.media.cover,
   ].filter(Boolean))];
 }
@@ -49,12 +49,12 @@ function WikiCardImage({wiki, eager}) {
 }
 
 function cardMetrics(wiki, t, formatNumber) {
-  const project = wikiProjects[wiki.id];
+  const metrics = wikiCardSummaries[wiki.id]?.metrics;
   const values = {
-    items: project?.items?.length ?? wiki.metrics?.items,
-    blocks: project?.blocks?.length ?? wiki.metrics?.blocks,
-    recipes: project ? (project.craftingRecipeDetails?.length ?? 0) + (project.processingRecipes?.length ?? 0) : wiki.metrics?.recipes,
-    machines: project?.machines?.length ?? wiki.metrics?.machines,
+    items: metrics?.items ?? wiki.metrics?.items,
+    blocks: metrics?.blocks ?? wiki.metrics?.blocks,
+    recipes: metrics?.recipes ?? wiki.metrics?.recipes,
+    machines: metrics?.machines ?? wiki.metrics?.machines,
   };
   return Object.entries(values)
     .filter(([, value]) => Number(value) > 0)
@@ -85,6 +85,7 @@ function WikiCard({wiki, index}) {
 
 export default function WikiHub() {
   const {t, locale} = useSiteI18n();
+  const {t: mining} = miningCopy(locale);
   const localizedWikis = React.useMemo(() => localizeProjects(wikis, locale), [locale]);
   const featuredWikis = localizedWikis
     .filter((project) => Number.isInteger(project.featuredRank))
@@ -99,6 +100,11 @@ export default function WikiHub() {
             <h1>{t('chooseProject')}</h1>
             <span>{t('wikiHubLead')}</span>
           </header>
+
+          <aside className={styles.referenceLink} aria-labelledby="wiki-mining-reference">
+            <h2 id="wiki-mining-reference"><Link to={miningRoute}>{mining('title')}</Link></h2>
+            <p>{mining('lead')}</p>
+          </aside>
 
           {featuredWikis.length > 0 && (
             <section className={styles.collection} aria-labelledby="core-wikis-title">

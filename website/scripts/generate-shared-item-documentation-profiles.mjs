@@ -131,7 +131,7 @@ function storageCellTiers(project) {
   const registry = path.join(bridgeRoot, project.source, 'BP', 'scripts', 'Machinery', 'storage', 'cell_store.js');
   if (!fs.existsSync(registry)) return [];
   return [...fs.readFileSync(registry, 'utf8').matchAll(/"(utilitycraft:[a-z_]*storage_cell)"\s*:\s*(\d+)/g)]
-    .map(([, identifier, capacity]) => `${label(identifier)} — ${number(capacity)} items`)
+    .map(([, identifier, capacity]) => `${label(identifier)} — ${number(capacity)} storage units`)
     .sort((left, right) => Number(left.match(/[\d,]+/)?.[0]?.replace(',', '') ?? 0) - Number(right.match(/[\d,]+/)?.[0]?.replace(',', '') ?? 0));
 }
 
@@ -163,7 +163,7 @@ function profileFor(project, identifier, components) {
     enchantable && ['Enchantability', `${enchantable.value} · ${label(enchantable.slot)} preset`],
     food?.nutrition !== undefined && ['Nutrition', food.nutrition],
     food?.saturation_modifier !== undefined && ['Saturation modifier', food.saturation_modifier],
-    capacity && ['Item capacity', `${number(capacity)} stored items`],
+    capacity && ['Storage capacity', `${number(capacity)} storage units`],
   ].filter(Boolean);
   const properties = [
     digger && toolRoles(tags, identifier).length && ['Tool roles', toolRoles(tags, identifier).join(' · ')],
@@ -177,7 +177,7 @@ function profileFor(project, identifier, components) {
     food?.using_converts_to && ['Used item becomes', label(food.using_converts_to)],
     components['minecraft:use_modifiers']?.use_duration && ['Use duration', `${components['minecraft:use_modifiers'].use_duration} seconds`],
     components['minecraft:use_animation'] && ['Use animation', label(components['minecraft:use_animation'])],
-    capacity && ['Network behavior', 'Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive.'],
+    capacity && ['Network behavior', 'Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units.'],
   ].filter((entry) => entry && entry[1]);
   const sections = (properties.length || repairs.length) ? [{
     id: capacity ? 'storage-cell' : wearable ? 'equipment' : digger ? 'tool-properties' : 'properties',
@@ -200,7 +200,7 @@ function profileFor(project, identifier, components) {
   return {
     documentation: {
       description: capacity
-        ? `${label(identifier)} is a Digital Storage cell with a fixed item capacity documented from the runtime registry.`
+        ? `${label(identifier)} adds ${number(capacity)} storage units when installed in a Storage Cell Drive.`
         : `${label(identifier)} has its registered Bedrock item properties documented below.`,
       basic: {itemType: type, maximumStack: components['minecraft:max_stack_size'] ?? 64},
       statisticsTitle: type === 'Armor' ? 'Armor statistics' : type === 'Tool' ? 'Tool statistics' : 'Item statistics',

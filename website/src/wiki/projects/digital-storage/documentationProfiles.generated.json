@@ -2,7 +2,7 @@
   "items": {
     "utilitycraft:advanced_storage_cell": {
       "documentation": {
-        "description": "Advanced Storage Cell is a Digital Storage cell with a fixed item capacity documented from the runtime registry.",
+        "description": "Advanced Storage Cell adds 16,384 storage units when installed in a Storage Cell Drive.",
         "basic": {
           "itemType": "Digital storage cell",
           "maximumStack": 1
@@ -14,8 +14,8 @@
             "1,000"
           ],
           [
-            "Item capacity",
-            "16,384 stored items"
+            "Storage capacity",
+            "16,384 storage units"
           ]
         ],
         "sections": [
@@ -27,16 +27,16 @@
             "facts": [
               [
                 "Network behavior",
-                "Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive."
+                "Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units."
               ]
             ],
             "repairs": [],
             "entries": [
-              "Storage Cell — 1,024 items",
-              "Basic Storage Cell — 4,096 items",
-              "Advanced Storage Cell — 16,384 items",
-              "Expert Storage Cell — 65,536 items",
-              "Ultimate Storage Cell — 409,600 items"
+              "Storage Cell — 1,024 storage units",
+              "Basic Storage Cell — 4,096 storage units",
+              "Advanced Storage Cell — 16,384 storage units",
+              "Expert Storage Cell — 65,536 storage units",
+              "Ultimate Storage Cell — 409,600 storage units"
             ]
           }
         ]
@@ -44,7 +44,7 @@
     },
     "utilitycraft:basic_storage_cell": {
       "documentation": {
-        "description": "Basic Storage Cell is a Digital Storage cell with a fixed item capacity documented from the runtime registry.",
+        "description": "Basic Storage Cell adds 4,096 storage units when installed in a Storage Cell Drive.",
         "basic": {
           "itemType": "Digital storage cell",
           "maximumStack": 1
@@ -56,8 +56,8 @@
             "1,000"
           ],
           [
-            "Item capacity",
-            "4,096 stored items"
+            "Storage capacity",
+            "4,096 storage units"
           ]
         ],
         "sections": [
@@ -69,16 +69,16 @@
             "facts": [
               [
                 "Network behavior",
-                "Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive."
+                "Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units."
               ]
             ],
             "repairs": [],
             "entries": [
-              "Storage Cell — 1,024 items",
-              "Basic Storage Cell — 4,096 items",
-              "Advanced Storage Cell — 16,384 items",
-              "Expert Storage Cell — 65,536 items",
-              "Ultimate Storage Cell — 409,600 items"
+              "Storage Cell — 1,024 storage units",
+              "Basic Storage Cell — 4,096 storage units",
+              "Advanced Storage Cell — 16,384 storage units",
+              "Expert Storage Cell — 65,536 storage units",
+              "Ultimate Storage Cell — 409,600 storage units"
             ]
           }
         ]
@@ -103,7 +103,7 @@
     },
     "utilitycraft:expert_storage_cell": {
       "documentation": {
-        "description": "Expert Storage Cell is a Digital Storage cell with a fixed item capacity documented from the runtime registry.",
+        "description": "Expert Storage Cell adds 65,536 storage units when installed in a Storage Cell Drive.",
         "basic": {
           "itemType": "Digital storage cell",
           "maximumStack": 1
@@ -115,8 +115,8 @@
             "1,000"
           ],
           [
-            "Item capacity",
-            "65,536 stored items"
+            "Storage capacity",
+            "65,536 storage units"
           ]
         ],
         "sections": [
@@ -128,16 +128,16 @@
             "facts": [
               [
                 "Network behavior",
-                "Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive."
+                "Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units."
               ]
             ],
             "repairs": [],
             "entries": [
-              "Storage Cell — 1,024 items",
-              "Basic Storage Cell — 4,096 items",
-              "Advanced Storage Cell — 16,384 items",
-              "Expert Storage Cell — 65,536 items",
-              "Ultimate Storage Cell — 409,600 items"
+              "Storage Cell — 1,024 storage units",
+              "Basic Storage Cell — 4,096 storage units",
+              "Advanced Storage Cell — 16,384 storage units",
+              "Expert Storage Cell — 65,536 storage units",
+              "Ultimate Storage Cell — 409,600 storage units"
             ]
           }
         ]
@@ -145,7 +145,7 @@
     },
     "utilitycraft:storage_cell": {
       "documentation": {
-        "description": "Storage Cell is a Digital Storage cell with a fixed item capacity documented from the runtime registry.",
+        "description": "Storage Cell adds 1,024 storage units when installed in a Storage Cell Drive.",
         "basic": {
           "itemType": "Digital storage cell",
           "maximumStack": 1
@@ -157,8 +157,8 @@
             "1,000"
           ],
           [
-            "Item capacity",
-            "1,024 stored items"
+            "Storage capacity",
+            "1,024 storage units"
           ]
         ],
         "sections": [
@@ -170,16 +170,16 @@
             "facts": [
               [
                 "Network behavior",
-                "Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive."
+                "Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units."
               ]
             ],
             "repairs": [],
             "entries": [
-              "Storage Cell — 1,024 items",
-              "Basic Storage Cell — 4,096 items",
-              "Advanced Storage Cell — 16,384 items",
-              "Expert Storage Cell — 65,536 items",
-              "Ultimate Storage Cell — 409,600 items"
+              "Storage Cell — 1,024 storage units",
+              "Basic Storage Cell — 4,096 storage units",
+              "Advanced Storage Cell — 16,384 storage units",
+              "Expert Storage Cell — 65,536 storage units",
+              "Ultimate Storage Cell — 409,600 storage units"
             ]
           }
         ]
@@ -187,7 +187,7 @@
     },
     "utilitycraft:ultimate_storage_cell": {
       "documentation": {
-        "description": "Ultimate Storage Cell is a Digital Storage cell with a fixed item capacity documented from the runtime registry.",
+        "description": "Ultimate Storage Cell adds 409,600 storage units when installed in a Storage Cell Drive.",
         "basic": {
           "itemType": "Digital storage cell",
           "maximumStack": 1
@@ -199,8 +199,8 @@
             "1,000"
           ],
           [
-            "Item capacity",
-            "409,600 stored items"
+            "Storage capacity",
+            "409,600 storage units"
           ]
         ],
         "sections": [
@@ -212,16 +212,16 @@
             "facts": [
               [
                 "Network behavior",
-                "Stores one item type per cell; capacity is shared when the cell is installed in a Storage Cell Drive."
+                "Cells add capacity to the network through a Storage Cell Drive. Stored items and their types consume storage units."
               ]
             ],
             "repairs": [],
             "entries": [
-              "Storage Cell — 1,024 items",
-              "Basic Storage Cell — 4,096 items",
-              "Advanced Storage Cell — 16,384 items",
-              "Expert Storage Cell — 65,536 items",
-              "Ultimate Storage Cell — 409,600 items"
+              "Storage Cell — 1,024 storage units",
+              "Basic Storage Cell — 4,096 storage units",
+              "Advanced Storage Cell — 16,384 storage units",
+              "Expert Storage Cell — 65,536 storage units",
+              "Ultimate Storage Cell — 409,600 storage units"
             ]
           }
         ]

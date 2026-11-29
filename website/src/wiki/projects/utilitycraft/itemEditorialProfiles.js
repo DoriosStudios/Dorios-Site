@@ -1,3 +1,5 @@
+import {itemGuideProfiles} from '../../../i18n/wikiItemGuides';
+
 const itemDocumentation = (description, itemType, properties, usage, relatedItems = []) => ({
   documentation: {
     description,
@@ -20,6 +22,7 @@ const upgradeProfiles = {
 };
 
 const itemEditorialProfiles = {
+  ...itemGuideProfiles('utilitycraft'),
   'utilitycraft:wrench': itemDocumentation(
     'The Wrench is UtilityCraft’s primary configuration tool. It rotates compatible machines, toggles pipe faces, changes energy nodes between receiver and transmitter modes, selects transfer strategies, and configures the three network color channels.',
     'Configuration tool',

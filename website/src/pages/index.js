@@ -1,6 +1,7 @@
 import React, {useState} from 'react';
 import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
+import {usePluginData} from '@docusaurus/useGlobalData';
 import DoriosMarketingShell from '../components/DoriosMarketingShell';
 import {projectCardPalette} from '../data/cardPalettes';
 import {getProject} from '../data/projects';
@@ -44,6 +45,8 @@ function ArrowUpRight() {
 
 export default function Home() {
   const {t, locale} = useSiteI18n();
+  const {posts = []} = usePluginData('dorios-blog-highlights') ?? {};
+  const newsDate = new Intl.DateTimeFormat(locale, {dateStyle: 'medium', timeZone: 'UTC'});
   const [hoveredDestination, setHoveredDestination] = useState(null);
   const [focusedDestination, setFocusedDestination] = useState(null);
   const activeDestination = hoveredDestination ?? focusedDestination;
@@ -120,6 +123,23 @@ export default function Home() {
                 </Link>)}
             </section>
           </section>
+          {posts.length > 0 && (
+            <section className={styles.news} aria-labelledby="home-news-title">
+              <div className={styles.newsHeading}>
+                <h2 id="home-news-title">{t('latestNews')}</h2>
+                <Link to="/blog/">{t('allNews')}</Link>
+              </div>
+              <div className={styles.newsGrid}>
+                {posts.map(post => (
+                  <article key={post.href} className={styles.newsCard}>
+                    <time dateTime={post.date}>{newsDate.format(new Date(post.date))}</time>
+                    <h3><Link to={post.href}>{post.title}</Link></h3>
+                    <p>{post.description}</p>
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
         </main>
       </DoriosMarketingShell>
     </Layout>

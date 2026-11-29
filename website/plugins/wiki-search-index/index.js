@@ -15,13 +15,19 @@ module.exports = function wikiSearchIndex(context) {
       ].map(file => path.join(context.siteDir, file));
     },
     async loadContent() {
-      const {buildGlobalWikiSearchIndex} = await loadFreshModule(
+      const {buildGlobalWikiSearchIndex, buildWikiCardSummaries} = await loadFreshModule(
         path.join(context.siteDir, 'src/wiki/buildSearchIndex.js'),
       );
-      return buildGlobalWikiSearchIndex(context.i18n.currentLocale);
+      return {
+        index: buildGlobalWikiSearchIndex(context.i18n.currentLocale),
+        cards: buildWikiCardSummaries(),
+      };
     },
     async contentLoaded({content, actions}) {
-      await actions.createData('index.json', JSON.stringify(content));
+      await Promise.all([
+        actions.createData('index.json', JSON.stringify(content.index)),
+        actions.createData('cards.json', JSON.stringify(content.cards)),
+      ]);
     },
   };
 };

@@ -7,6 +7,7 @@ import DoriosMarketingShell from '../DoriosMarketingShell';
 import SocialMetadata from '../SocialMetadata';
 import {getProject} from '../../data/projects';
 import {useSiteI18n} from '../../i18n/site';
+import {atelierRouteParams} from '../../wiki/routeParams';
 import {atelierCopy,localizedLabel} from './copy';
 import {data,records,recipes,byId,incoming,outgoing,lineage,blockPath,materialPath} from './model.mjs';
 import styles from './styles.module.css';
@@ -25,7 +26,7 @@ function Station({method,t}) {
     {stationTextures[method]?.map(name=><Image key={name} src={`/img/wiki/atelier/textures/${name}.png`} size={24}/> )??<span aria-hidden="true">▦</span>}
   </button><span id={id} role="tooltip" className={`ag-tooltip${open?' ag-tooltip-open':''}`}>{t(method)}</span></span>;
 }
-export default function AtelierWiki({routeData={}}) {
+export default function AtelierWiki({route,routeData=atelierRouteParams(route.path)}) {
   const {locale,formatNumber}=useSiteI18n(),t=atelierCopy(locale),label=value=>localizedLabel(value,locale);
   const current=routeData.blockId?byId.get(routeData.blockId):null;
   const material=current?data.materials[current.material]:data.materials.find(item=>item.id===routeData.materialId);

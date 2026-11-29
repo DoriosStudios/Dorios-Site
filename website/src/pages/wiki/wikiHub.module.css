@@ -307,3 +307,13 @@
     transform: none;
   }
 }
+
+.referenceLink {
+  margin-top: 1.75rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid var(--ds-border);
+  border-radius: 1rem;
+  background: var(--ds-surface);
+}
+.referenceLink h2 { margin: 0 0 .35rem; font-size: 1.35rem; }
+.referenceLink p { margin: 0; color: var(--ds-muted); }

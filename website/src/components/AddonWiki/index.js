@@ -1,5 +1,7 @@
 import React, {createContext, useCallback, useContext, useEffect, useMemo, useRef, useState} from 'react';
 import Link from '@docusaurus/Link';
+import {miningCopy} from '../../i18n/mining';
+import {miningPacks, miningRoute} from '../../wiki/miningReference.mjs';
 import {useHistory, useLocation} from '@docusaurus/router';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import useIsBrowser from '@docusaurus/useIsBrowser';
@@ -1284,6 +1286,7 @@ function RecipeCard({recipe}) {
 
 function OverviewPage({query}) {
   const w = useWikiText();
+  const {locale} = useSiteI18n();
   const project = useWikiProject();
   const {
     assetRoot, blocks, craftingRecipeDetails = [], craftingRecipes, entities = [], generators, items, machines, mechanics,
@@ -1363,6 +1366,7 @@ function OverviewPage({query}) {
           <p className={styles.eyebrow}>{overview.eyebrow}</p>
           <h1 id="wiki-title">{project.wikiName}</h1>
           <p>{overview.description}</p>
+          {miningPacks[project.id] && <p><Link to={miningRoute}>{miningCopy(locale).t('title')}</Link></p>}
           <div className={styles.heroStats}>
             {stats.map((stat) => <span key={stat.label}><strong>{stat.value}</strong> {stat.label}</span>)}
           </div>
@@ -3726,7 +3730,7 @@ function MachineDocumentation({machine, controller, blockDetails, specifications
   const overview = <MachinePlayerGuide guide={machinePlayerGuide(raw)} w={w}
     visual={controller?<BlockPreview entry={controller} size="80px"/>:null}
     technical={<>
-      {machine.description&&<p>{machine.description}</p>}
+      {!controller?.descriptionInOverview && machine.description && <p>{machine.description}</p>}
       {controller?.identifier&&<div className={styles.itemIdentifier}><code>{controller.identifier}</code><CopyIdentifierButton identifier={controller.identifier}/></div>}
       <MachineReferencePanel index={1} title={t('blockDetails')} copy={t('blockDetailsCopy')} items={blockDetails.items} tags={blockDetails.tags}/>
       <MachineReferencePanel index={2} title={t('machineSpecifications')} copy={t('machineSpecificationsCopy')} items={specifications}/>
@@ -3738,7 +3742,11 @@ function MachineDocumentation({machine, controller, blockDetails, specifications
     : <EmptyDetailSection/>;
   return (
     <section className={`${styles.machineReference} ${styles.machineDocumentation}`}>
-      <div className={styles.machineTabPanel}>{content}</div>
+      <div className={styles.machineTabPanel}>
+        {section === 'details' && controller?.descriptionInOverview && machine.description
+          && <p className={styles.entryOverviewDescription}>{machine.description}</p>}
+        {content}
+      </div>
       {section === 'details' && machine.transport && <DocumentationSection section={machine.transport} />}
     </section>
   );
@@ -3762,7 +3770,7 @@ function MachineDetail({entry, controller, sequence}) {
         <div className={styles.machineDetailHeading}>
           <p className={styles.eyebrow}>{w("Machine")} {String(sequence).padStart(2, '0')} / {w(machine.category)}</p>
           <h1>{machine.name}</h1>
-          <p>{heroDescription}</p>
+          {!controller?.descriptionInOverview && <p>{heroDescription}</p>}
           {meaningfulValue(machine.tier)&&machine.tier!=='Standard'&&<div className={styles.machineHeroMeta}>
             <span><small>{w("Tier")}</small>{w(machine.tier)}</span>
           </div>}
@@ -3999,7 +4007,7 @@ function AddonWikiEntryContent({entryType, slug}) {
           <>
             <article className={`${styles.detailHero} ${entryType === 'blocks' ? styles.blockDetailHero : ''}`}>
               {visual}
-              <div className={styles.detailHeading}><p className={styles.eyebrow}>{w(entryTypeLabel)} {w("entry")}</p><h1>{entry.name}</h1>{entry.description && <p>{entry.description}</p>}{blockTags.length > 0 && <div className={styles.detailBlockTags}>{blockTags.map((tag) => <span key={tag}>{w(tag)}</span>)}</div>}</div>
+              <div className={styles.detailHeading}><p className={styles.eyebrow}>{w(entryTypeLabel)} {w("entry")}</p><h1>{entry.name}</h1>{!entry.descriptionInOverview && entry.description && <p>{entry.description}</p>}{blockTags.length > 0 && <div className={styles.detailBlockTags}>{blockTags.map((tag) => <span key={tag}>{w(tag)}</span>)}</div>}</div>
             </article>
             <EntrySectionNavigation sections={sectionsForEntry(entryType).filter((section) => {
               if (entryType !== 'blocks') return true;
@@ -4007,7 +4015,10 @@ function AddonWikiEntryContent({entryType, slug}) {
               if (section === 'sieving') return Boolean(blockSieveGroup || blockHammer);
               return true;
             })} />
-            {detailSection === 'details' && <DetailFacts facts={facts.slice(0, 4)} />}
+            {detailSection === 'details' && <>
+              {entry.descriptionInOverview && entry.description && <p className={styles.entryOverviewDescription}>{entry.description}</p>}
+              <DetailFacts facts={facts.slice(0, 4)} />
+            </>}
             {(detailSection === 'details' || detailSection === 'specs') && entry.transport && <DocumentationSection section={entry.transport} />}
             {detailSection === 'specs' && (referenceGroups?.length ? <EntryReference entryType={entryType} groups={referenceGroups} /> : <DetailFacts facts={facts} />)}
             {entryType === 'blocks' && MINING_SECTION_IDS.includes(detailSection) && <MiningReference mining={entry.mining} />}
@@ -4026,12 +4037,26 @@ export function AddonWikiEntryPage({projectId = 'heavy-machinery', detailSection
   const location = useLocation();
   const history = useHistory();
   useEffect(() => {
+    if (projectId === 'digital-storage' && entryType === 'items' && slug === 'storage-cell') {
+      const params = new URLSearchParams(location.search);
+      const variant = project.items.find(item => item.identifier === params.get('variant')
+        && item.category === 'Cells' && item.slug.endsWith('-storage-cell'));
+      if (variant) {
+        params.delete('variant');
+        history.replace({
+          pathname: location.pathname.replace(/\/storage-cell(?=\/|$)/, `/${variant.slug}`),
+          search: params.toString(),
+          hash: location.hash,
+        });
+        return;
+      }
+    }
     const legacySection = legacyDetailSection(entryType, location.hash);
     if (!legacySection) return;
     let basePath = location.pathname.replace(/\/$/, '');
     if (detailSection !== 'details' && basePath.endsWith(`/${detailSection}`)) basePath = basePath.slice(0, -detailSection.length - 1);
     history.replace({pathname: detailSectionPath(basePath, legacySection), search: location.search, hash: ''});
-  }, [entryType, detailSection, history, location.pathname, location.search, location.hash]);
+  }, [projectId, project.items, slug, entryType, detailSection, history, location.pathname, location.search, location.hash]);
   return (
     <WikiProjectContext.Provider value={project}>
       <WikiDetailContext.Provider value={{section: detailSection, entryType, basePath: `${project.basePath}/${entryType}/${slug}`}}>

@@ -1,6 +1,8 @@
 module.exports = {
   ...require('./wikiPrimitiveForge'),
   ...require('./wikiProjectUpdates'),
+  ...require('./wikiItemGuides').itemGuideTranslations,
+  ...require('./wikiDigitalStorageBlocks').digitalStorageBlockTranslations,
   'Hydrogen Gas': ['Gás Hidrogênio', 'Gas Hidrógeno'],
   'Oxygen Gas': ['Gás Oxigênio', 'Gas Oxígeno'],
   'Methane Gas': ['Gás Metano', 'Gas Metano'],

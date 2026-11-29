@@ -30,7 +30,7 @@ def _tier_value(value: str) -> tuple[int, int | str]:
     return (0, int(value))
 
 
-def group_variants(entries: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+def group_variants(entries: list[dict[str, Any]], separate_bases: frozenset[str] = frozenset()) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     groups: dict[str, list[tuple[str, dict[str, Any]]]] = defaultdict(list)
     ungrouped_by_identifier: dict[str, dict[str, Any]] = {}
 
@@ -44,7 +44,10 @@ def group_variants(entries: list[dict[str, Any]]) -> tuple[list[dict[str, Any]],
             groups[match.group("base")].append((match.group("tier"), entry))
         else:
             base = f"{prefix_match.group('namespace') or ''}{prefix_match.group('base')}"
-            groups[base].append((prefix_match.group("tier"), entry))
+            if base in separate_bases:
+                ungrouped_by_identifier[entry["identifier"]] = entry
+            else:
+                groups[base].append((prefix_match.group("tier"), entry))
 
     for base, candidates in groups.items():
         named_group = any(tier.lower() in NAMED_TIER_ORDER for tier, _ in candidates)

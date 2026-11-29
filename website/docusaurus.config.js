@@ -1,6 +1,8 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
 
+const newsEnabled = false;
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Dorios Studios',
@@ -13,7 +15,7 @@ const config = {
 
   url: 'https://doriosstudios.com',
   baseUrl: '/',
-  customFields: {downloadCounterUrl: process.env.DOWNLOAD_COUNTER_URL ?? ''},
+  customFields: {downloadCounterUrl: process.env.DOWNLOAD_COUNTER_URL ?? '', newsEnabled},
 
   headTags: [
     {
@@ -70,7 +72,7 @@ const config = {
           sidebarPath: './sidebars.js',
           editUrl: 'https://github.com/DoriosStudios/Dorios-Site/tree/main/',
         },
-        blog: {
+        blog: newsEnabled ? {
           showReadingTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
@@ -81,7 +83,7 @@ const config = {
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
-        },
+        } : false,
         theme: {
           customCss: './src/css/custom.css',
         },
@@ -108,6 +110,7 @@ const config = {
   ],
   plugins: [
     require.resolve('./plugins/navigation-performance'),
+    ...(newsEnabled ? [require.resolve('./plugins/blog-highlights')] : []),
     require.resolve('./plugins/wiki-search-index'),
     require.resolve('./plugins/addon-wiki-routes'),
     [
