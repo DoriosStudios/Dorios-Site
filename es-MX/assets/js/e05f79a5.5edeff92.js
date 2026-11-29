@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[270127],{751663:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:magenta_clean_glass"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[12427],{738041:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"items","slug":"geode","detailSection":"recipes"}')}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[7015],{74108:e=>{e.exports=JSON.parse('{"family":"shulkers","variant":"netherite_shulker"}')}}]);

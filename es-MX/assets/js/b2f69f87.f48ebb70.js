@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[7101],{33797:e=>{e.exports=JSON.parse('{"projectSlug":"remix-attributes"}')}}]);

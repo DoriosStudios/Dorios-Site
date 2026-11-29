@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[214596],{783470:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:cracked_calcite_bricks_wall"}')}}]);

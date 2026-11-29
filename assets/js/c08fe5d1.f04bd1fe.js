@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[612107],{641322:e=>{e.exports=JSON.parse('{"projectId":"bonsais","entryType":"items","slug":"apple-sapling","detailSection":"related"}')}}]);

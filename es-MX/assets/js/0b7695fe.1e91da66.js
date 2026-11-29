@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[926963],{36042:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"machines","slug":"primitive_forge","detailSection":"details"}')}}]);

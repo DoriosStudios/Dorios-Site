@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[336274],{855427:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:carved_andesite"}')}}]);

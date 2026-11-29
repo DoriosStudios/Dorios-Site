@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[942732],{654766:e=>{e.exports=JSON.parse('{"projectId":"heavy-machinery","entryType":"items","slug":"rubber_sheet","detailSection":"details"}')}}]);

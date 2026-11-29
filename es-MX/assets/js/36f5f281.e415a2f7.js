@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[399366],{635928:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"blocks","slug":"double-compressed-cobblestone","detailSection":"specs"}')}}]);

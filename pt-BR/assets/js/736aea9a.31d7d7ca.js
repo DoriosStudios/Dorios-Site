@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[452858],{383747:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:lima_stained_glass"}')}}]);

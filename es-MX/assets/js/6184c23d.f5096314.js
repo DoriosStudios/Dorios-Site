@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[535502],{489429:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:dusty_purple_concrete_vertical_slab"}')}}]);

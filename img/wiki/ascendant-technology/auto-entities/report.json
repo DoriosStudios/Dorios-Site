@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "entityRendererVersion": 1,
+  "entityRendererVersion": 2,
   "counts": {
     "generated": 0,
     "reused": 8,
@@ -43,7 +43,7 @@
       "entity": "utilitycraft:alchemical_potion_projectile",
       "format": "fullBody",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/fullBody-6be9652e3ef1965512d24763.png",
+      "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/fullBody-7c50e26205ef6d690e6135d4.png",
       "warnings": [
         "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured.",
         "Client scripts.scale is not evaluated; neutral model units and automatic framing are used."
@@ -53,7 +53,7 @@
       "entity": "utilitycraft:alchemical_potion_projectile",
       "format": "portrait",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/portrait-26f8830d6dedb5e9a8bc1e2e.png",
+      "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/portrait-30ffd0a9f86e0d910e9fc25c.png",
       "warnings": [
         "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured.",
         "Client scripts.scale is not evaluated; neutral model units and automatic framing are used."
@@ -70,14 +70,14 @@
       "entity": "utilitycraft:fluid_tank_cryofluid",
       "format": "fullBody",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/fullBody-072189640bfeb7ab08b7c502.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/fullBody-172cf2ede3780a0a23f15945.png",
       "warnings": []
     },
     {
       "entity": "utilitycraft:fluid_tank_cryofluid",
       "format": "portrait",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/portrait-c381b1efca7c2b4708c29204.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/portrait-74dd33adf1089dec8c868eca.png",
       "warnings": []
     },
     {
@@ -91,14 +91,14 @@
       "entity": "utilitycraft:fluid_tank_dark_matter",
       "format": "fullBody",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/fullBody-c1d4859a8750ddca3158c395.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/fullBody-f598c36e3c1730f7a2a647f5.png",
       "warnings": []
     },
     {
       "entity": "utilitycraft:fluid_tank_dark_matter",
       "format": "portrait",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/portrait-ece8df92eb891135d3d7e3a8.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/portrait-db320bf0e7c4cf4ac215ca35.png",
       "warnings": []
     },
     {
@@ -112,14 +112,14 @@
       "entity": "utilitycraft:fluid_tank_liquified_aetherium",
       "format": "fullBody",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/fullBody-570e603af00c38996587d84d.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/fullBody-109c5c106d3d136baf4aa520.png",
       "warnings": []
     },
     {
       "entity": "utilitycraft:fluid_tank_liquified_aetherium",
       "format": "portrait",
       "status": "reused",
-      "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/portrait-3c34bf119bc5d47d895a5132.png",
+      "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/portrait-1413cfb060ba00e8acd0bc00.png",
       "warnings": []
     },
     {

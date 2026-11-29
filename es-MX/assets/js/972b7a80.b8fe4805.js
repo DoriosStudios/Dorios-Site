@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[741267],{905939:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"items","slug":"saline-coolant-bucket","detailSection":"uses"}')}}]);

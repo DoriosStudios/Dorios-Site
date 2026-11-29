@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 0,
+    "error": 3
+  },
+  "coverage": {
+    "entitiesFound": 1,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 0,
+    "renderFailure": 0,
+    "missingClient": 3
+  },
+  "results": [
+    {
+      "entity": "utilitycraft:infinite_tank",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:infinite_tank"
+    },
+    {
+      "entity": "utilitycraft:infinite_tank",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:infinite_tank"
+    },
+    {
+      "entity": "utilitycraft:infinite_tank",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:infinite_tank"
+    }
+  ],
+  "resourceIssues": []
+}

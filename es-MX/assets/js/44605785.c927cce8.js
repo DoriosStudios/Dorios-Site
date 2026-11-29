@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[385048],{771875:e=>{e.exports=JSON.parse('{"projectId":"digital-storage","entryType":"machines","slug":"crafting_terminal","detailSection":"drops"}')}}]);

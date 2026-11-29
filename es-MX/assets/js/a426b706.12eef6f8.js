@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[978495],{555037:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:chartreuse_concrete_wall"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[469822],{176019:e=>{e.exports=JSON.parse('{"projectId":"heavy-machinery","entryType":"machines","slug":"magmatic-chamber","detailSection":"details"}')}}]);

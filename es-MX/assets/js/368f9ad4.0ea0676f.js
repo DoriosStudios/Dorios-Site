@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[247900],{344505:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"resource-efficiency-upgrade","detailSection":"recipes"}')}}]);

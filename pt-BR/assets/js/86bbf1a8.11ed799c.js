@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[14113],{487343:e=>{e.exports=JSON.parse('{"projectId":"heavy-machinery","entryType":"items","slug":"spent_uranium_pellet","detailSection":"uses"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[629949],{158039:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"items","slug":"glass-seeds","detailSection":"related"}')}}]);

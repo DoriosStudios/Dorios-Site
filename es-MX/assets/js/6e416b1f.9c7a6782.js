@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[388500],{212549:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"multi-processing-upgrade","detailSection":"drops"}')}}]);

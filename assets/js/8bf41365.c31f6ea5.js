@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[465743],{575181:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:deepslate_tiles_pillar"}')}}]);

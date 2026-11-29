@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[717239],{512316:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"machines","slug":"vaporworks_processor","detailSection":"recipes"}')}}]);

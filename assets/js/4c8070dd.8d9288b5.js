@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[934773],{37891:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:polished_andesite_tiling_slab"}')}}]);

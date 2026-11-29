@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[1960],{72571:e=>{e.exports=JSON.parse('{"projectId":"crops","section":"overview"}')}}]);

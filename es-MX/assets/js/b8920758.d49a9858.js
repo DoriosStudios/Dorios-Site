@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[571088],{537150:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:rose_wool_stairs"}')}}]);

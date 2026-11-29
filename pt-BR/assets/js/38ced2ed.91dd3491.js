@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[734615],{864375:e=>{e.exports=JSON.parse('{"projectId":"trinkets","entryType":"items","slug":"frost-quiver","detailSection":"details"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[422055],{208224:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:polished_hardened_netherrack_slab"}')}}]);

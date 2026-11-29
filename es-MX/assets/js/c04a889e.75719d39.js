@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[7585],{4139:e=>{e.exports=JSON.parse('{"projectSlug":"ascendant-technology"}')}}]);

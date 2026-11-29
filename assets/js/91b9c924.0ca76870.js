@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[378232],{843253:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:chiseled_granite_bricks"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[621816],{731058:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:polished_basalt_tiling_slab"}')}}]);

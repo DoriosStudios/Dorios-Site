@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[954524],{711909:e=>{e.exports=JSON.parse('{"projectId":"trinkets","entryType":"items","slug":"paladin-boots","detailSection":"drops"}')}}]);

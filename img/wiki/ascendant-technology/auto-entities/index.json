@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "entityRendererVersion": 1,
+  "entityRendererVersion": 2,
   "entities": {
     "utilitycraft:alchemical_potion_projectile": {
       "fullBody": {
         "identifier": "utilitycraft:alchemical_potion_projectile",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/fullBody-6be9652e3ef1965512d24763.png",
-        "hash": "6be9652e3ef1965512d24763fbf732b2ea921192e59e1e9c7f22aa0841c45cc4",
+        "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/fullBody-7c50e26205ef6d690e6135d4.png",
+        "hash": "7c50e26205ef6d690e6135d4e179d193e37a8b6ded505962b3725befc076dcdc",
         "settings": {
           "size": 128,
           "lighting": {
@@ -44,8 +44,8 @@
       "portrait": {
         "identifier": "utilitycraft:alchemical_potion_projectile",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/portrait-26f8830d6dedb5e9a8bc1e2e.png",
-        "hash": "26f8830d6dedb5e9a8bc1e2e0b1e63bae889c7e8e9adfe5b3d6f2e8e66f497e4",
+        "path": "auto-entities/utilitycraft_alchemical_potion_projectile-1e5d75a39083/portrait-30ffd0a9f86e0d910e9fc25c.png",
+        "hash": "30ffd0a9f86e0d910e9fc25c6f810af3152f92898a87403dc92194eddd962bb2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -84,8 +84,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_cryofluid",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/fullBody-072189640bfeb7ab08b7c502.png",
-        "hash": "072189640bfeb7ab08b7c502527513bc341d0ad1ac9e4ca797097f580789a787",
+        "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/fullBody-172cf2ede3780a0a23f15945.png",
+        "hash": "172cf2ede3780a0a23f15945c11a2b321ec06d927865f1e1a382e135afb6e1b3",
         "settings": {
           "size": 128,
           "lighting": {
@@ -119,8 +119,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_cryofluid",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/portrait-c381b1efca7c2b4708c29204.png",
-        "hash": "c381b1efca7c2b4708c2920426f4b55d16baa109fb625295c83202aa911e7a04",
+        "path": "auto-entities/utilitycraft_fluid_tank_cryofluid-14a1333fd46f/portrait-74dd33adf1089dec8c868eca.png",
+        "hash": "74dd33adf1089dec8c868ecab4963e594522c0c4810406b12ffaddfde1a26217",
         "settings": {
           "size": 128,
           "lighting": {
@@ -156,8 +156,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_dark_matter",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/fullBody-c1d4859a8750ddca3158c395.png",
-        "hash": "c1d4859a8750ddca3158c395b46fa1c8c1a83db8f504311af6a2926a81c9da01",
+        "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/fullBody-f598c36e3c1730f7a2a647f5.png",
+        "hash": "f598c36e3c1730f7a2a647f5ba46b229ccc58087c99ad7d8ebbe85314ad3f5da",
         "settings": {
           "size": 128,
           "lighting": {
@@ -191,8 +191,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_dark_matter",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/portrait-ece8df92eb891135d3d7e3a8.png",
-        "hash": "ece8df92eb891135d3d7e3a8c4692a3e9b11f3ab428c85aa5bc9c1b4a4e6e1cb",
+        "path": "auto-entities/utilitycraft_fluid_tank_dark_matter-ee5785049e4f/portrait-db320bf0e7c4cf4ac215ca35.png",
+        "hash": "db320bf0e7c4cf4ac215ca35231c53df3bf699e06466bdc1cfdb3afac88e8487",
         "settings": {
           "size": 128,
           "lighting": {
@@ -228,8 +228,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_liquified_aetherium",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/fullBody-570e603af00c38996587d84d.png",
-        "hash": "570e603af00c38996587d84d89302a9ef7af72f0eab9a0e560befc9a8a544f94",
+        "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/fullBody-109c5c106d3d136baf4aa520.png",
+        "hash": "109c5c106d3d136baf4aa52092ae31f28f7b25cd184eeb18099a2ea3abe6daac",
         "settings": {
           "size": 128,
           "lighting": {
@@ -263,8 +263,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_liquified_aetherium",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/portrait-3c34bf119bc5d47d895a5132.png",
-        "hash": "3c34bf119bc5d47d895a51329e55e82d196f5e0b0cfe98c727b7941c857e0470",
+        "path": "auto-entities/utilitycraft_fluid_tank_liquified_aetherium-414272c6c1d2/portrait-1413cfb060ba00e8acd0bc00.png",
+        "hash": "1413cfb060ba00e8acd0bc0024d34d0c27c0225591cbb123b075cab1eaad9d57",
         "settings": {
           "size": 128,
           "lighting": {

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[334971],{138389:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"blocks","slug":"enderpearl-seeds","detailSection":"details"}')}}]);

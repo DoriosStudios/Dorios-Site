@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[97062],{351893:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"recipes","slug":"processing-ascendant-technology-compactor-minecraft-dark-oak-wood-utilitycraft-compressed-dark-oak-wood-9-1","detailSection":"details"}')}}]);

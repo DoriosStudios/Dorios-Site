@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[899887],{486362:e=>{e.exports=JSON.parse('{"projectId":"excavate","entryType":"items","slug":"settings-item","detailSection":"recipes"}')}}]);

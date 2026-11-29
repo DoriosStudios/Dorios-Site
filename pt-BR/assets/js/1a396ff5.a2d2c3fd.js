@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[21110],{335453:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"items","slug":"leather-seeds","detailSection":"specs"}')}}]);

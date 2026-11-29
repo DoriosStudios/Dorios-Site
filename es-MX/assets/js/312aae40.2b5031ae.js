@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[136018],{724597:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","entryType":"items","slug":"basalt-pebble","detailSection":"recipes"}')}}]);

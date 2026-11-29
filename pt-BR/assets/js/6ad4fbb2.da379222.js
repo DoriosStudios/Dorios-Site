@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[528724],{202849:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"gas-capacity-upgrade","detailSection":"related"}')}}]);

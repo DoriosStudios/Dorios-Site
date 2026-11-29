@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[2381],{57936:e=>{e.exports=JSON.parse('{"projectId":"utilitycraft","section":"how-to-play/getting-started"}')}}]);

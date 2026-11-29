@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[483691],{467877:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"nether-tungsten-chunk","detailSection":"specs"}')}}]);

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[133213],{398876:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:carved_basalt_pillar_slab"}')}}]);

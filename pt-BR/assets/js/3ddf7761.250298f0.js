@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[2405],{637318:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:wine_concrete"}')}}]);

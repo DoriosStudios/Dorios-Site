@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[910118],{790850:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:snowy_grass_block"}')}}]);

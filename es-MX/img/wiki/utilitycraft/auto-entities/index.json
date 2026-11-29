@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "entityRendererVersion": 1,
+  "entityRendererVersion": 2,
   "entities": {
     "utilitycraft:acacia_tree": {
       "fullBody": {
         "identifier": "utilitycraft:acacia_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/fullBody-01416ac222d0d59d5d723456.png",
-        "hash": "01416ac222d0d59d5d723456e6589c90693a56987543deb9ba158c8ef9569ec9",
+        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/fullBody-0a2b7d7700696bf23042bfd0.png",
+        "hash": "0a2b7d7700696bf23042bfd05940b76088937feb5fd341dd6afb588e9bc29a15",
         "settings": {
           "size": 128,
           "lighting": {
@@ -43,8 +43,8 @@
       "portrait": {
         "identifier": "utilitycraft:acacia_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/portrait-b08852500737f895b778aad4.png",
-        "hash": "b08852500737f895b778aad4e18bb489e65a3dc26d1b7e0d2af48c339222517a",
+        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/portrait-0143fcb86bb21ec0213432fa.png",
+        "hash": "0143fcb86bb21ec0213432fa841f48d2870b845c67498f5a9c0f87a7b4686a49",
         "settings": {
           "size": 128,
           "lighting": {
@@ -82,8 +82,8 @@
       "fullBody": {
         "identifier": "utilitycraft:amethyst_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_amethyst_bonsai-86b850aeb428/fullBody-27428e0c435511137be6d636.png",
-        "hash": "27428e0c435511137be6d6363aa85bda967e1f7335f36795596405e470eff264",
+        "path": "auto-entities/utilitycraft_amethyst_bonsai-86b850aeb428/fullBody-ffc3bdde73850cac359bd190.png",
+        "hash": "ffc3bdde73850cac359bd1901360ba70b45f1927e52e60560167b0ca3fc1782d",
         "settings": {
           "size": 128,
           "lighting": {
@@ -119,8 +119,8 @@
       "portrait": {
         "identifier": "utilitycraft:amethyst_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_amethyst_bonsai-86b850aeb428/portrait-c7e825355ff67394554d2822.png",
-        "hash": "c7e825355ff67394554d28220a674419be13338f0cc106c2193edccf9ee911a7",
+        "path": "auto-entities/utilitycraft_amethyst_bonsai-86b850aeb428/portrait-9802d00aea850591501946fb.png",
+        "hash": "9802d00aea850591501946fb8eca51474a4398d7f08ef944d7a374864671003b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -158,8 +158,8 @@
       "fullBody": {
         "identifier": "utilitycraft:apple_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/fullBody-7b53387600a35749dd3dbf91.png",
-        "hash": "7b53387600a35749dd3dbf9115a4a4fd1b9d387480a24a977e4e3024901e15f5",
+        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/fullBody-78c14c0a8b400751ce64e401.png",
+        "hash": "78c14c0a8b400751ce64e4011d44c2dbb6d8b2060baa7148fe96a628cdefbb99",
         "settings": {
           "size": 128,
           "lighting": {
@@ -195,8 +195,8 @@
       "portrait": {
         "identifier": "utilitycraft:apple_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/portrait-eac94a56b433e8b26c7f95cb.png",
-        "hash": "eac94a56b433e8b26c7f95cb3e10e9ff381c2f7ac89b9ba0a3429c1365be1fca",
+        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/portrait-6e3bc0aec0edf137ada13ff2.png",
+        "hash": "6e3bc0aec0edf137ada13ff23f7469b81c866494a9c4df106232662db9ec194e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -234,8 +234,8 @@
       "fullBody": {
         "identifier": "utilitycraft:bamboo",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/fullBody-bc796e630e0299d140199b7c.png",
-        "hash": "bc796e630e0299d140199b7c10dbb372becbfe5ed3852a83d5fdfae4868bff70",
+        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/fullBody-bf711d29d9d4d20f8b135755.png",
+        "hash": "bf711d29d9d4d20f8b135755969a9fc94b5fca62d0df5bf4c8377540995abd0b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -271,8 +271,8 @@
       "portrait": {
         "identifier": "utilitycraft:bamboo",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/portrait-b2b99c0a00ff21eac0d88de3.png",
-        "hash": "b2b99c0a00ff21eac0d88de35707215c465caebae9281f1685c0c4ead1c249d3",
+        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/portrait-68db40f909363ed884146096.png",
+        "hash": "68db40f909363ed884146096b9a0a50e6786088bf07fd4d6e9d77b78254d3ce2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -310,8 +310,8 @@
       "fullBody": {
         "identifier": "utilitycraft:beetroot",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/fullBody-6f8ffc0a8fabc207492cffbf.png",
-        "hash": "6f8ffc0a8fabc207492cffbf4a5eacc13183609f46333574cc644348da0d6aca",
+        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/fullBody-65755798cdd478910b1e4f2f.png",
+        "hash": "65755798cdd478910b1e4f2f3566a1cd2105172d1ee331d3600d319a63f74d58",
         "settings": {
           "size": 128,
           "lighting": {
@@ -347,8 +347,8 @@
       "portrait": {
         "identifier": "utilitycraft:beetroot",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/portrait-30f32b13b74c376477eaa107.png",
-        "hash": "30f32b13b74c376477eaa1073db7049df01e8a3680fa9b39ece01e13bc0d525e",
+        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/portrait-abb209cd5619ec3daf8fbec3.png",
+        "hash": "abb209cd5619ec3daf8fbec306e2b51817d2b2a4d81ed423bf9609b8bb3303a3",
         "settings": {
           "size": 128,
           "lighting": {
@@ -386,8 +386,8 @@
       "fullBody": {
         "identifier": "utilitycraft:birch_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/fullBody-a0ca80b69e8bd43a47fcdf0e.png",
-        "hash": "a0ca80b69e8bd43a47fcdf0e5499d2b5414f1803956901ef843910de42216623",
+        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/fullBody-05cfccfc734fcd272b3b976a.png",
+        "hash": "05cfccfc734fcd272b3b976aa8ca5eee51e544520ffa83cfd14611d8dfed011b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -423,8 +423,8 @@
       "portrait": {
         "identifier": "utilitycraft:birch_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/portrait-0b16808c3b4386ac82f5c843.png",
-        "hash": "0b16808c3b4386ac82f5c84352cd56bfddae63bb3e8a460f57fd23dac5ceaf0c",
+        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/portrait-ebc690daf00379829b6561e2.png",
+        "hash": "ebc690daf00379829b6561e254ac7a738bf9c7194a90cebaa78162700f448a2b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -462,8 +462,8 @@
       "fullBody": {
         "identifier": "utilitycraft:blaze_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_blaze_bonsai-36f6684180c8/fullBody-964ebc5e345b6a1de888bd5a.png",
-        "hash": "964ebc5e345b6a1de888bd5ae70b8a21161c3bb06457a7917b792d89a150d16e",
+        "path": "auto-entities/utilitycraft_blaze_bonsai-36f6684180c8/fullBody-4b1ba41ab9141cf23192d8a0.png",
+        "hash": "4b1ba41ab9141cf23192d8a05b604c643aaa37b6eb178a4af300b45527affa1e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -499,8 +499,8 @@
       "portrait": {
         "identifier": "utilitycraft:blaze_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_blaze_bonsai-36f6684180c8/portrait-46f4cc7288e765d0f8e82e8e.png",
-        "hash": "46f4cc7288e765d0f8e82e8eb1822a21b9903da26139936b1f1090857c142c4b",
+        "path": "auto-entities/utilitycraft_blaze_bonsai-36f6684180c8/portrait-655f66b2870d77195adc2d46.png",
+        "hash": "655f66b2870d77195adc2d46bfaf399991f228f06a00acbb1f17705e1045b85b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -538,8 +538,8 @@
       "fullBody": {
         "identifier": "utilitycraft:block_container_outline",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_block_container_outline-4afafce7da96/fullBody-34efabb400fb0ed873a0951c.png",
-        "hash": "34efabb400fb0ed873a0951c982d18ed4136883ce2576d2cdce09fb50d989cb0",
+        "path": "auto-entities/utilitycraft_block_container_outline-4afafce7da96/fullBody-693dec4d65047876517673e1.png",
+        "hash": "693dec4d65047876517673e1fe5988eba8b3ea7cb047f06d6a17fd1cf4329e46",
         "settings": {
           "size": 128,
           "lighting": {
@@ -575,8 +575,8 @@
       "portrait": {
         "identifier": "utilitycraft:block_container_outline",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_block_container_outline-4afafce7da96/portrait-d26c0f301a68d5be6dbd90c7.png",
-        "hash": "d26c0f301a68d5be6dbd90c7802fd554097df3c6fc01bb4bd61fab197ca77b8f",
+        "path": "auto-entities/utilitycraft_block_container_outline-4afafce7da96/portrait-31b1eef0869dc51a4530b897.png",
+        "hash": "31b1eef0869dc51a4530b8973e246f902c5a3327ba460d609b50b54ee84c7039",
         "settings": {
           "size": 128,
           "lighting": {
@@ -614,8 +614,8 @@
       "fullBody": {
         "identifier": "utilitycraft:bomb",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_bomb-a9adb2119e12/fullBody-8dc4995e0015db64b170079b.png",
-        "hash": "8dc4995e0015db64b170079bf7efbc6524dbdf25a6100e312e3ba1c5e8115015",
+        "path": "auto-entities/utilitycraft_bomb-a9adb2119e12/fullBody-1a502835af42e2e847bd3b4b.png",
+        "hash": "1a502835af42e2e847bd3b4b11989a3fe8a760093f71ba79094a1a2e610581a0",
         "settings": {
           "size": 128,
           "lighting": {
@@ -651,8 +651,8 @@
       "portrait": {
         "identifier": "utilitycraft:bomb",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_bomb-a9adb2119e12/portrait-4bf9083704d24983e277ca7e.png",
-        "hash": "4bf9083704d24983e277ca7e5d7e76fc6e239a24fdbc83d83154b421897e2335",
+        "path": "auto-entities/utilitycraft_bomb-a9adb2119e12/portrait-a33231298d851337abd197aa.png",
+        "hash": "a33231298d851337abd197aab08f2b33b4d6ca1eb4d5d9f9e774e27208a6503a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -690,8 +690,8 @@
       "fullBody": {
         "identifier": "utilitycraft:cactus",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/fullBody-b95df324f242daa26bf3bf98.png",
-        "hash": "b95df324f242daa26bf3bf982db19d05341645ee569e7d193f5ab4813b80cc53",
+        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/fullBody-ca2a70bc704013bc107b7970.png",
+        "hash": "ca2a70bc704013bc107b79709f937f86d72f8bd27ce434f03223d85bd928c715",
         "settings": {
           "size": 128,
           "lighting": {
@@ -727,8 +727,8 @@
       "portrait": {
         "identifier": "utilitycraft:cactus",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/portrait-279ebb1b7b46585cb6191b3b.png",
-        "hash": "279ebb1b7b46585cb6191b3b75a88d08c679b944e99b9c6783ea33039bd168e9",
+        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/portrait-76dd031d201dc4aded2c2569.png",
+        "hash": "76dd031d201dc4aded2c25695dfc762afe71b181682a2b578a16a5eaf595cb82",
         "settings": {
           "size": 128,
           "lighting": {
@@ -766,8 +766,8 @@
       "fullBody": {
         "identifier": "utilitycraft:carrot",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/fullBody-0219ec292cffa142e2b14edc.png",
-        "hash": "0219ec292cffa142e2b14edc8a4076cfaa2c36ddc8c1b247a6346bf0a80a6b51",
+        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/fullBody-138444a0acb0ee5d8f2449d4.png",
+        "hash": "138444a0acb0ee5d8f2449d4a391d47358636091e2a05c92dc4871bc33dcdb39",
         "settings": {
           "size": 128,
           "lighting": {
@@ -803,8 +803,8 @@
       "portrait": {
         "identifier": "utilitycraft:carrot",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/portrait-f6360a7911b23206daa2fb07.png",
-        "hash": "f6360a7911b23206daa2fb07d55acb325710a500decd257d993cdb5bbef9408e",
+        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/portrait-ccab6bbca67961183f10eff3.png",
+        "hash": "ccab6bbca67961183f10eff371f6cae09eef9cfc2eba51d054280ae7c4a5c6a9",
         "settings": {
           "size": 128,
           "lighting": {
@@ -842,8 +842,8 @@
       "fullBody": {
         "identifier": "utilitycraft:cherry_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/fullBody-3f55c9bd3127a09122f2ce3e.png",
-        "hash": "3f55c9bd3127a09122f2ce3e18ea24792a0d3225a37af7bae5c9025bd2015f30",
+        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/fullBody-d5450d6f0d78395163cce2e1.png",
+        "hash": "d5450d6f0d78395163cce2e1f757136c52ee324eebef9704fe439efa50e5dc8d",
         "settings": {
           "size": 128,
           "lighting": {
@@ -879,8 +879,8 @@
       "portrait": {
         "identifier": "utilitycraft:cherry_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/portrait-3e8a63d17bc541a2ef679bc6.png",
-        "hash": "3e8a63d17bc541a2ef679bc6b77cf18f89dea7d77008c3ebdd3ce870433a248b",
+        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/portrait-a78579b841db3e2ab8a60443.png",
+        "hash": "a78579b841db3e2ab8a60443c591996f029742f57fc4551ccaf4d3de0fd32ef7",
         "settings": {
           "size": 128,
           "lighting": {
@@ -918,8 +918,8 @@
       "fullBody": {
         "identifier": "utilitycraft:chorus_fruit",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/fullBody-e244f68e12e82fbe799bf49c.png",
-        "hash": "e244f68e12e82fbe799bf49c05f687303615142390312289bc2793a641db9a22",
+        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/fullBody-149041464ca79b11f5290c9b.png",
+        "hash": "149041464ca79b11f5290c9b7c6e006bd5c0213d9a76ff676be923c0be1045d2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -955,8 +955,8 @@
       "portrait": {
         "identifier": "utilitycraft:chorus_fruit",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/portrait-80ebe53f11828b990140ae81.png",
-        "hash": "80ebe53f11828b990140ae81306d9e231304f683005636a58233827133f9758f",
+        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/portrait-64c38d4aa21c9d7ee795c369.png",
+        "hash": "64c38d4aa21c9d7ee795c3691e31f311f6385ce6cf4ed1a7420e9a7eeb5de100",
         "settings": {
           "size": 128,
           "lighting": {
@@ -994,8 +994,8 @@
       "fullBody": {
         "identifier": "utilitycraft:coal_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_coal_bonsai-d5dfa94a8d2e/fullBody-8d01d8986a854a2ec79ad9c7.png",
-        "hash": "8d01d8986a854a2ec79ad9c7052cf347537592fa46026e7f8212bb227c12309a",
+        "path": "auto-entities/utilitycraft_coal_bonsai-d5dfa94a8d2e/fullBody-e6a95f9d48072b7d449c885a.png",
+        "hash": "e6a95f9d48072b7d449c885a5c26c66b3de385fcc10f22729b2bd871d7abb9af",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1031,8 +1031,8 @@
       "portrait": {
         "identifier": "utilitycraft:coal_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_coal_bonsai-d5dfa94a8d2e/portrait-f30e1b50da602772d229d94a.png",
-        "hash": "f30e1b50da602772d229d94a36b217927c9ce7da84b82cd97e5577b7129b067d",
+        "path": "auto-entities/utilitycraft_coal_bonsai-d5dfa94a8d2e/portrait-182a70a2c18e72406dcae8d7.png",
+        "hash": "182a70a2c18e72406dcae8d72f4a160ce7761dee46f7e747e5343d7666547161",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1070,8 +1070,8 @@
       "fullBody": {
         "identifier": "utilitycraft:copper_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_copper_bonsai-f1f03c2dc8d8/fullBody-c8299ab9e2f6491fe656872d.png",
-        "hash": "c8299ab9e2f6491fe656872d25b38953f628637c9922ac2390f043e4e713c803",
+        "path": "auto-entities/utilitycraft_copper_bonsai-f1f03c2dc8d8/fullBody-0cf9117bf8686ca3ed5de78f.png",
+        "hash": "0cf9117bf8686ca3ed5de78fb8d2f66327dff564303eb9e8011c99752dad8d64",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1107,8 +1107,8 @@
       "portrait": {
         "identifier": "utilitycraft:copper_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_copper_bonsai-f1f03c2dc8d8/portrait-ea728a7e662d8e15c6e248c7.png",
-        "hash": "ea728a7e662d8e15c6e248c78437238d6ca2301984eb69734d4f706672998fd2",
+        "path": "auto-entities/utilitycraft_copper_bonsai-f1f03c2dc8d8/portrait-a480b959ed86330de25728a1.png",
+        "hash": "a480b959ed86330de25728a1cba9eb31d553f91fef6b1d63195df724005891f5",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1146,8 +1146,8 @@
       "fullBody": {
         "identifier": "utilitycraft:crimson_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/fullBody-eedd49bb49411dca2c948986.png",
-        "hash": "eedd49bb49411dca2c9489860b036ed2b17a336c74dbda41ca795a7cef782018",
+        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/fullBody-9dbd915cc39d0f57cf7f3ed1.png",
+        "hash": "9dbd915cc39d0f57cf7f3ed174132a25967850b41c661c047bfcc7600a99e0c8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1183,8 +1183,8 @@
       "portrait": {
         "identifier": "utilitycraft:crimson_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/portrait-2bb80c2f3c7b2f30d77cd2b6.png",
-        "hash": "2bb80c2f3c7b2f30d77cd2b60a2d6d2c0aae3b385df574f389c37c35b6b1b35b",
+        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/portrait-fb328c38e9d2902cae9a59b7.png",
+        "hash": "fb328c38e9d2902cae9a59b7b6dd6b346a7e75ed2e4a3850f42b0233513521a5",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1222,8 +1222,8 @@
       "fullBody": {
         "identifier": "utilitycraft:darkoak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/fullBody-711e4546a015af63ac49130e.png",
-        "hash": "711e4546a015af63ac49130ec5ad627ed683eb0099342a07f6716bc2944ad90e",
+        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/fullBody-5da79f48dfcd727835ec9d69.png",
+        "hash": "5da79f48dfcd727835ec9d69a0077fa4cb4793c857da0acfd661ed369361b65b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1259,8 +1259,8 @@
       "portrait": {
         "identifier": "utilitycraft:darkoak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/portrait-484d7e1664f4cc0065f5c680.png",
-        "hash": "484d7e1664f4cc0065f5c6803efc993b6780017c48f1be25662584b87d476f08",
+        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/portrait-3330e925102d346a448185a6.png",
+        "hash": "3330e925102d346a448185a65276eb43d8dde77058d08004238af4b8e4146caa",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1298,8 +1298,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_depleted_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_depleted_uranium_hexafluoride_gas-ef886a92b901/fullBody-dc70bcc59e3e190935e3f4ce.png",
-        "hash": "dc70bcc59e3e190935e3f4ce60533849408f6e64f352119ac46b700a96bc8020",
+        "path": "auto-entities/utilitycraft_gas_tank_depleted_uranium_hexafluoride_gas-ef886a92b901/fullBody-0b6ce1166d4fb68bb0624a4e.png",
+        "hash": "0b6ce1166d4fb68bb0624a4e423048bb7778adbcbc918c8a6ef8da16107a87ac",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1333,8 +1333,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_depleted_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_depleted_uranium_hexafluoride_gas-ef886a92b901/portrait-3b96c9ed1de7b9fcd164c0e5.png",
-        "hash": "3b96c9ed1de7b9fcd164c0e53d96a9b29fe352209401792ccd58a1cc47271bdc",
+        "path": "auto-entities/utilitycraft_gas_tank_depleted_uranium_hexafluoride_gas-ef886a92b901/portrait-60c5abc15b9b704e2825237c.png",
+        "hash": "60c5abc15b9b704e2825237c1680f72c1108379853085261202c95e806f79d03",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1370,8 +1370,8 @@
       "fullBody": {
         "identifier": "utilitycraft:diamond_accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_diamond_accelerator_clock-29c40e2d40c8/fullBody-9670c2029e3f626e50f8e627.png",
-        "hash": "9670c2029e3f626e50f8e627199109be026f098215af4ac4e21c98bb2c98093e",
+        "path": "auto-entities/utilitycraft_diamond_accelerator_clock-29c40e2d40c8/fullBody-f00ad8751f3801c44c1ff9f2.png",
+        "hash": "f00ad8751f3801c44c1ff9f29a770635ebf09ee001304fcde59e18fbe401f8ab",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1407,8 +1407,8 @@
       "portrait": {
         "identifier": "utilitycraft:diamond_accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_diamond_accelerator_clock-29c40e2d40c8/portrait-eccaf15669552801abb99082.png",
-        "hash": "eccaf15669552801abb99082509f70eac8f1f20cc151f7f1130a451909dbc16b",
+        "path": "auto-entities/utilitycraft_diamond_accelerator_clock-29c40e2d40c8/portrait-f372a2e535c4a5cae234cf76.png",
+        "hash": "f372a2e535c4a5cae234cf769f069b255fd6f24519fc145ac532760d29435e25",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1446,8 +1446,8 @@
       "fullBody": {
         "identifier": "utilitycraft:diamond_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_diamond_bonsai-84a386954ef6/fullBody-df6058d685ea285226ba2925.png",
-        "hash": "df6058d685ea285226ba2925ef1aa58d19b43f0d6e27f8af4d1a6dfca216fca8",
+        "path": "auto-entities/utilitycraft_diamond_bonsai-84a386954ef6/fullBody-0254948b18f6e4f3d9c743f9.png",
+        "hash": "0254948b18f6e4f3d9c743f9af3e71ae15cca04ec062460b6feb3f4e9aade98f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1483,8 +1483,8 @@
       "portrait": {
         "identifier": "utilitycraft:diamond_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_diamond_bonsai-84a386954ef6/portrait-d95a525bf540f2976b0c0d05.png",
-        "hash": "d95a525bf540f2976b0c0d05397526560d167c8370040f58b48b3aec57d76e83",
+        "path": "auto-entities/utilitycraft_diamond_bonsai-84a386954ef6/portrait-e2ef14200ab899ec264326be.png",
+        "hash": "e2ef14200ab899ec264326be7343b82310db317cb324ca628deed8e1896b52c0",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1522,8 +1522,8 @@
       "fullBody": {
         "identifier": "utilitycraft:dyes_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_dyes_bonsai-c974b543fef9/fullBody-abb9d9ccf38ab6da9fb45267.png",
-        "hash": "abb9d9ccf38ab6da9fb45267081b2a6bd4753c5c27fc99e700f52cdd8eb74b76",
+        "path": "auto-entities/utilitycraft_dyes_bonsai-c974b543fef9/fullBody-ad1f4453f24013c29d8d6338.png",
+        "hash": "ad1f4453f24013c29d8d6338a91012d4d4743c7a1d2dca94bcaead91ce9d5efa",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1559,8 +1559,8 @@
       "portrait": {
         "identifier": "utilitycraft:dyes_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_dyes_bonsai-c974b543fef9/portrait-c2867d311cc77838573c4141.png",
-        "hash": "c2867d311cc77838573c4141f2eedd20e5011599253f8688780ec29cd0e6055f",
+        "path": "auto-entities/utilitycraft_dyes_bonsai-c974b543fef9/portrait-9e56fcdd967ec4fcd32899b9.png",
+        "hash": "9e56fcdd967ec4fcd32899b9a771687736ba6b12b0d3a9f216f15d608af41be8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1598,8 +1598,8 @@
       "fullBody": {
         "identifier": "utilitycraft:dynamite",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_dynamite-a319565f24b9/fullBody-67f8089cf951c1109eba1dbe.png",
-        "hash": "67f8089cf951c1109eba1dbea90558aef3dfe91a581dbbf2dcbbe558810b34f2",
+        "path": "auto-entities/utilitycraft_dynamite-a319565f24b9/fullBody-ca5fc3f0ba4378120921159e.png",
+        "hash": "ca5fc3f0ba4378120921159e792e807b056bf4f130dd678a13751ca1a0668c33",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1635,8 +1635,8 @@
       "portrait": {
         "identifier": "utilitycraft:dynamite",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_dynamite-a319565f24b9/portrait-4b6939b01530c04d4345c88d.png",
-        "hash": "4b6939b01530c04d4345c88d69e61fd510e09f66cc1b374951bba1fad5258874",
+        "path": "auto-entities/utilitycraft_dynamite-a319565f24b9/portrait-3f9a595d398f0dadb694f321.png",
+        "hash": "3f9a595d398f0dadb694f321665d418578b865f9b1247833369211a5070ee491",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1674,8 +1674,8 @@
       "fullBody": {
         "identifier": "utilitycraft:emerald_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_emerald_bonsai-ce28de1ba71f/fullBody-f38537f94606d7acb7efd412.png",
-        "hash": "f38537f94606d7acb7efd4128f0adbfa54b9a800cdb7a7b40238ef3087c662ec",
+        "path": "auto-entities/utilitycraft_emerald_bonsai-ce28de1ba71f/fullBody-73f2a5a642533cc6a53a8590.png",
+        "hash": "73f2a5a642533cc6a53a8590909f4afab25c008d5acc681ef6ab1cb4354802b8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1711,8 +1711,8 @@
       "portrait": {
         "identifier": "utilitycraft:emerald_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_emerald_bonsai-ce28de1ba71f/portrait-1b7601e9198bc7ca5ed022d8.png",
-        "hash": "1b7601e9198bc7ca5ed022d881fc9507aace2f739f210ba05794f271f402f8d0",
+        "path": "auto-entities/utilitycraft_emerald_bonsai-ce28de1ba71f/portrait-781e5db8378d8dab6ca292ad.png",
+        "hash": "781e5db8378d8dab6ca292ad5aa8100037c78030633af344d3d1b9edffeda9c3",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1750,8 +1750,8 @@
       "fullBody": {
         "identifier": "utilitycraft:ender_pearl_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_ender_pearl_bonsai-ad6e23427a6f/fullBody-e60c4d78feb1c17e0a482f6f.png",
-        "hash": "e60c4d78feb1c17e0a482f6f09ac5fdee274a40b42443a75d235d855cebaede2",
+        "path": "auto-entities/utilitycraft_ender_pearl_bonsai-ad6e23427a6f/fullBody-b1caa2c58bc218177b41b0ec.png",
+        "hash": "b1caa2c58bc218177b41b0ec87f69e0f5c2c54c1e11a83a42541975932d1a10d",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1787,8 +1787,8 @@
       "portrait": {
         "identifier": "utilitycraft:ender_pearl_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_ender_pearl_bonsai-ad6e23427a6f/portrait-c1279705a984638f2aae4a29.png",
-        "hash": "c1279705a984638f2aae4a29596d036cfae1e2f99d80e9bb267133e38191b179",
+        "path": "auto-entities/utilitycraft_ender_pearl_bonsai-ad6e23427a6f/portrait-2fa0d222e423118fd8e13ba7.png",
+        "hash": "2fa0d222e423118fd8e13ba76d1162a9c998bcf115492bc58c623aa4749b2d87",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1826,8 +1826,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_enriched_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_enriched_uranium_hexafluoride_gas-a6a6fd72fb1b/fullBody-54159025346084b7227bcc41.png",
-        "hash": "54159025346084b7227bcc41f201a732ec0e07feb9e05e7aa822a733f5e6d54f",
+        "path": "auto-entities/utilitycraft_gas_tank_enriched_uranium_hexafluoride_gas-a6a6fd72fb1b/fullBody-9885b023d61349a8415a6ffa.png",
+        "hash": "9885b023d61349a8415a6ffa5b49ab7075e6f9d68ee71881649c9b5c83e8da7c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1861,8 +1861,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_enriched_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_enriched_uranium_hexafluoride_gas-a6a6fd72fb1b/portrait-3f8e8d208c2467d85ed8b35d.png",
-        "hash": "3f8e8d208c2467d85ed8b35d3f0491d440a6c818c27a4cdf670c038ab8c7592e",
+        "path": "auto-entities/utilitycraft_gas_tank_enriched_uranium_hexafluoride_gas-a6a6fd72fb1b/portrait-990a61f5abdd13de9e3b8560.png",
+        "hash": "990a61f5abdd13de9e3b856088137b67b9f5932a27a4042af4c1ad0e427a418e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1898,8 +1898,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_crude_oil",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_crude_oil-508a816e1219/fullBody-002a1da1d238a6a9127ee2d4.png",
-        "hash": "002a1da1d238a6a9127ee2d44b6b06b161a5cd81476fb3e8651f5f0a16caa0b4",
+        "path": "auto-entities/utilitycraft_fluid_tank_crude_oil-508a816e1219/fullBody-2a89e564dbaefdc3125d06be.png",
+        "hash": "2a89e564dbaefdc3125d06be60bffafc5b8d170fc09bcaf54a932122d4fff81f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1933,8 +1933,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_crude_oil",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_crude_oil-508a816e1219/portrait-74e3b722b6e16879cd4b47df.png",
-        "hash": "74e3b722b6e16879cd4b47dfa3b6d4d16a8d5a79c86a400006fca32363deb9bc",
+        "path": "auto-entities/utilitycraft_fluid_tank_crude_oil-508a816e1219/portrait-6bb35694b140f93a92461bf9.png",
+        "hash": "6bb35694b140f93a92461bf92559663a10e7daa0640ffd26357c57783f911c38",
         "settings": {
           "size": 128,
           "lighting": {
@@ -1970,8 +1970,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_diesel",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_diesel-9f7cddfeece0/fullBody-82238e46ef52c5468e0a0ee9.png",
-        "hash": "82238e46ef52c5468e0a0ee9b50dfd0ce64e0e8aa0b071443a16694a8ef03e2e",
+        "path": "auto-entities/utilitycraft_fluid_tank_diesel-9f7cddfeece0/fullBody-0cda756b9e696b779e13331b.png",
+        "hash": "0cda756b9e696b779e13331b5eb058dc131fc459e254a91dae83e81b463883ad",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2005,8 +2005,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_diesel",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_diesel-9f7cddfeece0/portrait-3a752c556607e5173ae56bc5.png",
-        "hash": "3a752c556607e5173ae56bc593b963eb40cc70e6464b2390812f6b4fe6fce3f6",
+        "path": "auto-entities/utilitycraft_fluid_tank_diesel-9f7cddfeece0/portrait-6d2430dd64b13aa005f42a57.png",
+        "hash": "6d2430dd64b13aa005f42a5797efdabbb947aaa32c83a582f013a9fef75693e2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2042,8 +2042,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_lava",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_lava-3d7923a4c808/fullBody-09de55213c4cf3fa9d80787a.png",
-        "hash": "09de55213c4cf3fa9d80787a91154b8d991474abbe0f1eacea4f65e011e8e093",
+        "path": "auto-entities/utilitycraft_fluid_tank_lava-3d7923a4c808/fullBody-1a8cb6a4a6176675b331d078.png",
+        "hash": "1a8cb6a4a6176675b331d0788a3b62e37d5310e1297a77f9fe2235031d4d7f26",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2077,8 +2077,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_lava",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_lava-3d7923a4c808/portrait-b9cd4b4cbbf2ffb1208d5704.png",
-        "hash": "b9cd4b4cbbf2ffb1208d5704d1a0d6ff37a466bebf3b1a6e455f733299370aea",
+        "path": "auto-entities/utilitycraft_fluid_tank_lava-3d7923a4c808/portrait-c6ee440ef9e0f62c95ce30e2.png",
+        "hash": "c6ee440ef9e0f62c95ce30e2d14367dde89d9af193b4eda0eadbdc7a1c5944eb",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2114,8 +2114,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_milk",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_milk-978ce81815da/fullBody-effd934d69487931036dc55e.png",
-        "hash": "effd934d69487931036dc55e22dcb6b118ce2294c75bde8735a114897704d432",
+        "path": "auto-entities/utilitycraft_fluid_tank_milk-978ce81815da/fullBody-ef764934e5dd2304d8c30661.png",
+        "hash": "ef764934e5dd2304d8c3066174da6c7fac696eeba7ede2aca573b34d35e99731",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2149,8 +2149,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_milk",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_milk-978ce81815da/portrait-54ad577451a5158db2408413.png",
-        "hash": "54ad577451a5158db2408413d97daac1e67ce00dc39953ae6142b68e9a7644c1",
+        "path": "auto-entities/utilitycraft_fluid_tank_milk-978ce81815da/portrait-98d261fb6c344a844b6a01c0.png",
+        "hash": "98d261fb6c344a844b6a01c0abcdb063eb18f1f44625320683fb8349c1196b67",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2186,8 +2186,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_petroleum",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_petroleum-8f3ecb30c625/fullBody-6cb69b719a4b56100b3bc6f8.png",
-        "hash": "6cb69b719a4b56100b3bc6f8b4cc5052831de9aed18ed1e0ae64f322450b770c",
+        "path": "auto-entities/utilitycraft_fluid_tank_petroleum-8f3ecb30c625/fullBody-cc3e8127c0be771f5553bcf0.png",
+        "hash": "cc3e8127c0be771f5553bcf0e6bca826528a95be00ae8efa32cba3020c792a3e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2221,8 +2221,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_petroleum",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_petroleum-8f3ecb30c625/portrait-cb7a23449decac30485cfb09.png",
-        "hash": "cb7a23449decac30485cfb097d63dbf103299cb38c8ab01b95402ce7775e09dc",
+        "path": "auto-entities/utilitycraft_fluid_tank_petroleum-8f3ecb30c625/portrait-73c2bc21ef103e8143ec99dd.png",
+        "hash": "73c2bc21ef103e8143ec99dddf074a64008f2d05d78a0858725bd377c0187bd5",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2258,8 +2258,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_water",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_water-4038b6afa8c0/fullBody-136ce5732978740e3e3e7131.png",
-        "hash": "136ce5732978740e3e3e713172924e268669e3263aae7f95f9d677c8389cc373",
+        "path": "auto-entities/utilitycraft_fluid_tank_water-4038b6afa8c0/fullBody-08f4dcc54cfe64fe80654297.png",
+        "hash": "08f4dcc54cfe64fe806542979ce39be0a05aeb26d5668a021d1bb76b8fda5d27",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2293,8 +2293,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_water",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_water-4038b6afa8c0/portrait-61b4218813816d0c93718774.png",
-        "hash": "61b4218813816d0c93718774c9ef5d19d844b55059638a0ad66b680c18fef88c",
+        "path": "auto-entities/utilitycraft_fluid_tank_water-4038b6afa8c0/portrait-a38ca3040bc75a5943cb8bec.png",
+        "hash": "a38ca3040bc75a5943cb8bec76921f2f4ea00b5b6555d7f353e10ef5f2ffc810",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2330,8 +2330,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_xp",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_xp-e2d9f49c16a0/fullBody-ccaf557a7e89b8ef77aed1e4.png",
-        "hash": "ccaf557a7e89b8ef77aed1e4f6b4307482a7d5b28921c0ba7fc31d2acaab9925",
+        "path": "auto-entities/utilitycraft_fluid_tank_xp-e2d9f49c16a0/fullBody-a73194ad6058bf19d72667bf.png",
+        "hash": "a73194ad6058bf19d72667bf80745b55864bc71da694b7ef3f3279bd6d7ab120",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2365,8 +2365,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_xp",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_xp-e2d9f49c16a0/portrait-0d9064d08b712fd9ebff51d3.png",
-        "hash": "0d9064d08b712fd9ebff51d38d2f90eaebd716b51be262e23a5da8422acde708",
+        "path": "auto-entities/utilitycraft_fluid_tank_xp-e2d9f49c16a0/portrait-79f9362e2e041b49b79426e6.png",
+        "hash": "79f9362e2e041b49b79426e6b21b8c6194223946c1c32e4e71021ae6c8e19eb9",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2402,8 +2402,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_fluorine_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_fluorine_gas-9657f214af04/fullBody-96b955e8a290436e25394996.png",
-        "hash": "96b955e8a290436e2539499616f28980c42a1061bee40e6805d653700747df31",
+        "path": "auto-entities/utilitycraft_gas_tank_fluorine_gas-9657f214af04/fullBody-c7aa92dea758ebe0ecfaeb80.png",
+        "hash": "c7aa92dea758ebe0ecfaeb800e62ced22bc88c3162d71b3904b8d886f9ede081",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2437,8 +2437,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_fluorine_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_fluorine_gas-9657f214af04/portrait-56ec64563bc2bd5d30e1b2b3.png",
-        "hash": "56ec64563bc2bd5d30e1b2b3cf9f25652296ba8ca080a74cba80c3b83f666fbd",
+        "path": "auto-entities/utilitycraft_gas_tank_fluorine_gas-9657f214af04/portrait-92979391527de122690b71bb.png",
+        "hash": "92979391527de122690b71bb709fd026d87bcc3bd4357c6a3e982b8628c491e7",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2474,8 +2474,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_steam",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_steam-89ce5f46b9d3/fullBody-813a3236637ee9fc7dfebe21.png",
-        "hash": "813a3236637ee9fc7dfebe21c630b9899b5036d7d50e4d9e4a3ecb7cad947671",
+        "path": "auto-entities/utilitycraft_gas_tank_steam-89ce5f46b9d3/fullBody-3318c01c189f040590e71adc.png",
+        "hash": "3318c01c189f040590e71adce5b05a7c28ddd280f83e5a5311c72c5f42bc974a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2509,8 +2509,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_steam",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_steam-89ce5f46b9d3/portrait-2ab2513378e4c97c286384fd.png",
-        "hash": "2ab2513378e4c97c286384fd1b205d11d3dd50787aae55a537db3e2e2a7dd462",
+        "path": "auto-entities/utilitycraft_gas_tank_steam-89ce5f46b9d3/portrait-41426fca281a2dc87340eb2f.png",
+        "hash": "41426fca281a2dc87340eb2fe367be085b3dcbc560e4eeb8a1899b7c5b949d10",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2546,8 +2546,8 @@
       "fullBody": {
         "identifier": "utilitycraft:ghast_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_ghast_bonsai-6c9a9696a1f5/fullBody-d86c2049bcee768f470dfde0.png",
-        "hash": "d86c2049bcee768f470dfde015492b605137da5961f2ba42d0e97058fd2390a2",
+        "path": "auto-entities/utilitycraft_ghast_bonsai-6c9a9696a1f5/fullBody-45e5e130e733e56993f409ef.png",
+        "hash": "45e5e130e733e56993f409ef0a88008668702cf1d7152a54645a2df86ce27cb6",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2583,8 +2583,8 @@
       "portrait": {
         "identifier": "utilitycraft:ghast_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_ghast_bonsai-6c9a9696a1f5/portrait-268c856d1d7a528680931b45.png",
-        "hash": "268c856d1d7a528680931b4512cc0f84888db242ed55158f3a8c91db0f9ceab1",
+        "path": "auto-entities/utilitycraft_ghast_bonsai-6c9a9696a1f5/portrait-e4f5eb6d82ebe01a08cf36a2.png",
+        "hash": "e4f5eb6d82ebe01a08cf36a216f076f4e7daf3cee82eaf379e13f3b48440cb10",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2622,8 +2622,8 @@
       "fullBody": {
         "identifier": "utilitycraft:glass_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glass_bonsai-0dced79ce7d9/fullBody-2fbd54661d53f25b591925f5.png",
-        "hash": "2fbd54661d53f25b591925f5abc3db7117dbf3dfd8e0254f234b553313abe2e2",
+        "path": "auto-entities/utilitycraft_glass_bonsai-0dced79ce7d9/fullBody-a83a6f6caa1dc497e109a5fc.png",
+        "hash": "a83a6f6caa1dc497e109a5fc16f9410b187333f346612646300b163bf4bead3b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2659,8 +2659,8 @@
       "portrait": {
         "identifier": "utilitycraft:glass_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glass_bonsai-0dced79ce7d9/portrait-3d43efd8b2c89b17edf80919.png",
-        "hash": "3d43efd8b2c89b17edf809192d7be894fa919a770c96cf323f25907b9c939683",
+        "path": "auto-entities/utilitycraft_glass_bonsai-0dced79ce7d9/portrait-71eb839072788363dcf5e79b.png",
+        "hash": "71eb839072788363dcf5e79bbc29a300c0da391c7df45234d82b5d1dd3e5ad03",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2698,8 +2698,8 @@
       "fullBody": {
         "identifier": "utilitycraft:glow_berries",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glow_berries-9d39bae18861/fullBody-12ea878c634b40da7abd0e45.png",
-        "hash": "12ea878c634b40da7abd0e459d82590d8bc70e455c395510e3ff9912ac98735f",
+        "path": "auto-entities/utilitycraft_glow_berries-9d39bae18861/fullBody-ef48657ed9076160f511178c.png",
+        "hash": "ef48657ed9076160f511178c89b7e905bae7d2281f000a85f748c4d31dd3f3a9",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2735,8 +2735,8 @@
       "portrait": {
         "identifier": "utilitycraft:glow_berries",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glow_berries-9d39bae18861/portrait-c53349719ea7c9b6a0c9abcd.png",
-        "hash": "c53349719ea7c9b6a0c9abcdfcb34f8e7d3fc55bef617412d1e18384b2756bc3",
+        "path": "auto-entities/utilitycraft_glow_berries-9d39bae18861/portrait-57d36814ed243e9ab8754a99.png",
+        "hash": "57d36814ed243e9ab8754a990b9bbc013721889dc881aab0be6af776234a6d0c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2774,8 +2774,8 @@
       "fullBody": {
         "identifier": "utilitycraft:glowstone_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glowstone_bonsai-a779c33a5456/fullBody-24d8273d517112676cab65dc.png",
-        "hash": "24d8273d517112676cab65dc24b3a496eff663692fef27fc1c2ee09a4101bff3",
+        "path": "auto-entities/utilitycraft_glowstone_bonsai-a779c33a5456/fullBody-ee3f9beba0f7d63395f43a55.png",
+        "hash": "ee3f9beba0f7d63395f43a55dfa043aa12dd5a71ca1c3fae06a1fda6d472fb3c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2811,8 +2811,8 @@
       "portrait": {
         "identifier": "utilitycraft:glowstone_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_glowstone_bonsai-a779c33a5456/portrait-678586ac7e93e9bf9bbde854.png",
-        "hash": "678586ac7e93e9bf9bbde854ea032d09125103daa85cb402c67cf4049e1ae430",
+        "path": "auto-entities/utilitycraft_glowstone_bonsai-a779c33a5456/portrait-7791982f5cc5b3356fa2ef17.png",
+        "hash": "7791982f5cc5b3356fa2ef17e5122acdbbcc4d630eaa5e24fb2a22d38debb474",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2850,8 +2850,8 @@
       "fullBody": {
         "identifier": "utilitycraft:accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_accelerator_clock-220f07d6f711/fullBody-3b5bdb61ea62bf02de9cb6ee.png",
-        "hash": "3b5bdb61ea62bf02de9cb6ee83e20f70545c82ec5a0558dd3352bef0d302284d",
+        "path": "auto-entities/utilitycraft_accelerator_clock-220f07d6f711/fullBody-e1cc58395438397c39f9929c.png",
+        "hash": "e1cc58395438397c39f9929ccbfbf52480d229c2e1eb973d2d3eee85767da697",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2887,8 +2887,8 @@
       "portrait": {
         "identifier": "utilitycraft:accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_accelerator_clock-220f07d6f711/portrait-243d3c36f1981fcdad766ac2.png",
-        "hash": "243d3c36f1981fcdad766ac2a595b06d35fe266b4e779d2bfe5a8477c0267855",
+        "path": "auto-entities/utilitycraft_accelerator_clock-220f07d6f711/portrait-504bc731ba140b999859e41d.png",
+        "hash": "504bc731ba140b999859e41d73d39599a9075bbd30c7ecb96d6f167fe2d5ece7",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2926,8 +2926,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gold_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gold_bonsai-7cbc5da4a5a9/fullBody-4f2218d19d37ac1536ed537d.png",
-        "hash": "4f2218d19d37ac1536ed537dd6f09227c0021da09489f467e8b59f243d64c8c5",
+        "path": "auto-entities/utilitycraft_gold_bonsai-7cbc5da4a5a9/fullBody-e5cad6d2d837bd810662732f.png",
+        "hash": "e5cad6d2d837bd810662732f72117c6b6e0ce24914d5b70c97a7e8ca4f9a9809",
         "settings": {
           "size": 128,
           "lighting": {
@@ -2963,8 +2963,8 @@
       "portrait": {
         "identifier": "utilitycraft:gold_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gold_bonsai-7cbc5da4a5a9/portrait-a811a96c2b233145dffef821.png",
-        "hash": "a811a96c2b233145dffef82133fc92aab7bb98c8b24f2315af5533650341708f",
+        "path": "auto-entities/utilitycraft_gold_bonsai-7cbc5da4a5a9/portrait-6a2ae559a85f9ffadcdf1e17.png",
+        "hash": "6a2ae559a85f9ffadcdf1e17ddf93e6b05956e4924efe6acf2b4111b5c895843",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3002,8 +3002,8 @@
       "fullBody": {
         "identifier": "utilitycraft:grenade",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_grenade-4a2cd9fb6c51/fullBody-6a8d938fe51d40ceb48b5dca.png",
-        "hash": "6a8d938fe51d40ceb48b5dcaa1bd10ab7e0a94da9afbac40eefbed23adac5948",
+        "path": "auto-entities/utilitycraft_grenade-4a2cd9fb6c51/fullBody-67b803f6a761a8bd279dac96.png",
+        "hash": "67b803f6a761a8bd279dac96e089b2242588b5e93225559eae19fda8276ecf5f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3039,8 +3039,8 @@
       "portrait": {
         "identifier": "utilitycraft:grenade",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_grenade-4a2cd9fb6c51/portrait-cf302ce0dcd6c88b8b492a54.png",
-        "hash": "cf302ce0dcd6c88b8b492a5431127c44a384d234b25143780fef34f45781a5dd",
+        "path": "auto-entities/utilitycraft_grenade-4a2cd9fb6c51/portrait-52a548cfa3585cf65035d3c4.png",
+        "hash": "52a548cfa3585cf65035d3c4e97092fed97b0508b185fe2497acf7ee89533d15",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3078,8 +3078,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gunpowder_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gunpowder_bonsai-e1f32c0df0c7/fullBody-3a8288beaa0f030de3ef5ca1.png",
-        "hash": "3a8288beaa0f030de3ef5ca11d35c886fa164c3980f7186397c70fe183c0d3e6",
+        "path": "auto-entities/utilitycraft_gunpowder_bonsai-e1f32c0df0c7/fullBody-aaab73af6853605471477f1e.png",
+        "hash": "aaab73af6853605471477f1eae33eb4cff56b916a0adb5762ed78c9426df60b2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3115,8 +3115,8 @@
       "portrait": {
         "identifier": "utilitycraft:gunpowder_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gunpowder_bonsai-e1f32c0df0c7/portrait-50fadd989dd195ac33d03c96.png",
-        "hash": "50fadd989dd195ac33d03c9621cdc57bca1fedee5330ea59ba339796dd58df83",
+        "path": "auto-entities/utilitycraft_gunpowder_bonsai-e1f32c0df0c7/portrait-a887663c6d91ab51ade39614.png",
+        "hash": "a887663c6d91ab51ade3961499e07eb0cf0506a34b0b3d670ef2bdee52986bbc",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3154,8 +3154,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_heated_saline_coolant_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_heated_saline_coolant_gas-57545deaefac/fullBody-92424a3523d9f5683df34ae9.png",
-        "hash": "92424a3523d9f5683df34ae9e5e63a224aa51bbad9c1af808f0dc649b822afee",
+        "path": "auto-entities/utilitycraft_gas_tank_heated_saline_coolant_gas-57545deaefac/fullBody-fe21de63a19b837cc50716aa.png",
+        "hash": "fe21de63a19b837cc50716aa2fcda4322e85326d7a1a34a4d800df753fbe4457",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3189,8 +3189,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_heated_saline_coolant_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_heated_saline_coolant_gas-57545deaefac/portrait-b1b674fcb8c27261db22ffca.png",
-        "hash": "b1b674fcb8c27261db22ffca559431a3b879f3b05060769f4ea579f39938a4db",
+        "path": "auto-entities/utilitycraft_gas_tank_heated_saline_coolant_gas-57545deaefac/portrait-86279f4b6ff910add06e9a4f.png",
+        "hash": "86279f4b6ff910add06e9a4fd93a84b0eb5dab63201da5fb4655b7b49be367b4",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3226,8 +3226,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_heavy_water",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_heavy_water-07945092f44e/fullBody-5f19705fc60dfc4f3f8edf34.png",
-        "hash": "5f19705fc60dfc4f3f8edf345f442ee80b91a6b1025bbda7ac94964b299642c1",
+        "path": "auto-entities/utilitycraft_fluid_tank_heavy_water-07945092f44e/fullBody-f9a5f5508354edfff6291e92.png",
+        "hash": "f9a5f5508354edfff6291e923820899a9ee21362c9a47bbf5fd8b9619aaae958",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3261,8 +3261,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_heavy_water",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_heavy_water-07945092f44e/portrait-da9c828e7a12facc4121d527.png",
-        "hash": "da9c828e7a12facc4121d527cff2f90565c84e1edf19589a80d014957330b10c",
+        "path": "auto-entities/utilitycraft_fluid_tank_heavy_water-07945092f44e/portrait-4d158c24e4ef8a3001015995.png",
+        "hash": "4d158c24e4ef8a30010159950fe67628918dd1d1de2e7ad6ee1dc3ebe57a6700",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3298,8 +3298,8 @@
       "fullBody": {
         "identifier": "utilitycraft:honey_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_honey_bonsai-577ce5ae9ab7/fullBody-13a33ed21d64741884693d22.png",
-        "hash": "13a33ed21d64741884693d22b7aa5dc06ae2707b39e15949eb26b192baa4aa8b",
+        "path": "auto-entities/utilitycraft_honey_bonsai-577ce5ae9ab7/fullBody-5abc71fa3079bb68aff9b5fc.png",
+        "hash": "5abc71fa3079bb68aff9b5fcbeb51c812765ee8cc1aee6741c525b18020dfbf5",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3335,8 +3335,8 @@
       "portrait": {
         "identifier": "utilitycraft:honey_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_honey_bonsai-577ce5ae9ab7/portrait-cc206c1068647d4bb8a9057a.png",
-        "hash": "cc206c1068647d4bb8a9057a193f467d8d6befff0ada841db604870854ccbdae",
+        "path": "auto-entities/utilitycraft_honey_bonsai-577ce5ae9ab7/portrait-4c7a2240d7102ba5ede23c60.png",
+        "hash": "4c7a2240d7102ba5ede23c60d834cd57bf645959515960a4eda288f437dd87b7",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3374,8 +3374,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_hydrogen_fluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_fluoride_gas-496d69186880/fullBody-3ca061832844720622ebe13f.png",
-        "hash": "3ca061832844720622ebe13fd3968453b0ba912a89d012a096b34ad531a6c9ec",
+        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_fluoride_gas-496d69186880/fullBody-159fe0f4d25d0b42f29ce0a4.png",
+        "hash": "159fe0f4d25d0b42f29ce0a4aa3b2dc101cbb1d7d6c6e3241112f4b81b666664",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3409,8 +3409,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_hydrogen_fluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_fluoride_gas-496d69186880/portrait-315c50d52033a65af4e82208.png",
-        "hash": "315c50d52033a65af4e8220858ad345ba580120b224f1efbe62103fbaa4a4fef",
+        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_fluoride_gas-496d69186880/portrait-b4778b3e3fce4278b41df1ca.png",
+        "hash": "b4778b3e3fce4278b41df1cad04b4a3373a79f136f467342e1a50681179d3e99",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3446,8 +3446,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_hydrogen_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_gas-615d73ddd9a5/fullBody-5a8119490e6cd3549b24fbfa.png",
-        "hash": "5a8119490e6cd3549b24fbfa8513727535ff56e4805126ba0d44dbec0cb5d859",
+        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_gas-615d73ddd9a5/fullBody-3eb1232d447b766539f62be6.png",
+        "hash": "3eb1232d447b766539f62be6d80581b661f962a57aff40d40a8442b101ebaaa1",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3481,8 +3481,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_hydrogen_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_gas-615d73ddd9a5/portrait-02cb40e3e5b18974c9f51266.png",
-        "hash": "02cb40e3e5b18974c9f512662679dd7ea8a1c06af82726454c111b54c5fccb44",
+        "path": "auto-entities/utilitycraft_gas_tank_hydrogen_gas-615d73ddd9a5/portrait-6935dda714589b5dd4c4503e.png",
+        "hash": "6935dda714589b5dd4c4503e494a5f42585a1ea198c1678c6dbce675f8131465",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3518,8 +3518,8 @@
       "fullBody": {
         "identifier": "utilitycraft:iron_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_iron_bonsai-45ae9dfeb127/fullBody-412bff6364fc6dcfc3ff8997.png",
-        "hash": "412bff6364fc6dcfc3ff899756b21d0bab2b9835126117af15751470adad6150",
+        "path": "auto-entities/utilitycraft_iron_bonsai-45ae9dfeb127/fullBody-82bd38f0b94ae39e8d3e1ca8.png",
+        "hash": "82bd38f0b94ae39e8d3e1ca8cda77fcea0354038d4410ba95da114c72a1a6126",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3555,8 +3555,8 @@
       "portrait": {
         "identifier": "utilitycraft:iron_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_iron_bonsai-45ae9dfeb127/portrait-3c3566a434edbf5dfac05193.png",
-        "hash": "3c3566a434edbf5dfac05193d7506b80bde0d562c79b6f734dcc5e530eea735a",
+        "path": "auto-entities/utilitycraft_iron_bonsai-45ae9dfeb127/portrait-792bcf0fdf3b575cb8e7dfa0.png",
+        "hash": "792bcf0fdf3b575cb8e7dfa0c77d3204814d5dd5a54e33cc4a1509d3b761434c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3594,8 +3594,8 @@
       "fullBody": {
         "identifier": "utilitycraft:jungle_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/fullBody-0444715f6a67313f909fd13b.png",
-        "hash": "0444715f6a67313f909fd13b5a3f9fcd24110cfe9e36bdaa81806bdf0e985203",
+        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/fullBody-34f4455e4c2d192927265a88.png",
+        "hash": "34f4455e4c2d192927265a887a6f60d984d1b2520c0f373e0ffd3243aad0cdf3",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3631,8 +3631,8 @@
       "portrait": {
         "identifier": "utilitycraft:jungle_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/portrait-9a27948d94fbcd4d710cd6a1.png",
-        "hash": "9a27948d94fbcd4d710cd6a1dd4f64e5615bf45660ea44487721cc401daecf17",
+        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/portrait-ca83b0a7e7f7579d2bf43b23.png",
+        "hash": "ca83b0a7e7f7579d2bf43b23f96c35e5da4f84684b68a2e53706384c953a24ea",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3670,8 +3670,8 @@
       "fullBody": {
         "identifier": "utilitycraft:kelp",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/fullBody-e14d414b598cb2cbe87a4f6f.png",
-        "hash": "e14d414b598cb2cbe87a4f6f2387df2472620b86e2e2db7d515f370686c07389",
+        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/fullBody-b313d9a6495076c0dc6e3b0a.png",
+        "hash": "b313d9a6495076c0dc6e3b0a3f4c2593b49dbc2d631a847762783efb88a5a800",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3707,8 +3707,8 @@
       "portrait": {
         "identifier": "utilitycraft:kelp",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/portrait-7635d97b76077ffcb0c75b40.png",
-        "hash": "7635d97b76077ffcb0c75b4056d9b6a39b2c72c85cd6f965fffa67d5ad090bdf",
+        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/portrait-fe9b69372b707d943bcd378b.png",
+        "hash": "fe9b69372b707d943bcd378b873bf6a3430101ae34ba7cb9df96890be89ec88e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3746,8 +3746,8 @@
       "fullBody": {
         "identifier": "utilitycraft:lapis_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_lapis_bonsai-afb1118082d0/fullBody-b29849b7217173c379373d63.png",
-        "hash": "b29849b7217173c379373d63c297a325a1b311d8d4ea668efd604b9226681d35",
+        "path": "auto-entities/utilitycraft_lapis_bonsai-afb1118082d0/fullBody-da756b8acbe766db58bd3fb8.png",
+        "hash": "da756b8acbe766db58bd3fb8116783e195a84aaabd4bf59170774769aeb6fa22",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3783,8 +3783,8 @@
       "portrait": {
         "identifier": "utilitycraft:lapis_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_lapis_bonsai-afb1118082d0/portrait-e03ce519fabd5cadc64cc21d.png",
-        "hash": "e03ce519fabd5cadc64cc21d5be14683a5b16834f20db1330b57917d086dc70d",
+        "path": "auto-entities/utilitycraft_lapis_bonsai-afb1118082d0/portrait-b545c3d41c53c3b5a7c333bc.png",
+        "hash": "b545c3d41c53c3b5a7c333bc09d2737be20eecee592a908898449162e59a0301",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3822,8 +3822,8 @@
       "fullBody": {
         "identifier": "utilitycraft:lava_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_lava_bonsai-c1bedeb5faf5/fullBody-a5948c88a023d60ac58c76e1.png",
-        "hash": "a5948c88a023d60ac58c76e1a1d1ddca5fbcd1d0598fb4f99fbe5cef7d806978",
+        "path": "auto-entities/utilitycraft_lava_bonsai-c1bedeb5faf5/fullBody-d9ba21d7a41463217d6826b0.png",
+        "hash": "d9ba21d7a41463217d6826b0786407c852a58f6a00169be44ffea7b9630a4dca",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3859,8 +3859,8 @@
       "portrait": {
         "identifier": "utilitycraft:lava_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_lava_bonsai-c1bedeb5faf5/portrait-965dc96072082840a0eaddec.png",
-        "hash": "965dc96072082840a0eaddec97eb2642c80fa7c79710181c2de705e5645604bf",
+        "path": "auto-entities/utilitycraft_lava_bonsai-c1bedeb5faf5/portrait-4c43ec3c40360b5368462317.png",
+        "hash": "4c43ec3c40360b5368462317c4510db7b66ecb0db99c4dde1d916c9ac218321a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3898,8 +3898,8 @@
       "fullBody": {
         "identifier": "utilitycraft:leather_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_leather_bonsai-bd1673f0b20d/fullBody-79e52cd7c64594c0d40869c9.png",
-        "hash": "79e52cd7c64594c0d40869c968b7de5f7e96beeca432a96e35577f2e4b64f9c4",
+        "path": "auto-entities/utilitycraft_leather_bonsai-bd1673f0b20d/fullBody-39910c81df7ccca27d257331.png",
+        "hash": "39910c81df7ccca27d257331750bbc55870853666a07189c50efc0707a6dedfa",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3935,8 +3935,8 @@
       "portrait": {
         "identifier": "utilitycraft:leather_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_leather_bonsai-bd1673f0b20d/portrait-d4f7bee999675e9508cbbfb3.png",
-        "hash": "d4f7bee999675e9508cbbfb3035435e8c31cd8f5641e5d484039984c178845e8",
+        "path": "auto-entities/utilitycraft_leather_bonsai-bd1673f0b20d/portrait-16407dd2e9e0f4a7d040845b.png",
+        "hash": "16407dd2e9e0f4a7d040845b8bd35873bda25750780211dd4e8104fae7db1470",
         "settings": {
           "size": 128,
           "lighting": {
@@ -3974,8 +3974,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mangrove_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/fullBody-026b5a1de7fd281201b29881.png",
-        "hash": "026b5a1de7fd281201b2988107648deb1a767dac49789e7d3f5e5498b9be3f7c",
+        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/fullBody-cc4554f995ee3620c078d94b.png",
+        "hash": "cc4554f995ee3620c078d94bbe01c7a4220cd01ee38c9897c5b42566d2bda667",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4011,8 +4011,8 @@
       "portrait": {
         "identifier": "utilitycraft:mangrove_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/portrait-93f26a7d5793d2cf02499db4.png",
-        "hash": "93f26a7d5793d2cf02499db47beed079c867e00fffa59489bf870596f1e15b16",
+        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/portrait-e01275885bbf06afcc59ba80.png",
+        "hash": "e01275885bbf06afcc59ba804c5a51b1d410e0facbb8e7caab7ee87d91dfdda8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4050,8 +4050,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_blaze",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_blaze-f98a9427125e/fullBody-26516df77b232ca9d6b16a40.png",
-        "hash": "26516df77b232ca9d6b16a405a88ccd6013304c6bdc5ad3939e81a5237b58f75",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_blaze-f98a9427125e/fullBody-0331dae4dc4c2d6e1a49286e.png",
+        "hash": "0331dae4dc4c2d6e1a49286e85ac3d33671ba51e7826b4a4b5b5c76af69fde41",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4085,8 +4085,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_blaze",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_blaze-f98a9427125e/portrait-aae5c898ad39712d40632c8b.png",
-        "hash": "aae5c898ad39712d40632c8b8d7e154d1eae5c80f003760b05711b5bc242e2af",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_blaze-f98a9427125e/portrait-2e1dca186621f74f2927621b.png",
+        "hash": "2e1dca186621f74f2927621bcb178c70204096a8f8bc63c59ba94be6223d4cc1",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4122,8 +4122,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_chicken",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_chicken-3a1809a83a37/fullBody-3a7edd5b7ffe4481fd02ccde.png",
-        "hash": "3a7edd5b7ffe4481fd02ccde667f5330f2de53b25c529673929577c25166439c",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_chicken-3a1809a83a37/fullBody-61c085a395d58856dbf12fd6.png",
+        "hash": "61c085a395d58856dbf12fd6fe670df17d9c701d8178ee4696d87a813a7ad623",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4157,8 +4157,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_chicken",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_chicken-3a1809a83a37/portrait-7c028942525fad12eb7aa1ae.png",
-        "hash": "7c028942525fad12eb7aa1aea2b2ed52eb2c6d1144f88fc1e57568592520bdb7",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_chicken-3a1809a83a37/portrait-d480f23bf94f4ed017af552a.png",
+        "hash": "d480f23bf94f4ed017af552a24b728485fa9e7d32078a20bc1e9e61c8392d128",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4194,8 +4194,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_cow",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_cow-21bde4bd2157/fullBody-410523909b43dfb95de56676.png",
-        "hash": "410523909b43dfb95de56676fb1e1a4734500cac8b8f86e68b5cc9ae950fcc61",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_cow-21bde4bd2157/fullBody-6ec8be24e9639b2f58f40c10.png",
+        "hash": "6ec8be24e9639b2f58f40c1098d376773187b3751ed0f1dc9eb949921f7461fe",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4229,8 +4229,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_cow",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_cow-21bde4bd2157/portrait-3f15e3d12f16fb5a286eda13.png",
-        "hash": "3f15e3d12f16fb5a286eda13288372e14926041cf73d2d9efc59892d220b00ae",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_cow-21bde4bd2157/portrait-1d4883587a4b75409a7c5d90.png",
+        "hash": "1d4883587a4b75409a7c5d90b4576b479c408768ce5c2923fbe136d307d47114",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4266,8 +4266,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_creeper",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_creeper-5b57c8a0692e/fullBody-f2d7dd7379ea0d5bdd445a81.png",
-        "hash": "f2d7dd7379ea0d5bdd445a817f6974686459a479b810b933d31993115f2143e5",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_creeper-5b57c8a0692e/fullBody-c1093c24fe88fac639da9a33.png",
+        "hash": "c1093c24fe88fac639da9a33ad8645069ffede465e09ad1cab40ebada57a74ea",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4301,8 +4301,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_creeper",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_creeper-5b57c8a0692e/portrait-061abdea63fc382d10a9b4c9.png",
-        "hash": "061abdea63fc382d10a9b4c910e5e7c1502b9826581c7740811da373ac9cf4a7",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_creeper-5b57c8a0692e/portrait-d247ccc9d91d57fd4f3ae7bb.png",
+        "hash": "d247ccc9d91d57fd4f3ae7bbbe70f4cf3eea1258e11cd1b8b13ad8142bb4a07b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4338,8 +4338,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_enderman",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_enderman-3a4489bfaef2/fullBody-ccea93d145b44b026180a836.png",
-        "hash": "ccea93d145b44b026180a836783d5ad45f31c7cd353c0c1eb4b67e97ed76450e",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_enderman-3a4489bfaef2/fullBody-4560cd771e929987ed4264d4.png",
+        "hash": "4560cd771e929987ed4264d42795407ebf94e4241fb0557c9947d1a800bc0a58",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4373,8 +4373,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_enderman",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_enderman-3a4489bfaef2/portrait-a058e72a6e4c1ec2af645458.png",
-        "hash": "a058e72a6e4c1ec2af645458b956543e4fe68fb3348557c7b0939ad5ef45d45b",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_enderman-3a4489bfaef2/portrait-0752f0ed7aa765c1331adba6.png",
+        "hash": "0752f0ed7aa765c1331adba67889f80278cb0f9847cf15b1358f0805315e609e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4410,8 +4410,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_hoglin",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_hoglin-94f987826c4a/fullBody-5b3fb5dfb9481af3da57c507.png",
-        "hash": "5b3fb5dfb9481af3da57c507e3f33eccc4c3ccec1f85a02038fc22cd49c8a50a",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_hoglin-94f987826c4a/fullBody-85d07f30246b512bc2d13172.png",
+        "hash": "85d07f30246b512bc2d13172d32303420c88d6d944d761ef222ad1d93dbfe683",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4445,8 +4445,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_hoglin",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_hoglin-94f987826c4a/portrait-1be47c9bf9b06bc1ba8d085c.png",
-        "hash": "1be47c9bf9b06bc1ba8d085c0a6a99e9bdedc08176661cd037710cbf05b3fff4",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_hoglin-94f987826c4a/portrait-1b654c603c428c015c2fba7d.png",
+        "hash": "1b654c603c428c015c2fba7dd8b5d1b7ba8d9525809f24a61c05313eddeb2578",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4482,8 +4482,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_magma_cube",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_magma_cube-7b28041851b3/fullBody-c1f089a93b4708e5b6fd77ab.png",
-        "hash": "c1f089a93b4708e5b6fd77ab450061c6404e680c1c87ce65fc8672fc7e42504f",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_magma_cube-7b28041851b3/fullBody-f9a07b2b7190e2c882a59fd8.png",
+        "hash": "f9a07b2b7190e2c882a59fd8c9046164e12757421eb942af39e7da2139d332fa",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4517,8 +4517,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_magma_cube",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_magma_cube-7b28041851b3/portrait-0ba1a7c48f9b882d5ac7d680.png",
-        "hash": "0ba1a7c48f9b882d5ac7d680379ad7a48973b5df5deca9f789d8cf7c444809cb",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_magma_cube-7b28041851b3/portrait-33928ce903e14f99636b5db1.png",
+        "hash": "33928ce903e14f99636b5db1cb5b0a83d5594731c4a93b8cf49aa9fcfbf5510a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4554,8 +4554,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_mooshroom",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_mooshroom-6250580d51e4/fullBody-a7508707f9955e4dcbd817d2.png",
-        "hash": "a7508707f9955e4dcbd817d21f020638fb45eb9c36dc2872301498daf5533496",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_mooshroom-6250580d51e4/fullBody-5ef24d79d8c4989029865e09.png",
+        "hash": "5ef24d79d8c4989029865e0966ffacdfe3ff391d7688d9faa5803de72735f7a4",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4589,8 +4589,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_mooshroom",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_mooshroom-6250580d51e4/portrait-db24d98274d4ae02372d83af.png",
-        "hash": "db24d98274d4ae02372d83afdd5a2ddc05a8f7878e06e29f3b770dd3fc6cf90a",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_mooshroom-6250580d51e4/portrait-e098184ff5da766446da1920.png",
+        "hash": "e098184ff5da766446da1920910d7eeb1d0f368f8e4d4687d0eecbbf38822fe1",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4626,8 +4626,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_pig",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_pig-789810c9780c/fullBody-d52b9807e91d88ee7abd57f1.png",
-        "hash": "d52b9807e91d88ee7abd57f1b9a8923685aa23682a746fc369a8b9b1cbfe94eb",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_pig-789810c9780c/fullBody-68179de4bfe57ee8a7991a49.png",
+        "hash": "68179de4bfe57ee8a7991a4964244165244b8b2c82de5ee370cf96312bbc0eff",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4661,8 +4661,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_pig",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_pig-789810c9780c/portrait-329b869d6eecee3cc41177d7.png",
-        "hash": "329b869d6eecee3cc41177d7973a49078e83cbe46bf9829661cb8d88e6555034",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_pig-789810c9780c/portrait-f8b409cf09fe1df8f0250526.png",
+        "hash": "f8b409cf09fe1df8f02505268a301d15f27e7a466b45ec00b75c3ad80094d376",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4698,8 +4698,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_sheep",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_sheep-92a2c6c5d351/fullBody-f78f1f13f5d2e8c61062a5a1.png",
-        "hash": "f78f1f13f5d2e8c61062a5a19ebaf6c18ae57e0ce32af35d0bc3070287ddcb9f",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_sheep-92a2c6c5d351/fullBody-489fdb071c9a7f2688fe5e32.png",
+        "hash": "489fdb071c9a7f2688fe5e3230144c478816554bc33692f129b86c517da868ed",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4733,8 +4733,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_sheep",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_sheep-92a2c6c5d351/portrait-4647ee7cb6249041c1f27559.png",
-        "hash": "4647ee7cb6249041c1f2755938474e01cfb19b20fe64cfcf80cafdc821a230e8",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_sheep-92a2c6c5d351/portrait-41b21a7e3523d7be6c659f9c.png",
+        "hash": "41b21a7e3523d7be6c659f9cd103f6881973c506a5c86c601bc547c56e0d1186",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4770,8 +4770,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_skeleton",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_skeleton-8430a9d61354/fullBody-6a61375e93867f5df5f6db1f.png",
-        "hash": "6a61375e93867f5df5f6db1f6ce66ed6bc58351a147ed299f3ea7e6e4316a03a",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_skeleton-8430a9d61354/fullBody-d586f190adf0cf3604bd2def.png",
+        "hash": "d586f190adf0cf3604bd2def4c045e287e50051576461715cc593357eb834a5c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4805,8 +4805,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_skeleton",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_skeleton-8430a9d61354/portrait-ca06c4b20fde867fe30aaf8c.png",
-        "hash": "ca06c4b20fde867fe30aaf8cfde4c1743497d62ed2d1f22e029846685cfe4f5f",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_skeleton-8430a9d61354/portrait-640b2422d207c67b3eff1e19.png",
+        "hash": "640b2422d207c67b3eff1e19163af020a10277939508c340d855f7b7f70935e9",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4842,8 +4842,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_slime",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_slime-018a94fa1006/fullBody-e3c44b4f81e484e8dc5a031a.png",
-        "hash": "e3c44b4f81e484e8dc5a031aceca3b9f27e566ad345854433a56f3cd64b78056",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_slime-018a94fa1006/fullBody-3ad1d7830c612766bcda53a7.png",
+        "hash": "3ad1d7830c612766bcda53a7acd6fac0607471a3f0f5b14883655e7ead4e421f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4877,8 +4877,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_slime",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_slime-018a94fa1006/portrait-352a8ba25b51268b526040de.png",
-        "hash": "352a8ba25b51268b526040dee4b4d41f21939a62e8a1bec9c4d9c48afbdead09",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_slime-018a94fa1006/portrait-0e47715bbba344103eb7c0be.png",
+        "hash": "0e47715bbba344103eb7c0beb401fad57ef00fce90eb805f9ee02a7801ff2173",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4914,8 +4914,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_spider",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_spider-24397ea203dd/fullBody-c8c72dc4794f4199fca9308b.png",
-        "hash": "c8c72dc4794f4199fca9308b4ed8943fe70daa46fe0e6d582f03264bedf271ec",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_spider-24397ea203dd/fullBody-dc24ba3ba4f31e22c85b7147.png",
+        "hash": "dc24ba3ba4f31e22c85b7147cdf401c2a27cb18893d6fcd34222c49a0ba14aef",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4949,8 +4949,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_spider",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_spider-24397ea203dd/portrait-76a5314df28a317669d30b31.png",
-        "hash": "76a5314df28a317669d30b311df2745faa059950ca85324fbdd6e5c1460c7bc3",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_spider-24397ea203dd/portrait-3098971c228ce64351f7eb76.png",
+        "hash": "3098971c228ce64351f7eb76622470d86f2f272a282b9511e5f11323b3ba2059",
         "settings": {
           "size": 128,
           "lighting": {
@@ -4986,8 +4986,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_wither_skeleton",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_wither_skeleton-13c8f5c639bf/fullBody-5c5828ccd75b2fafb10a43df.png",
-        "hash": "5c5828ccd75b2fafb10a43df0c9b2466f70cfe28c9ad4725d1bf29294731b9bf",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_wither_skeleton-13c8f5c639bf/fullBody-509c3ef831f92e5d6814494e.png",
+        "hash": "509c3ef831f92e5d6814494e422a1bb8f90379d3c83d55564828b17d8929df4f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5021,8 +5021,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_wither_skeleton",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_wither_skeleton-13c8f5c639bf/portrait-c6204f25a68009978ea4d4dd.png",
-        "hash": "c6204f25a68009978ea4d4dd80e0d2681b4d63c2edf104268c2d2b8b23e2a2ea",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_wither_skeleton-13c8f5c639bf/portrait-667c9477c0eaca5b963b33ce.png",
+        "hash": "667c9477c0eaca5b963b33ce66ee0847c47abd68a6976689b6f71c371db9ea51",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5058,8 +5058,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mechanical_spawner_zombie",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/fullBody-aab180b756dbb7d039a7805c.png",
-        "hash": "aab180b756dbb7d039a7805c7236e4c9ac35be246c6cd472f4810ea3dae5efa1",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/fullBody-c3be7182c273bfa59d86a41b.png",
+        "hash": "c3be7182c273bfa59d86a41bcec6e7304baf477611db1788ad4b01798d1ef54e",
         "settings": {
           "size": 128,
           "head": [
@@ -5096,8 +5096,8 @@
       "portrait": {
         "identifier": "utilitycraft:mechanical_spawner_zombie",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/portrait-1449cc2c9efc53415977bac7.png",
-        "hash": "1449cc2c9efc53415977bac7997f5c8c0a1845d11a3051bfc77cbdeb21f98fe0",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/portrait-f686894d71f16b9f8fb004f4.png",
+        "hash": "f686894d71f16b9f8fb004f42bf057d7532fa49ddc79a5d4102ce50ebd0a3f01",
         "settings": {
           "size": 128,
           "head": [
@@ -5134,8 +5134,8 @@
       "face": {
         "identifier": "utilitycraft:mechanical_spawner_zombie",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/face-c69b413bc96390d029a26ebb.png",
-        "hash": "c69b413bc96390d029a26ebbdac3e1727e4475d97adb742084d0e6f93824fc46",
+        "path": "auto-entities/utilitycraft_mechanical_spawner_zombie-a72e4b4ec175/face-76111f46580f3a402853cb49.png",
+        "hash": "76111f46580f3a402853cb49492a384a1e6879f4b65282a552e7766717d0fae0",
         "settings": {
           "size": 128,
           "head": [
@@ -5174,8 +5174,8 @@
       "fullBody": {
         "identifier": "utilitycraft:melon",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/fullBody-cb4c2f1fb8f1ebe70798d855.png",
-        "hash": "cb4c2f1fb8f1ebe70798d8556a1e9c78c28c9627bacdad4f3369d65f92460252",
+        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/fullBody-8ca3b64486aba27434a9575e.png",
+        "hash": "8ca3b64486aba27434a9575e8b53cd8d39a2e69507eccd55a967ad2af36a338d",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5211,8 +5211,8 @@
       "portrait": {
         "identifier": "utilitycraft:melon",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/portrait-36e86b55ba007add7a1ac0b0.png",
-        "hash": "36e86b55ba007add7a1ac0b0ee71b99f5031890313234d0a079c4f55b83c282a",
+        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/portrait-1b823bb167f48d7f4f609892.png",
+        "hash": "1b823bb167f48d7f4f609892ea76cfd1a4ae72f88000619194eb4645ecf2d8cf",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5250,8 +5250,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_methane_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_methane_gas-2491334e0b59/fullBody-e7546653accb32804e33d220.png",
-        "hash": "e7546653accb32804e33d2200bf402fedc9e9d97db6e4cbe340e1397c1b78d4d",
+        "path": "auto-entities/utilitycraft_gas_tank_methane_gas-2491334e0b59/fullBody-dcdad349f95a33e64e510633.png",
+        "hash": "dcdad349f95a33e64e5106333ba8bd2b622af0c3d5c56989f8f6639187741b14",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5285,8 +5285,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_methane_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_methane_gas-2491334e0b59/portrait-5c99abeb51bec7cf72fc5a5b.png",
-        "hash": "5c99abeb51bec7cf72fc5a5be9c9efb3bf62d20058a414406b5ab169142548f2",
+        "path": "auto-entities/utilitycraft_gas_tank_methane_gas-2491334e0b59/portrait-2bac872b3260ccc4dcfe90d6.png",
+        "hash": "2bac872b3260ccc4dcfe90d6176fbad9a1d0b5aab7d97f6abbe643d270fc9406",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5322,8 +5322,8 @@
       "fullBody": {
         "identifier": "utilitycraft:mushroom",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/fullBody-bf42e96a9bfea64da7d5ecd1.png",
-        "hash": "bf42e96a9bfea64da7d5ecd199f7f66a0372f793d247a9568a56c8ac544fd7e7",
+        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/fullBody-a24f24eba37ddd2edd1f9dba.png",
+        "hash": "a24f24eba37ddd2edd1f9dba579a3428685724ce8619b3ec2599ea214ae3631c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5359,8 +5359,8 @@
       "portrait": {
         "identifier": "utilitycraft:mushroom",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/portrait-983f045281a8cb3a150c433d.png",
-        "hash": "983f045281a8cb3a150c433d062f5f3ce73698f09619169806915b8d73ac6dd2",
+        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/portrait-4f077fac904b4903c950635e.png",
+        "hash": "4f077fac904b4903c950635e1a9a9994283533a707bca16b932dfa8ab09687b8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5398,8 +5398,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_natural_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_natural_uranium_hexafluoride_gas-6bbeb615c112/fullBody-abfd2d4d54c6c5e04137fe7a.png",
-        "hash": "abfd2d4d54c6c5e04137fe7a3086a2975c76e53181b6b07850529f764135e25d",
+        "path": "auto-entities/utilitycraft_gas_tank_natural_uranium_hexafluoride_gas-6bbeb615c112/fullBody-62db9ba75985acbf57752159.png",
+        "hash": "62db9ba75985acbf57752159dc63cd3e95b830356aaf7c44f0a5496aa47685cf",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5433,8 +5433,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_natural_uranium_hexafluoride_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_natural_uranium_hexafluoride_gas-6bbeb615c112/portrait-563799e851e88abad159a86c.png",
-        "hash": "563799e851e88abad159a86c5ae4b92c4e8b72219fb80ae5692a00c2b289ecbe",
+        "path": "auto-entities/utilitycraft_gas_tank_natural_uranium_hexafluoride_gas-6bbeb615c112/portrait-e03917abe7615483fccbf8c8.png",
+        "hash": "e03917abe7615483fccbf8c8613f2529dcee9191be87dc6feccc177f607bb703",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5470,8 +5470,8 @@
       "fullBody": {
         "identifier": "utilitycraft:nether_star_accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_nether_star_accelerator_clock-ed4b6dfd5df2/fullBody-4d1109b3b544a28908dac304.png",
-        "hash": "4d1109b3b544a28908dac304b03e997d99ab823c3d3b0828e3b4cdb5824cd3d2",
+        "path": "auto-entities/utilitycraft_nether_star_accelerator_clock-ed4b6dfd5df2/fullBody-dcb9558d92d66bfaaefc7d7c.png",
+        "hash": "dcb9558d92d66bfaaefc7d7c5aa00165419252d09e838b1cca26ae7a62c486ce",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5507,8 +5507,8 @@
       "portrait": {
         "identifier": "utilitycraft:nether_star_accelerator_clock",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_nether_star_accelerator_clock-ed4b6dfd5df2/portrait-d3aa223790b07eb8397d6308.png",
-        "hash": "d3aa223790b07eb8397d63083fa03d4b3460d55994b6ac9310e6dc5fb178622a",
+        "path": "auto-entities/utilitycraft_nether_star_accelerator_clock-ed4b6dfd5df2/portrait-63af76860d27fe4e10887f00.png",
+        "hash": "63af76860d27fe4e10887f0099821a4c93911ff8f6111d94702d279b09fa3af2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5546,8 +5546,8 @@
       "fullBody": {
         "identifier": "utilitycraft:nether_star_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_nether_star_bonsai-08afe80fb995/fullBody-e019d35bfa866e7e32585cc8.png",
-        "hash": "e019d35bfa866e7e32585cc8530448946b9fe03ca464a7f793dbcf2cfd57f3d9",
+        "path": "auto-entities/utilitycraft_nether_star_bonsai-08afe80fb995/fullBody-6d94e4cfb2618001badcfa18.png",
+        "hash": "6d94e4cfb2618001badcfa1850b953c2148552ab78ac1c1e9c084572c6c8b053",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5585,8 +5585,8 @@
       "fullBody": {
         "identifier": "utilitycraft:nether_wart",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/fullBody-adcc1171bdfb545a007d3dee.png",
-        "hash": "adcc1171bdfb545a007d3deeba9b1f8e5746521e9a3ecfdedb6679cff0dce644",
+        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/fullBody-c4874884e8925c9d7a32a377.png",
+        "hash": "c4874884e8925c9d7a32a3777d6d96936a347a5e91cef568ec19bfcf5fb0d314",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5622,8 +5622,8 @@
       "portrait": {
         "identifier": "utilitycraft:nether_wart",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/portrait-c526eab7b80c39df6db779a2.png",
-        "hash": "c526eab7b80c39df6db779a2868b6f421f074c5487a1ef2b0c7c353919f3dd68",
+        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/portrait-8cd3e6d53a2458b62fa35228.png",
+        "hash": "8cd3e6d53a2458b62fa35228769f36564fbaf808870f3a3c6adf38a9bacfdb40",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5661,8 +5661,8 @@
       "fullBody": {
         "identifier": "utilitycraft:netherite_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_netherite_bonsai-d35d5eefbe5c/fullBody-1f22270bccf0bb5024375d39.png",
-        "hash": "1f22270bccf0bb5024375d39e73ffcbe7b4df03240f12a3b79d874f89422aad3",
+        "path": "auto-entities/utilitycraft_netherite_bonsai-d35d5eefbe5c/fullBody-d92cf1c8ade0d735a3d5e159.png",
+        "hash": "d92cf1c8ade0d735a3d5e1597fdede51bd6e8a83a066f86df6fe9b5c4d42743b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5698,8 +5698,8 @@
       "portrait": {
         "identifier": "utilitycraft:netherite_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_netherite_bonsai-d35d5eefbe5c/portrait-39cc504fefe687edde6183c9.png",
-        "hash": "39cc504fefe687edde6183c92c770aa3d423e4cf01ad17a56bc1ed546ca8d029",
+        "path": "auto-entities/utilitycraft_netherite_bonsai-d35d5eefbe5c/portrait-3d981a9d915f74bd0afdc765.png",
+        "hash": "3d981a9d915f74bd0afdc76538f9da682c927374cc313b6e13f8dac8737b68c2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5737,8 +5737,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_nuclear_waste_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_nuclear_waste_gas-6f6f489fb77f/fullBody-a525375aceb05f3bbf6f0b6f.png",
-        "hash": "a525375aceb05f3bbf6f0b6fa613918b36ec423e7b8eceeae0e1abcdf5d4b534",
+        "path": "auto-entities/utilitycraft_gas_tank_nuclear_waste_gas-6f6f489fb77f/fullBody-64dedf22028353fb33106e82.png",
+        "hash": "64dedf22028353fb33106e82c346eeb4a330a58ec8b48255f4e5f76c6cf17a4b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5772,8 +5772,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_nuclear_waste_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_nuclear_waste_gas-6f6f489fb77f/portrait-880fd1dcd9e04005a3178ba0.png",
-        "hash": "880fd1dcd9e04005a3178ba0e1f00cb0b42292f5a1e4aa27e98983a9f1cbcf86",
+        "path": "auto-entities/utilitycraft_gas_tank_nuclear_waste_gas-6f6f489fb77f/portrait-355cf4e71bf818239a21ec83.png",
+        "hash": "355cf4e71bf818239a21ec83aea3c79a90af2712637808d0ec580179fbdb0932",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5809,8 +5809,8 @@
       "fullBody": {
         "identifier": "utilitycraft:oak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/fullBody-e8954d4bac6e3a4fcd5d4a24.png",
-        "hash": "e8954d4bac6e3a4fcd5d4a246889c253dacde5852d5b5f1a347f5ef013cbd488",
+        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/fullBody-11ec2da3459c4783acfde9fd.png",
+        "hash": "11ec2da3459c4783acfde9fd240ac5fa1448be6a78ed2488234d85c2ff5593d2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5846,8 +5846,8 @@
       "portrait": {
         "identifier": "utilitycraft:oak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/portrait-4f0fb34091f7f6235559bb74.png",
-        "hash": "4f0fb34091f7f6235559bb7491ef5ab3b74848fbbd19623394ec751cb77e0916",
+        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/portrait-45d61b8e4a85bc6f7b315aa4.png",
+        "hash": "45d61b8e4a85bc6f7b315aa43da01718dd05300764805d2252748c740d055c86",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5885,8 +5885,8 @@
       "fullBody": {
         "identifier": "utilitycraft:obsidian_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_obsidian_bonsai-88bdf98f8d5e/fullBody-27a23abd0f41093a213041e6.png",
-        "hash": "27a23abd0f41093a213041e66375a3aaa28f207166dbe040ebe0de1abedaa91b",
+        "path": "auto-entities/utilitycraft_obsidian_bonsai-88bdf98f8d5e/fullBody-1797741a6f28e8613403b0d0.png",
+        "hash": "1797741a6f28e8613403b0d0fd5c7d3095198c42ff98b8bda918ea711adfc91a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5922,8 +5922,8 @@
       "portrait": {
         "identifier": "utilitycraft:obsidian_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_obsidian_bonsai-88bdf98f8d5e/portrait-14bd02a4936197e70a8615b1.png",
-        "hash": "14bd02a4936197e70a8615b1a140cd1e6c1c5dad9507d1dc3773495b0ff271cf",
+        "path": "auto-entities/utilitycraft_obsidian_bonsai-88bdf98f8d5e/portrait-6815ca2b1b385c17f49de7ed.png",
+        "hash": "6815ca2b1b385c17f49de7ed57b8e515fa37e2f9285fa0dd4c6bd27fae8adae4",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5961,8 +5961,8 @@
       "fullBody": {
         "identifier": "utilitycraft:gas_tank_oxygen_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_oxygen_gas-c0649472642b/fullBody-f8e608c65a462fd51979e9df.png",
-        "hash": "f8e608c65a462fd51979e9df5689fe86ab84abd03884c12a495c5b529dad1277",
+        "path": "auto-entities/utilitycraft_gas_tank_oxygen_gas-c0649472642b/fullBody-308fa2b28b46ad651cbaaccc.png",
+        "hash": "308fa2b28b46ad651cbaacccb516b476e0f7fc6a62fc19106112524c062ab259",
         "settings": {
           "size": 128,
           "lighting": {
@@ -5996,8 +5996,8 @@
       "portrait": {
         "identifier": "utilitycraft:gas_tank_oxygen_gas",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_gas_tank_oxygen_gas-c0649472642b/portrait-76d2c4fa48e61feb914affba.png",
-        "hash": "76d2c4fa48e61feb914affba64b38516fedc72a7194e32edf37cf8e26b99e54a",
+        "path": "auto-entities/utilitycraft_gas_tank_oxygen_gas-c0649472642b/portrait-5008d218eb69d3b48aab4338.png",
+        "hash": "5008d218eb69d3b48aab43387eca95880f00d49dd1600bac9feff7749961d6c9",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6033,8 +6033,8 @@
       "fullBody": {
         "identifier": "utilitycraft:pale_oak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/fullBody-7b381019517591f7cac19635.png",
-        "hash": "7b381019517591f7cac19635fb215b026968f9b9b0d852e5f533e97af96fe780",
+        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/fullBody-755b831222868b0625344493.png",
+        "hash": "755b831222868b06253444939c598fb9efa67f425c67e646c290e7fdabe18d92",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6070,8 +6070,8 @@
       "portrait": {
         "identifier": "utilitycraft:pale_oak_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/portrait-564917cfc5bac9c7b8bf7ef2.png",
-        "hash": "564917cfc5bac9c7b8bf7ef280cbce0588a5247e1760dc3ba844f9a8492a40d1",
+        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/portrait-f0730c0c2a8e72a1331ae6dc.png",
+        "hash": "f0730c0c2a8e72a1331ae6dcc6e089f2ce98a9f990a2fb88029b75bd40e622a8",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6109,8 +6109,8 @@
       "fullBody": {
         "identifier": "utilitycraft:potato",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/fullBody-bbba4ef4cfe5f44320678cfa.png",
-        "hash": "bbba4ef4cfe5f44320678cfa09bb9c8972d0d3a682266d875d72978fc2a4c7d9",
+        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/fullBody-04e7c1fa0c43e9560c1f3586.png",
+        "hash": "04e7c1fa0c43e9560c1f3586acf70742f49578996888e5e5e7679ac5c3f0c857",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6146,8 +6146,8 @@
       "portrait": {
         "identifier": "utilitycraft:potato",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/portrait-69a7d35d1c4ef76ec5cb14a0.png",
-        "hash": "69a7d35d1c4ef76ec5cb14a0539fd7708dff1bd5a8f6c4a01e9981e1b27677ec",
+        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/portrait-22288b1b670e1fdcb6e93880.png",
+        "hash": "22288b1b670e1fdcb6e93880a1a48e73340faff585f9c76ec4610e0a7bf60ce2",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6185,8 +6185,8 @@
       "fullBody": {
         "identifier": "utilitycraft:prismarine_crystals_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_prismarine_crystals_bonsai-cdf422c62a5d/fullBody-9595e289429ed4dd68d2aa50.png",
-        "hash": "9595e289429ed4dd68d2aa5012975b0152cd2e16b03eafa90f25f045b81f4914",
+        "path": "auto-entities/utilitycraft_prismarine_crystals_bonsai-cdf422c62a5d/fullBody-3217cdfaca3a92898b8094d0.png",
+        "hash": "3217cdfaca3a92898b8094d04830d9554f2fa4b6b3a80dec510cd29c07548e69",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6222,8 +6222,8 @@
       "portrait": {
         "identifier": "utilitycraft:prismarine_crystals_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_prismarine_crystals_bonsai-cdf422c62a5d/portrait-ecb0c498e292ac93e47e18ec.png",
-        "hash": "ecb0c498e292ac93e47e18ec639f36e2e4f690821059b6be14a78307cc554266",
+        "path": "auto-entities/utilitycraft_prismarine_crystals_bonsai-cdf422c62a5d/portrait-cb3aae6177035768ce2ffd2b.png",
+        "hash": "cb3aae6177035768ce2ffd2bf2579b8d6a0d5ec4ed44c4adfd2517f8192fcead",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6261,8 +6261,8 @@
       "fullBody": {
         "identifier": "utilitycraft:prismarine_shards_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_prismarine_shards_bonsai-1bef4ae73709/fullBody-5a56018431bcc93564a6bad1.png",
-        "hash": "5a56018431bcc93564a6bad10f8af41bd6a68b1b5c9c3d05fc763883ae3e2720",
+        "path": "auto-entities/utilitycraft_prismarine_shards_bonsai-1bef4ae73709/fullBody-e7fc59a8e85dde36dcc73d27.png",
+        "hash": "e7fc59a8e85dde36dcc73d27bce90682d2cdae9df4889020a056180e4fc477aa",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6298,8 +6298,8 @@
       "portrait": {
         "identifier": "utilitycraft:prismarine_shards_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_prismarine_shards_bonsai-1bef4ae73709/portrait-ba3bacebc1041be5a455b4cd.png",
-        "hash": "ba3bacebc1041be5a455b4cde9c5b1c3cf2c67367d4a595ce99b40ec1e65afe4",
+        "path": "auto-entities/utilitycraft_prismarine_shards_bonsai-1bef4ae73709/portrait-f8ef047727507bdd1a85b3a4.png",
+        "hash": "f8ef047727507bdd1a85b3a4ed36768a2b1766b55931b826c56ea8f1ee1d7b8f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6337,8 +6337,8 @@
       "fullBody": {
         "identifier": "utilitycraft:pumpkin",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/fullBody-0bde85c3f701cb0798349e64.png",
-        "hash": "0bde85c3f701cb0798349e64cdca7e91e4d75a2decd849c833217e5a73a5689d",
+        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/fullBody-b3d9d6c0e04e49949725b864.png",
+        "hash": "b3d9d6c0e04e49949725b864e8cf1f51dc5e19cf7e333d28eda13365d26d630b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6374,8 +6374,8 @@
       "portrait": {
         "identifier": "utilitycraft:pumpkin",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/portrait-69592e188d0d0b6161332176.png",
-        "hash": "69592e188d0d0b6161332176e8068ee123a9d6fe9b9537cdafb1c4ae497b921f",
+        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/portrait-b98c5ee450b44902aed39649.png",
+        "hash": "b98c5ee450b44902aed396496910d486fc11c20a98a39b5582288dacad9e3cb3",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6413,8 +6413,8 @@
       "fullBody": {
         "identifier": "utilitycraft:quartz_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_quartz_bonsai-52fa3b498832/fullBody-2006417132912b8c6bf5615d.png",
-        "hash": "2006417132912b8c6bf5615d067ad5ff5c1d4e90e84da149623f4347b83e3a8e",
+        "path": "auto-entities/utilitycraft_quartz_bonsai-52fa3b498832/fullBody-123b8a430073e3db3eb9437b.png",
+        "hash": "123b8a430073e3db3eb9437b768d079d5c15fdac9e0a79b626ff7d9a84acaa0b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6450,8 +6450,8 @@
       "portrait": {
         "identifier": "utilitycraft:quartz_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_quartz_bonsai-52fa3b498832/portrait-93b0e4c6bae0830237d0ed0c.png",
-        "hash": "93b0e4c6bae0830237d0ed0c206af4558d40b08042731359a270a6a10b10ce9f",
+        "path": "auto-entities/utilitycraft_quartz_bonsai-52fa3b498832/portrait-4c94df5828f6e405bd7884db.png",
+        "hash": "4c94df5828f6e405bd7884db9fc2a2cc6a10ac5a586e1f99882646f724b89243",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6489,8 +6489,8 @@
       "fullBody": {
         "identifier": "utilitycraft:redstone_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_redstone_bonsai-8922c909dd33/fullBody-b6ad34ca044755f3ff02e08c.png",
-        "hash": "b6ad34ca044755f3ff02e08c5a6c85cb13a91dc9412f0ef23743e124f7225731",
+        "path": "auto-entities/utilitycraft_redstone_bonsai-8922c909dd33/fullBody-beaa1e1af9f6c8628194d38b.png",
+        "hash": "beaa1e1af9f6c8628194d38b3ac35a5f41ad903b9d1272fc063aa3818450bb77",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6526,8 +6526,8 @@
       "portrait": {
         "identifier": "utilitycraft:redstone_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_redstone_bonsai-8922c909dd33/portrait-5a70a33c02934c35c27c11cc.png",
-        "hash": "5a70a33c02934c35c27c11cc659320d5e6862ea9d61ee916bc5076f9c6f09a28",
+        "path": "auto-entities/utilitycraft_redstone_bonsai-8922c909dd33/portrait-d36eced67535cf499a47ee22.png",
+        "hash": "d36eced67535cf499a47ee22c281561c4f0fc3cd48120fac047c6a9959463391",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6565,8 +6565,8 @@
       "fullBody": {
         "identifier": "utilitycraft:resin_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_resin_bonsai-68f3d5772557/fullBody-fec6dab7b5c5884ba42a5c62.png",
-        "hash": "fec6dab7b5c5884ba42a5c62a3c62ceb0657aa10409fb49200cc19ccacd08848",
+        "path": "auto-entities/utilitycraft_resin_bonsai-68f3d5772557/fullBody-37a4b7a7b4a241c6a50f77d3.png",
+        "hash": "37a4b7a7b4a241c6a50f77d32d5dc67b5381ac4c2f7ce617ac86f0310ba5a36a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6602,8 +6602,8 @@
       "portrait": {
         "identifier": "utilitycraft:resin_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_resin_bonsai-68f3d5772557/portrait-80f07be3402f2fbffc1f79be.png",
-        "hash": "80f07be3402f2fbffc1f79bed35035aa402db2f031e3fb184889edb5d640518b",
+        "path": "auto-entities/utilitycraft_resin_bonsai-68f3d5772557/portrait-cdba09f6c389cb016da030da.png",
+        "hash": "cdba09f6c389cb016da030dab2cb1f0d74c4912bcecdb4c9f0d482aa1943796c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6641,8 +6641,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_saline_coolant",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_saline_coolant-85db1bbd444b/fullBody-18850ee62c578e0315306460.png",
-        "hash": "18850ee62c578e031530646009e9479b3ca21ea7434fd079269aa56def1d699f",
+        "path": "auto-entities/utilitycraft_fluid_tank_saline_coolant-85db1bbd444b/fullBody-1bca256071c769c89126ced7.png",
+        "hash": "1bca256071c769c89126ced75d9936864ca99c373fbf1430e83a0d0d089b04e6",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6676,8 +6676,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_saline_coolant",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_saline_coolant-85db1bbd444b/portrait-5e91ca05257823bc1f85c44b.png",
-        "hash": "5e91ca05257823bc1f85c44b9509172e1c75ce4c2f3c1849df79fbf341d49028",
+        "path": "auto-entities/utilitycraft_fluid_tank_saline_coolant-85db1bbd444b/portrait-6df95c53f91ae9a2826516b5.png",
+        "hash": "6df95c53f91ae9a2826516b5e01285d93e3c994aa65c170695b1c5ddb06de3bb",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6713,8 +6713,8 @@
       "fullBody": {
         "identifier": "utilitycraft:sea_pickle",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sea_pickle-f3b1091ac90e/fullBody-6b092a04e24dfb1b507a91d5.png",
-        "hash": "6b092a04e24dfb1b507a91d59b9289fee860000a0660290508032ebcf3917a1f",
+        "path": "auto-entities/utilitycraft_sea_pickle-f3b1091ac90e/fullBody-2f39839d4ace9e2eb7c2dba9.png",
+        "hash": "2f39839d4ace9e2eb7c2dba9f0d1ce4eae75fa299027eca31bc833523dcc867a",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6750,8 +6750,8 @@
       "portrait": {
         "identifier": "utilitycraft:sea_pickle",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sea_pickle-f3b1091ac90e/portrait-b08f0a7ff8a58004766d16a2.png",
-        "hash": "b08f0a7ff8a58004766d16a2e00cae234f7f45456b1d2cdee1c975ea3fb9e2e6",
+        "path": "auto-entities/utilitycraft_sea_pickle-f3b1091ac90e/portrait-b2795a11b0ee4ea17d57e048.png",
+        "hash": "b2795a11b0ee4ea17d57e048771b0049e201cdf669a0dcbb325c3902cbcda537",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6789,8 +6789,8 @@
       "fullBody": {
         "identifier": "utilitycraft:shulker_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_shulker_bonsai-53cec9e61c0e/fullBody-31f82dfd7ec39c356eb52c5d.png",
-        "hash": "31f82dfd7ec39c356eb52c5d2160692dfc3f60d662ad6ac76f598d49f1a4bc1b",
+        "path": "auto-entities/utilitycraft_shulker_bonsai-53cec9e61c0e/fullBody-f6e35c4ae44329f65ac0ee05.png",
+        "hash": "f6e35c4ae44329f65ac0ee05e32d84818d5e1ef5b76b2f040d905dd15b58c14b",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6826,8 +6826,8 @@
       "portrait": {
         "identifier": "utilitycraft:shulker_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_shulker_bonsai-53cec9e61c0e/portrait-21aabfbe641c39acc2c26b4f.png",
-        "hash": "21aabfbe641c39acc2c26b4f41da846570c759a73461b7288a390ac437317bae",
+        "path": "auto-entities/utilitycraft_shulker_bonsai-53cec9e61c0e/portrait-cfbe0dc5b9be5038523389cb.png",
+        "hash": "cfbe0dc5b9be5038523389cb020d7b24c6934b973a5e7db45c00fb780f3a0139",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6865,8 +6865,8 @@
       "fullBody": {
         "identifier": "utilitycraft:slime_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_slime_bonsai-ec2a00952002/fullBody-3835725585069cb1e21922c6.png",
-        "hash": "3835725585069cb1e21922c6320314e1c8a4db32347f713a93fe70e7e92214df",
+        "path": "auto-entities/utilitycraft_slime_bonsai-ec2a00952002/fullBody-1efdd840b08751b1b87523b5.png",
+        "hash": "1efdd840b08751b1b87523b566a7a564709a1c9325b2440abef5c9430a194403",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6902,8 +6902,8 @@
       "portrait": {
         "identifier": "utilitycraft:slime_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_slime_bonsai-ec2a00952002/portrait-1ddfa583375b1d3237c2c48b.png",
-        "hash": "1ddfa583375b1d3237c2c48b32fe5a9679e6930181c637c6e7eea1fdf9e3c8f6",
+        "path": "auto-entities/utilitycraft_slime_bonsai-ec2a00952002/portrait-136ee97e837c75efd7913e4b.png",
+        "hash": "136ee97e837c75efd7913e4bec0ecf9360b5eab128a3ae2c328db6213a55e06e",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6941,8 +6941,8 @@
       "fullBody": {
         "identifier": "utilitycraft:spruce_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/fullBody-9092855e3f70f1c92b766e43.png",
-        "hash": "9092855e3f70f1c92b766e43c1b7b41d7ad982754fe1c0f31b4861f1459d4984",
+        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/fullBody-fcc3b0d163984229fa67d7dc.png",
+        "hash": "fcc3b0d163984229fa67d7dc55f2e8567e8adf1a25492a51ff7482d82a0be00c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -6978,8 +6978,8 @@
       "portrait": {
         "identifier": "utilitycraft:spruce_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/portrait-92aab099a961825f80e442ad.png",
-        "hash": "92aab099a961825f80e442ad7ddec5755666970c8d6a44db5fee77e17ccfc11f",
+        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/portrait-6c9a51453e5ea004c004f13f.png",
+        "hash": "6c9a51453e5ea004c004f13ff4b834ee597227d4b7218d5a36d45590f034547d",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7017,8 +7017,8 @@
       "fullBody": {
         "identifier": "utilitycraft:sugarcane",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/fullBody-ac39c4d66ba8e4a329103469.png",
-        "hash": "ac39c4d66ba8e4a329103469b8ec0c4f39afca62895959e414cad5fb52b42cb5",
+        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/fullBody-157097d0207e839e55fa8ac3.png",
+        "hash": "157097d0207e839e55fa8ac3efcd40c653b65fbeadd96c1c138041f04909ad28",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7054,8 +7054,8 @@
       "portrait": {
         "identifier": "utilitycraft:sugarcane",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/portrait-abc7383439e6332afe8887f3.png",
-        "hash": "abc7383439e6332afe8887f3a086e9cd220ede95e98257e26b203926b6514be1",
+        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/portrait-38e14280137d251f06ee0777.png",
+        "hash": "38e14280137d251f06ee077761fbd3a107cb9f09d1cd3264dfb14e0b1d18a7cf",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7093,8 +7093,8 @@
       "fullBody": {
         "identifier": "utilitycraft:fluid_tank_sulfuric_acid",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_sulfuric_acid-4b91f0f771b4/fullBody-188509c83e6e617733a74431.png",
-        "hash": "188509c83e6e617733a74431628ab22c51daebcb40913af15441d41364f4ae93",
+        "path": "auto-entities/utilitycraft_fluid_tank_sulfuric_acid-4b91f0f771b4/fullBody-d0a5b2b3bd8b2ff68ce201b4.png",
+        "hash": "d0a5b2b3bd8b2ff68ce201b4dea2f615dcc99b202af22dd51a21555fc5f3b55f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7128,8 +7128,8 @@
       "portrait": {
         "identifier": "utilitycraft:fluid_tank_sulfuric_acid",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_fluid_tank_sulfuric_acid-4b91f0f771b4/portrait-809f1e710676c48ac9e09dd5.png",
-        "hash": "809f1e710676c48ac9e09dd5245e25ca5e799ece35ec647aaf6f22bc8f627e7e",
+        "path": "auto-entities/utilitycraft_fluid_tank_sulfuric_acid-4b91f0f771b4/portrait-3862e606083c7b1067b87832.png",
+        "hash": "3862e606083c7b1067b87832f758c8e57b459b489b090afbb6c2cdd07a9191c4",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7165,8 +7165,8 @@
       "fullBody": {
         "identifier": "utilitycraft:sweet_berries",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/fullBody-a440edffcc0e9d9cd53aac85.png",
-        "hash": "a440edffcc0e9d9cd53aac8598372e5f8b4a3c29b1d210382c69cfdc68cbbf45",
+        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/fullBody-3affbb3f665cdb45a4852093.png",
+        "hash": "3affbb3f665cdb45a4852093814947c26fcb76b05632a29581294331d01c4b3f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7202,8 +7202,8 @@
       "portrait": {
         "identifier": "utilitycraft:sweet_berries",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/portrait-ba0b3656bc2c2f8cb0ead773.png",
-        "hash": "ba0b3656bc2c2f8cb0ead773821661fc00359aa83fdef066ca477db3812a19b3",
+        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/portrait-3e02125f2dbaf7a7d8dbb079.png",
+        "hash": "3e02125f2dbaf7a7d8dbb079cdb0655ce165d2a4390ac019e5a7db1ba7328b18",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7241,8 +7241,8 @@
       "fullBody": {
         "identifier": "utilitycraft:totem_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_totem_bonsai-593ba527bbdb/fullBody-580a774368e39fba56438fbe.png",
-        "hash": "580a774368e39fba56438fbebda027609b1ae8873921cd36e4c857bd7ef721e4",
+        "path": "auto-entities/utilitycraft_totem_bonsai-593ba527bbdb/fullBody-9f17992e4d3051bdf80ee282.png",
+        "hash": "9f17992e4d3051bdf80ee2824ff6f4ba667b5d98d173dc7fcb363464de6c7a3f",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7278,8 +7278,8 @@
       "portrait": {
         "identifier": "utilitycraft:totem_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_totem_bonsai-593ba527bbdb/portrait-328a787887189956c292bea6.png",
-        "hash": "328a787887189956c292bea67cf66a4fff1230da41aa2797295b256b8c0fdc13",
+        "path": "auto-entities/utilitycraft_totem_bonsai-593ba527bbdb/portrait-e0ca9c017d0eb1ed5627de9c.png",
+        "hash": "e0ca9c017d0eb1ed5627de9c7c9f0d5ff57d9dc0e878d6c5fbb363fa35c9ab86",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7317,8 +7317,8 @@
       "fullBody": {
         "identifier": "utilitycraft:warped_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/fullBody-7df0b0f7e72c9f15beff793c.png",
-        "hash": "7df0b0f7e72c9f15beff793c1c1d537b6ca2ef8e12c253b5a662daed639e9fed",
+        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/fullBody-abd4ee5e5b0be5a804fc394f.png",
+        "hash": "abd4ee5e5b0be5a804fc394f6b9a148d82be976ec4190d33b04c0f11a2930c9c",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7354,8 +7354,8 @@
       "portrait": {
         "identifier": "utilitycraft:warped_tree",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/portrait-49e776a45560ea4f94ff452f.png",
-        "hash": "49e776a45560ea4f94ff452fe965b176e64cfdd445707516ce3cf6d7e57486a7",
+        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/portrait-6b20f788b9540a4da5081eaf.png",
+        "hash": "6b20f788b9540a4da5081eaf6fa4466511c3de4ea81b5a460a011b4e7070ac36",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7393,8 +7393,8 @@
       "fullBody": {
         "identifier": "utilitycraft:water_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_water_bonsai-c679feb3420f/fullBody-a5de9d8db943c4a4d73599bc.png",
-        "hash": "a5de9d8db943c4a4d73599bc7525132827ee119f214445f8df02de83845d3dee",
+        "path": "auto-entities/utilitycraft_water_bonsai-c679feb3420f/fullBody-cf09015a3855ac763e71a93d.png",
+        "hash": "cf09015a3855ac763e71a93ddcf01d33d881316bbe94678d01fdd1141d2837ad",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7430,8 +7430,8 @@
       "portrait": {
         "identifier": "utilitycraft:water_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_water_bonsai-c679feb3420f/portrait-5201431db6e57b7f11d67906.png",
-        "hash": "5201431db6e57b7f11d67906a8a274de5247bbe40e0f3f8ea92894314c5f0d4e",
+        "path": "auto-entities/utilitycraft_water_bonsai-c679feb3420f/portrait-f972f826e94a252ae4ce1244.png",
+        "hash": "f972f826e94a252ae4ce12449a745b60de73afab484476ddb87129920d4e6c29",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7476,8 +7476,8 @@
       "fullBody": {
         "identifier": "utilitycraft:wheat",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/fullBody-e4bd991b9842c74772781338.png",
-        "hash": "e4bd991b9842c74772781338fe18ad0030bbbed62383e05cdd4422016e057fa6",
+        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/fullBody-8ebb81cc3df3f7bcb8827a4f.png",
+        "hash": "8ebb81cc3df3f7bcb8827a4f03b085d9ce5e8e6b679318ff9f0fac248e154dfb",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7513,8 +7513,8 @@
       "portrait": {
         "identifier": "utilitycraft:wheat",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/portrait-472ba95c89bcf22fc937f2d3.png",
-        "hash": "472ba95c89bcf22fc937f2d3ee64d752f9213f1684e173459181a01c80c9a7a7",
+        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/portrait-dfb1dd5c1186ccf3aec73f5a.png",
+        "hash": "dfb1dd5c1186ccf3aec73f5a7ce5e0eed42df83334aafcb0be32f6de065c0221",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7552,8 +7552,8 @@
       "fullBody": {
         "identifier": "utilitycraft:wither_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wither_bonsai-6453c9f02f0b/fullBody-b5e03b2acd0773a5aaa812b9.png",
-        "hash": "b5e03b2acd0773a5aaa812b970be8a05fff8aea161bfaf5bff7a28b7467f2301",
+        "path": "auto-entities/utilitycraft_wither_bonsai-6453c9f02f0b/fullBody-6acd63d7916c286cc8dfb165.png",
+        "hash": "6acd63d7916c286cc8dfb1652cd355e64be15e4ce154d0d2d93f3ac7c423cb34",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7589,8 +7589,8 @@
       "portrait": {
         "identifier": "utilitycraft:wither_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wither_bonsai-6453c9f02f0b/portrait-9f11ef5058621492e1f15043.png",
-        "hash": "9f11ef5058621492e1f150437cb54ce8ab5d8b8dfba70618b8b4c2aad2f929be",
+        "path": "auto-entities/utilitycraft_wither_bonsai-6453c9f02f0b/portrait-aed1b85ef71ae191a536e5a0.png",
+        "hash": "aed1b85ef71ae191a536e5a0ba6e180d0432777746067c54632cb37acf37a751",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7628,8 +7628,8 @@
       "fullBody": {
         "identifier": "utilitycraft:wool_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wool_bonsai-023cd53c55b8/fullBody-178accbef601faca66c097d9.png",
-        "hash": "178accbef601faca66c097d951d0e102d029d84e01ae53e935f8a48ea4bf8239",
+        "path": "auto-entities/utilitycraft_wool_bonsai-023cd53c55b8/fullBody-34affc718fe22c291f486bf9.png",
+        "hash": "34affc718fe22c291f486bf90df77a9cf2e0a4464fdfef4bdd1e8d6e351d91ae",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7665,8 +7665,8 @@
       "portrait": {
         "identifier": "utilitycraft:wool_bonsai",
         "kind": "generated",
-        "path": "auto-entities/utilitycraft_wool_bonsai-023cd53c55b8/portrait-6e43d325c2248bb0c9a553f5.png",
-        "hash": "6e43d325c2248bb0c9a553f52c61218a28530c8fc6071c12cb0d3341b5085701",
+        "path": "auto-entities/utilitycraft_wool_bonsai-023cd53c55b8/portrait-61862dcacf43c2a408439fa8.png",
+        "hash": "61862dcacf43c2a408439fa81aed2547c6dc979fb754c35f13a02e7233586535",
         "settings": {
           "size": 128,
           "lighting": {
@@ -7705,6 +7705,82 @@
         "identifier": "utilitycraft:xp_condenser",
         "kind": "manual",
         "path": "renders/entities/utilitycraft_xp_condenser-e633e667d2e8/fullBody.png"
+      }
+    },
+    "utilitycraft:azalea_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:azalea_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_azalea_tree-ef4cae120e01/fullBody-cf16907651ce4873848c4396.png",
+        "hash": "cf16907651ce4873848c43966afae41250b56a4fe923e6ad7b92bf73f6d0c415",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 21,
+            "planes": 0,
+            "faces": 63
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_azalea_tree"
+        ],
+        "textures": [
+          "textures/entity/azalea_tree_normal"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:azalea_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_azalea_tree-ef4cae120e01/portrait-48029c2fb9819b67a70bde25.png",
+        "hash": "48029c2fb9819b67a70bde251a4b6b2ecb11813dac882e3403cc702ae24a5485",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 21,
+            "planes": 0,
+            "faces": 63
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_azalea_tree"
+        ],
+        "textures": [
+          "textures/entity/azalea_tree_normal"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
       }
     }
   }

@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[100998],{635991:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:chartreuse_wool_vertical_slab"}')}}]);

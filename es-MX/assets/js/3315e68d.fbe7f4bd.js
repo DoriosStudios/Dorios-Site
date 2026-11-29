@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[8814],{10833:e=>{e.exports=JSON.parse('{"projectId":"cobblestone-generators","section":"how-to-play"}')}}]);

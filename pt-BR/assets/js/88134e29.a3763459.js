@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[871217],{199128:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"ascane-module-base","detailSection":"drops"}')}}]);

@@ -1,0 +1,198 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 31,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "effect_pillars:effect_absorption",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_absorption.png"
+    },
+    {
+      "block": "effect_pillars:amethyst_level",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/amethyst_level.png"
+    },
+    {
+      "block": "effect_pillars:base",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/base.png"
+    },
+    {
+      "block": "effect_pillars:effect_conduit_power",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_conduit_power.png"
+    },
+    {
+      "block": "effect_pillars:effect_damage_area",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_damage_area.png"
+    },
+    {
+      "block": "effect_pillars:diamond_range",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/diamond_range.png"
+    },
+    {
+      "block": "effect_pillars:effect_fire_resistance",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_fire_resistance.png"
+    },
+    {
+      "block": "effect_pillars:glowstone_level",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/glowstone_level.png"
+    },
+    {
+      "block": "effect_pillars:gold_range",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/gold_range.png"
+    },
+    {
+      "block": "effect_pillars:effect_haste",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_haste.png"
+    },
+    {
+      "block": "effect_pillars:effect_health_boost",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_health_boost.png"
+    },
+    {
+      "block": "effect_pillars:effect_invisibility",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_invisibility.png"
+    },
+    {
+      "block": "effect_pillars:iron_range",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/iron_range.png"
+    },
+    {
+      "block": "effect_pillars:effect_jump_boost",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_jump_boost.png"
+    },
+    {
+      "block": "effect_pillars:effect_levitation",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_levitation.png"
+    },
+    {
+      "block": "effect_pillars:nether_star_range",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/nether_star_range.png"
+    },
+    {
+      "block": "effect_pillars:netherite_range",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/netherite_range.png"
+    },
+    {
+      "block": "effect_pillars:effect_night_vision",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_night_vision.png"
+    },
+    {
+      "block": "effect_pillars:effect_poison",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_poison.png"
+    },
+    {
+      "block": "effect_pillars:redstone_level",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/redstone_level.png"
+    },
+    {
+      "block": "effect_pillars:effect_regeneration",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_regeneration.png"
+    },
+    {
+      "block": "effect_pillars:effect_resistance",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_resistance.png"
+    },
+    {
+      "block": "effect_pillars:effect_saturation",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_saturation.png"
+    },
+    {
+      "block": "effect_pillars:effect_slow_falling",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_slow_falling.png"
+    },
+    {
+      "block": "effect_pillars:effect_slowness",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_slowness.png"
+    },
+    {
+      "block": "effect_pillars:effect_speed",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_speed.png"
+    },
+    {
+      "block": "effect_pillars:effect_strength",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_strength.png"
+    },
+    {
+      "block": "effect_pillars:effect_village_hero",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_village_hero.png"
+    },
+    {
+      "block": "effect_pillars:effect_water_breathing",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_water_breathing.png"
+    },
+    {
+      "block": "effect_pillars:effect_weakness",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_weakness.png"
+    },
+    {
+      "block": "effect_pillars:effect_wither",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/effect_wither.png"
+    }
+  ],
+  "resourceIssues": []
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[8800],{10098:e=>{e.exports=JSON.parse('{"family":"drawers","variant":"netherite_drawer"}')}}]);

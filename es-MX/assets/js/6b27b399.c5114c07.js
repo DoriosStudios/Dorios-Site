@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[6841],{44774:e=>{e.exports=JSON.parse('{"family":"barrels","variant":"emerald_barrel"}')}}]);

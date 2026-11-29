@@ -1,0 +1,48 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 6,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:cobble_gen_0",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_0.png"
+    },
+    {
+      "block": "utilitycraft:cobble_gen_1",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_1.png"
+    },
+    {
+      "block": "utilitycraft:cobble_gen_2",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_2.png"
+    },
+    {
+      "block": "utilitycraft:cobble_gen_3",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_3.png"
+    },
+    {
+      "block": "utilitycraft:cobble_gen_4",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_4.png"
+    },
+    {
+      "block": "utilitycraft:cobble_gen_5",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/cobble_gen_5.png"
+    }
+  ],
+  "resourceIssues": []
+}

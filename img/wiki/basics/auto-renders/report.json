@@ -1,0 +1,111 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 9,
+    "reused": 0,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:big_torch",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_big_torch-f02caab57906-b94141f761dac660410773a1.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 6
+      }
+    },
+    {
+      "block": "utilitycraft:crucible",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_crucible-e0c129897002-7fd993848353c13fe285098d.png",
+      "stats": {
+        "bones": 7,
+        "cubes": 17,
+        "planes": 4,
+        "faces": 82
+      }
+    },
+    {
+      "block": "utilitycraft:crushed_blackstone",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_crushed_blackstone-93e8b8171c51-4c2ca7ac4f348a4016b8fefc.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:crushed_cobbled_deepslate",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_crushed_cobbled_deepslate-9828c0c9e243-e65ddcb0fb613137b368646a.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:crushed_endstone",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_crushed_endstone-df4ea28c579c-46fbdc63752492d51a3aee8f.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:crushed_netherrack",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_crushed_netherrack-f1c483006282-5765a68686967cea2be8be30.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:flint_block",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_flint_block-dfdf49c5e128-cb31e1f59a21373343697be5.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:sieve",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_sieve-698c49f6c50f-4879767e42c4ac83b4ff338a.png",
+      "stats": {
+        "bones": 13,
+        "cubes": 6,
+        "planes": 0,
+        "faces": 34
+      }
+    },
+    {
+      "block": "utilitycraft:sink",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_sink-2f27d53f3b62-9adee31ba8181e4b31a73570.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 10,
+        "planes": 1,
+        "faces": 55
+      }
+    }
+  ],
+  "resourceIssues": []
+}

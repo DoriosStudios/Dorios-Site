@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[452320],{614672:e=>{e.exports=JSON.parse('{"projectId":"ascendant-technology","entryType":"items","slug":"enderling-tear","detailSection":"recipes"}')}}]);

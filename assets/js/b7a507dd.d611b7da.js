@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[687903],{691585:e=>{e.exports=JSON.parse('{"blockId":"minecraft:cyan_wool"}')}}]);

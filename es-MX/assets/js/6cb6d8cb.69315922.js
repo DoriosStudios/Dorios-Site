@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[423057],{504027:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:end_stone_tiles_wall"}')}}]);

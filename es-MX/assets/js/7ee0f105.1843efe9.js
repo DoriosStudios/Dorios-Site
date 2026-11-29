@@ -1,1 +1,0 @@
-"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[679538],{54911:e=>{e.exports=JSON.parse('{"blockId":"dorios_atelier:sanded_spruce_wood"}')}}]);

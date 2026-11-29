@@ -1,0 +1,419 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 37,
+    "reused": 0,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:amethyst_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_amethyst_seeds-3bb2044ca6b5-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:black_soil",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_black_soil-0bcb965db251-9327cdb66c174007d25cc199.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:blaze_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_blaze_seeds-a2d17412b793-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:blue_soil",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_blue_soil-adcb84946ccc-923bd5afd6416259ec9ce2e3.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:coal_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_coal_seeds-76f2a6620948-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:copper_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_copper_seeds-d72bac1e1170-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:diamond_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_diamond_seeds-d722d5e125c7-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:dyes_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_dyes_seeds-6b6e767290dd-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:emerald_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_emerald_seeds-87573340bf0e-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:enderpearl_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_enderpearl_seeds-bf37ad60c317-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:ghast_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_ghast_seeds-70fd6dd68d99-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:glass_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_glass_seeds-cd0c2d3ebee5-29fe3221bdf4799ad72b9e3e.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:glowstone_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_glowstone_seeds-619828cfcfca-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:gold_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_gold_seeds-e3b14db02058-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:gunpowder_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_gunpowder_seeds-a84548343f08-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:honey_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_honey_seeds-9b272c34c214-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:iron_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_iron_seeds-9faabfd1c435-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:lapis_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_lapis_seeds-6f38e912816f-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:lava_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_lava_seeds-f0e59c42b54f-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:leather_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_leather_seeds-c4f2661c94b1-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:nether_star_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_nether_star_seeds-b1e1857d8050-49f9ed1a7e2c9709fb677710.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:netherite_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_netherite_seeds-6276c2208880-49f9ed1a7e2c9709fb677710.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:obsidian_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_obsidian_seeds-32b618504ca9-6a3cd365a349822213308386.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:pedestal",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_pedestal-5b5e35a92b4c-23c2a9f487759d9b282fa177.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 7,
+        "planes": 0,
+        "faces": 42
+      }
+    },
+    {
+      "block": "utilitycraft:prismarine_crystals_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_prismarine_crystals_seeds-9031b64a1eee-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:prismarine_shards_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_prismarine_shards_seeds-d7d65c87e611-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:quartz_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_quartz_seeds-fb56dc425ed5-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:red_soil",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_red_soil-a2bc34934c08-2cf7bcaa79e863eaea73603f.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "utilitycraft:redstone_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_redstone_seeds-377833057ef4-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:resin_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_resin_seeds-90568c8f06a5-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:shulker_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_shulker_seeds-b85cebec21e1-49f9ed1a7e2c9709fb677710.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:slime_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_slime_seeds-81c05bc12267-fddba10bd1a45d3c6de278a6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:totem_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_totem_seeds-00c8b588280c-49f9ed1a7e2c9709fb677710.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:water_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_water_seeds-749289f737ed-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:wither_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_wither_seeds-4c543375d569-0e3b653d62bfc13df9a1c43b.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 4,
+        "planes": 4,
+        "faces": 2
+      }
+    },
+    {
+      "block": "utilitycraft:wool_seeds",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_wool_seeds-19999dd26345-3877397d8f2a6b8965603520.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 2,
+        "planes": 2,
+        "faces": 1
+      }
+    },
+    {
+      "block": "utilitycraft:yellow_soil",
+      "status": "generated",
+      "path": "auto-renders/utilitycraft_yellow_soil-806ba83f9578-1c1e326eec2908cbe50e24a1.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    }
+  ],
+  "resourceIssues": []
+}
