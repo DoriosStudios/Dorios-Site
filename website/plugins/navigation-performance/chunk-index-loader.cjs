@@ -17,13 +17,15 @@ const getChunkNamesToLoad = (path) => {
         chunkNamesByPath = new Map();
         for (const [routeNameWithHash, routeChunks] of Object.entries(routesChunkNames)) {
             const routePath = routeNameWithHash.replace(/-[^-]+$/, '');
-            const chunks = Object.values(flat(routeChunks));
             const existing = chunkNamesByPath.get(routePath);
-            if (existing) existing.push(...chunks);
-            else chunkNamesByPath.set(routePath, chunks);
+            if (!existing) chunkNamesByPath.set(routePath, routeChunks);
+            else if (Array.isArray(existing)) existing.push(routeChunks);
+            else chunkNamesByPath.set(routePath, [existing, routeChunks]);
         }
     }
-    return chunkNamesByPath.get(path) ?? [];
+    const match = chunkNamesByPath.get(path);
+    if (!match) return [];
+    return Array.isArray(match) ? match.flatMap(chunks => Object.values(flat(chunks))) : Object.values(flat(match));
 };
 ` + source.slice(end);
 };

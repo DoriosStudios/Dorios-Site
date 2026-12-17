@@ -6,6 +6,7 @@ import {createRequire} from 'node:module';
 import {createCatalogIndex,findLocalCatalogEntry} from '../src/wiki/catalogIndex.mjs';
 const require=createRequire(import.meta.url);
 const loader=require('../plugins/navigation-performance/chunk-index-loader.cjs');
+const wikiRouteLoader = require('../plugins/navigation-performance/wiki-route-loader.cjs');
 const core=fs.readFileSync(require.resolve('@docusaurus/core/lib/client/docusaurus.js'),'utf8');
 const flatSource=fs.readFileSync(require.resolve('@docusaurus/core/lib/client/flat.js'),'utf8').replace('export default function flat','function flat');
 const flat=new Function(flatSource+';return flat;')();
@@ -13,6 +14,30 @@ function lookup(source, manifest) {
  const start=source.indexOf(source.includes('let chunkNamesByPath;')?'let chunkNamesByPath;':'const getChunkNamesToLoad =');
  return new Function('routesChunkNames','flat',source.slice(start,source.indexOf('const prefetch =',start))+';return getChunkNamesToLoad;')(manifest,flat);
 }
+test('wiki URLs create distinct loadable components only when rendered or preloaded', () => {
+  const source = `export default [
+    {path: '/wiki', component: ComponentCreator('/wiki', 'a'), exact: true},
+    {path: '/pt-BR/wiki/tools', component: ComponentCreator('/pt-BR/wiki/tools', 'b'), routes: [
+      {path: '/pt-BR/wiki/tools/hammer', component: ComponentCreator('/pt-BR/wiki/tools/hammer', 'c'), exact: true},
+      {path: '/pt-BR/wiki/tools/hammer/specs', component: ComponentCreator('/pt-BR/wiki/tools/hammer/specs', 'd'), exact: true}
+    ]}
+  ];`;
+  const created = [];
+  const build = new Function('ComponentCreator', wikiRouteLoader(source).replace('export default [', 'return ['));
+  const [hub, group] = build((path, hash) => {
+    const component = {path, hash, preload() { return hash; }};
+    created.push(component);
+    return component;
+  });
+  assert.deepEqual(created.map(entry => entry.hash), ['a', 'b']);
+  const [item, specs] = group.routes;
+  assert.equal(item.exact, true);
+  assert.equal(item.component.preload(), 'c');
+  assert.equal(item.component, item.component);
+  assert.notEqual(item.component, specs.component);
+  assert.deepEqual(created.map(entry => entry.hash), ['a', 'b', 'c', 'd']);
+  assert.equal(hub.component.path, hub.path);
+});
 test('indexed prefetch exactly preserves installed Docusaurus chunk selection',()=>{
  const manifest={'/wiki/a-block-abc':{component:'a',nested:{data:'b'}},'/wiki/a-block-def':{component:'c'},'/pt-BR/wiki/a-111':{component:'d'},'/wiki-222':{component:'e'}};
  const original=lookup(core,manifest),indexed=lookup(loader(core),manifest);
