@@ -17,7 +17,7 @@
     ],
     "community": [],
     "unlisted": [
-      "Lucky Tools",
+      "Fortuitous Tools",
       "Dorios' Chests",
       "Dorios' Enchants",
       "Remix's Attributes",
@@ -94,6 +94,7 @@
     },
     "UtilityCraft-Digital-Storage": {
       "slug": "digital-storage",
+      "wikiPath": "/wiki/digital-storage",
       "name": "Digital Storage",
       "kind": "Extension",
       "category": "Technology",
@@ -108,6 +109,7 @@
     },
     "UtilityCraft-Tiered-Machinery": {
       "slug": "tiered-machinery",
+      "wikiPath": "/wiki/tiered-machinery",
       "name": "Tiered Machinery",
       "kind": "Extension",
       "category": "Technology",
@@ -205,24 +207,31 @@
     },
     "Dorios' Enchants": {
       "slug": "enchants",
+      "wikiPath": "/docs/addons/enchants",
+      "summary": "Spend XP levels at a custom enchanting table to add compatible effects to tools, armor and weapons.",
+      "description": "The custom enchanting table adds effects to compatible weapons, tools and armor in exchange for experience levels.",
       "name": "Dorios' Enchants",
       "kind": "Add-On",
       "category": "Adventure",
       "lifecycle": "Released",
-      "summary": "New Bedrock enchantments that broaden equipment progression and create more specialized ways to play.",
       "tags": ["Enchantments", "Equipment", "Adventure"]
     },
     "Dorios' Chests": {
       "slug": "chests",
+      "wikiPath": "/docs/addons/chests",
+      "summary": "Upgrade placed chests and portable shulker boxes through copper, iron, gold and diamond to crystal, obsidian or netherite.",
+      "description": "Dorios’ Chests adds material tiers to chests and portable shulker boxes. You can apply an upgrade to a placed container with items inside.",
       "name": "Dorios' Chests",
       "kind": "Add-On",
       "category": "Utility",
       "lifecycle": "Released",
-      "summary": "Additional storage blocks for organized survival worlds, decorative builds, and practical item management.",
       "tags": ["Storage", "Decoration", "Utility"]
     },
     "UtilityCraft-ProjectU": {
       "slug": "project-u",
+      "wikiPath": "/docs/addons/project-u",
+      "summary": "Store EMC and learned item types in a Tome of Knowledge, then use a powered Transmutation Machine to recreate them.",
+      "description": "ProjectU’s Transmutation Machine converts supported items into EMC and spends that balance to recreate items recorded in a Tome of Knowledge. The machine also needs power from a UtilityCraft energy supply.",
       "name": "ProjectU",
       "kind": "Extension",
       "category": "Technology",
@@ -230,6 +239,9 @@
     },
     "UtilityCraft-Quarry": {
       "slug": "utilitycraft-quarry",
+      "wikiPath": "/docs/addons/utilitycraft-quarry",
+      "summary": "Power an adjustable quarry, install a pickaxe and route mined drops from its output inventory into a UtilityCraft transport network.",
+      "description": "The Quarry mines inside an adjustable frame and collects the drops in its output inventory. Set aside a clear 5×5 space for the initial frame and connect the controller to a UtilityCraft energy supply.",
       "name": "UtilityCraft Quarry",
       "kind": "Extension",
       "category": "Technology",
@@ -237,6 +249,9 @@
     },
     "UtilitySky-Core": {
       "slug": "utilitysky",
+      "wikiPath": "/docs/addons/utilitysky",
+      "summary": "Choose a starting sky island and follow a branching Quest Book through early resources, sieving, crucibles and reward claims.",
+      "description": "UtilitySky starts players on sky islands with a Quest Book that tracks progression. Island choices include Classic, Extended Classic, L-Shape, Spruce, Azalea, Cherry and Hardmode.",
       "name": "UtilitySky",
       "kind": "World",
       "category": "Adventure",
@@ -244,13 +259,19 @@
     },
     "Too Many Trinkets": {
       "slug": "too-many-trinkets",
+      "wikiPath": "/docs/addons/too-many-trinkets",
+      "summary": "Find accessories in exploration loot and mob drops, craft others at the Accessory Workbench and equip them through Dorios’ Trinkets.",
+      "description": "Too Many Trinkets adds accessories to the equipment system in Dorios’ Trinkets. Version 1.4.3 uses Dorios’ Trinkets 2.2.2 for its slots and effects.",
       "name": "Too Many Trinkets",
       "kind": "Add-On",
       "category": "Adventure",
       "lifecycle": "Development"
     },
-    "Lucky Tools": {
+    "Fortuitous Tools": {
       "slug": "lucky-tools",
+      "wikiPath": "/docs/addons/lucky-tools",
+      "summary": "Craft pre-enchanted equipment and use the Lucky Hammer to break down materials or collect fixed ore yields.",
+      "description": "Lucky Tools crafts equipment that activates in your main hand. To make the Lucky Pickaxe, put three emeralds across the top row of a crafting table and one gold ingot in each of the two center slots below.",
       "name": "Lucky Tools",
       "kind": "Add-On",
       "category": "Adventure",
@@ -258,6 +279,9 @@
     },
     "Remix's Attributes": {
       "slug": "remix-attributes",
+      "wikiPath": "/docs/addons/remix-attributes",
+      "summary": "Craft and upgrade four armor sets with fragment recipes, per-piece bonuses and abilities for wearing a complete set.",
+      "description": "Remix’s Attributes adds four armor sets. Each equipped piece contributes a passive effect. Wearing all four pieces of the same set unlocks additional abilities.",
       "name": "Remix's Attributes",
       "kind": "Add-On",
       "category": "Adventure",

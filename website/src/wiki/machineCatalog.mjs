@@ -34,7 +34,7 @@ const ascendantDescriptions = {
   reinforcement_anvil: ['Repairs equipment and adds reinforcement.', 'Repara equipamentos e aplica reforços.', 'Repara equipo y aplica refuerzos.'],
   residue_processor: ['Recovers useful resources from compatible residues.', 'Recupera recursos úteis de resíduos compatíveis.', 'Recupera recursos útiles de residuos compatibles.'],
   seismic_breaker: ['Breaks blocks across a configurable work pattern.', 'Quebra blocos em um padrão de trabalho configurável.', 'Rompe bloques en un patrón de trabajo configurable.'],
-  singularity_fabricator: ['Planned material compression into singularities; currently awaiting rework.', 'Compressão de materiais em singularidades planejada; aguarda reformulação.', 'Compresión de materiales en singularidades prevista; pendiente de rediseño.'],
+  singularity_fabricator: ['Copies selected items using Dark Matter and energy.', 'Copia itens específicos usando matéria escura e energia.', 'Copia objetos específicos con materia oscura y energía.'],
   steam_boiler: ['Converts water into steam.', 'Converte água em vapor.', 'Convierte agua en vapor.'],
   vaporizer: ['Produces steam from water, Cryofluid or Saline Coolant.', 'Produz vapor com água, Cryofluid ou Saline Coolant.', 'Produce vapor con agua, Cryofluid o Saline Coolant.'],
   vaporworks_processor: ['Legacy steam processor retained for existing worlds.', 'Processador de vapor legado, mantido para mundos existentes.', 'Procesador de vapor heredado, conservado para mundos existentes.'],

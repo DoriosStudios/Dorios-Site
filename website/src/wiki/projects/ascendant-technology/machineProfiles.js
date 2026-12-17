@@ -183,11 +183,11 @@ Object.assign(machineProfiles, {
   },
   singularity_fabricator: {
     ...machineProfiles.singularity_fabricator,
-    description: 'A registered high-energy machine intended to compress eligible materials into singularities. Its progression role and recipe set are currently pending rework.',
-    input: 'Eligible bulk material + registered fluid',
-    output: 'Material singularity',
-    primaryResource: 'Dorios Energy + registered fluid',
-    specifications: [['Development status', 'Pending rework'], ['Planned role', 'Singularity production for future Kyarium progression']],
+    description: "Insert a supported item and fill the tank with Dark Matter. Each recipe sets the processing time and fluid cost. Rarity determines the energy cost.",
+    input: "Supported template item",
+    output: "Original item and one copy",
+    primaryResource: "Dorios Energy and Dark Matter",
+    howItWorks: ["Collect the original from the upper output and the copy from the lower output."],
   },
   overclock_tower: {
     ...machineProfiles.overclock_tower,

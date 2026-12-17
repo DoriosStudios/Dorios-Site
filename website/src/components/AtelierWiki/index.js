@@ -67,6 +67,7 @@ export default function AtelierWiki({route,routeData=atelierRouteParams(route.pa
       {itemGroups.filter(group => data.itemRecipes?.[group]?.length).map(group =>
         <details key={group} className="ag-section">
           <summary>{t(group)} · {data.itemRecipes[group].length}</summary>
+          {['gloves', 'furniture_hammer', 'settings.json'].includes(group) && <p>{t(group + 'Guide')}</p>}
           <RecipeList list={data.itemRecipes[group].map(index => recipes[index])}/>
         </details>)}
     </section>

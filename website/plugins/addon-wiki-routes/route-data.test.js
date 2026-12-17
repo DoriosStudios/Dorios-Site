@@ -90,6 +90,9 @@ test('the actual project catalogs generate direct sector pages without per-entry
     assert.equal(props.projectId, 'utilitycraft');
     assert.equal(props.slug, 'autosieve');
   }
+  for (const machine of ['ascendant-technology/machines/singularity_fabricator', 'utilitycraft/machines/primitive_forge']) {
+    for (const suffix of ['', '/specs', '/recipes']) assert.ok(byPath.has('/pt-BR/wiki/' + machine + suffix), machine + suffix);
+  }
   assert.ok(byPath.has('/pt-BR/projects/utilitycraft'));
   assert.ok(byPath.has('/pt-BR/wiki/trinkets/drops'));
   assert.ok(byPath.has('/pt-BR/wiki/trinkets/items/molten-quiver/drops'));

@@ -7,7 +7,7 @@ export default createGeneratedProject({
   name: "Cobblestone Generators",
   repository: "https://github.com/DoriosStudios/Cobble-Gens",
   overview: {
-    description: "The Copper Cobblestone Generator is the first tier. It produces one cobblestone every four seconds and sends its output directly into an adjacent container. Each of the five upgrades uses the previous generator as an ingredient.",
+    description: "Point the output port at a chest or barrel. Without space to deliver its cobblestone, the generator holds up to 64 blocks for collection with an empty hand. The copper tier makes one block every four seconds. Netherite makes ten every half second.",
     heroImage: "/img/projects/cobblestone-generators/pack_icon.png",
     heroImageAlt: "Cobblestone Generators",
   },

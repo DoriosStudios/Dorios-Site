@@ -9,7 +9,7 @@ const project = createGeneratedProject({
   repository: "https://github.com/DoriosStudios/Better-Smelters",
   overview: {
     eyebrow: 'Tiered furnace reference',
-    description: 'A complete Better Smelters reference covering every furnace tier, its processing statistics, upgrade path, automation behavior, crafting recipe, and registered smelting catalog.',
+    description: "Connect fuel above the furnace, feed ingredients from its right and collect products on its left, looking at the front. A Nether Star Furnace can smelt several items in a single cycle. The input stack and the space left in the output slot determine the batch size.",
     stepsTitle: 'Choose the furnace that fits your production line.',
     steps: [
       {title: 'Compare furnaces', copy: 'Review speed, cycle time, fuel use, coal-equivalent yield, inventory, and special behavior for all eleven tiers.'},

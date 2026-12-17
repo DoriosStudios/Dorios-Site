@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import sources from './wiki-visual-sources.config.json' with {type: 'json'};
 import os from 'node:os';
 import path from 'node:path';
 
@@ -10,15 +12,23 @@ export function bridgeProjectsPath() {
 }
 
 export function projectSourcePath(project, ...overrides) {
+  const pinned = sources.projects.find(entry => entry.bridgeProject === project);
+  if (pinned) {
+    const key = pinned.id.toUpperCase().replaceAll('-', '_') + '_PROJECT_PATH';
+    const root = process.env[key] ? path.resolve(process.env[key])
+      : path.resolve(import.meta.dirname, '../../../wiki-sources', pinned.tag, project);
+    if (!process.env[key] && !fs.existsSync(root)) return root;
+    const git = (...args) => execFileSync('git', args, {cwd: root, encoding: 'utf8'}).trim();
+    if (git('rev-parse', 'HEAD') !== pinned.revision || git('status', '--porcelain') ||
+        !fs.existsSync(path.join(root, 'BP')) || !fs.existsSync(path.join(root, 'RP'))) {
+      throw new Error(`Expected a clean ${project} checkout at ${pinned.tag} in ${root}`);
+    }
+    return root;
+  }
   const override = overrides.map((key) => process.env[key]).find(Boolean);
   return override ? path.resolve(override) : path.join(bridgeProjectsPath(), project);
 }
 
-// The clean source checkout is outside the site Git repository. Explicit
-// overrides still take precedence; CI can build using the committed catalogs.
 export function utilitycraftSourcePath() {
-  if (process.env.UTILITYCRAFT_PROJECT_PATH) return path.resolve(process.env.UTILITYCRAFT_PROJECT_PATH);
-  const clean = path.resolve(import.meta.dirname, '..', '..', '..', 'wiki-sources', 'UtilityCraft');
-  if (fs.existsSync(path.join(clean, '.git')) && fs.existsSync(path.join(clean, 'BP'))) return clean;
   return projectSourcePath('UtilityCraft');
 }

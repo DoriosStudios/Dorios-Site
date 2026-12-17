@@ -294,7 +294,7 @@ const project = createGeneratedProject({
   itemCatalogColumns: 1,
   overview: {
     eyebrow: 'Accessory and character-build reference',
-    description: 'A complete guide to equippable trinkets, dedicated accessory slots, attribute bonuses, status effects, immunities, loot sources, armor sets, and supporting items.',
+    description: "Equip accessories in their matching slots to combine bonuses. For an archer, a Bogged has a 10% chance to drop a Venom Quiver. Equip it in the body slot to poison targets hit by your arrows. Cloud Steps Boots occupy the feet slot and grant an extra jump.",
     heroImage: 'textures/items/tideforged_ring.png',
     heroImageAlt: 'Tideforged Ring from Dorios’ Trinkets',
     stats: [

@@ -13,18 +13,36 @@ import styles from './styles.module.css';
 const project = getProject('better-containers');
 const copy = {
   en: {
+    usage: {
+      drawers: "Use the front face to deposit a held stack. Interact twice in quick succession to deposit matching stacks from your inventory. Hit the front to take one item, or sneak and hit to take a stack. A hopper pointing into the drawer feeds it, and a hopper directly below extracts items. The drawer keeps its contents when you move it.",
+      chests: "Place two single chests of the same tier side by side, facing the same direction. Opening either half gives access to the shared inventory. The paired capacity is shown above.",
+      barrels: "Place the barrel and open it to use its slots. Each barrel has its own inventory. Breaking it drops the stored items at the block.",
+      shulkers: "Break a filled box to carry its inventory with you. Its tooltip previews up to five entries. Place the box again to access everything inside.",
+    },
     lead: 'Compare storage capacity and crafting recipes for drawers, chests, barrels, and shulker boxes.',
     families: 'Container families', compare: 'Compare variants', recipe: 'Crafting table recipe',
     stacks: n => n + ' stacks per item type', types: (n, formatNumber) => formatNumber(n) + (n === 1 ? ' item type' : ' item types'),
     slots: n => n + ' slots', double: n => n + ' slots when paired',
   },
   'pt-BR': {
+    usage: {
+      drawers: "Use a frente da gaveta para depositar a pilha que está na mão. Interaja duas vezes seguidas para guardar as pilhas do mesmo item que estão no inventário. Bata na frente para retirar uma unidade ou bata agachado para retirar uma pilha. Um funil apontado para a gaveta insere itens. Um funil logo abaixo os retira. A gaveta conserva o conteúdo quando você a move.",
+      chests: "Coloque dois baús simples do mesmo material lado a lado, voltados para a mesma direção. Abra qualquer metade para acessar o inventário compartilhado. A capacidade do baú duplo aparece acima.",
+      barrels: "Coloque o barril e abra-o para usar os espaços. Cada barril tem inventário próprio. Quebrá-lo faz os itens guardados caírem no local.",
+      shulkers: "Quebre a caixa cheia para transportar os itens. A descrição da caixa mostra uma prévia de até cinco entradas. Coloque-a de novo para acessar todo o conteúdo.",
+    },
     lead: 'Compare a capacidade e as receitas de gavetas, baús, barris e caixas de shulker.',
     families: 'Famílias de recipientes', compare: 'Comparar variantes', recipe: 'Receita na bancada',
     stacks: n => n + ' pilhas por tipo', types: (n, formatNumber) => formatNumber(n) + (n === 1 ? ' tipo de item' : ' tipos de item'),
     slots: n => n + ' espaços', double: n => n + ' espaços no baú duplo',
   },
   'es-MX': {
+    usage: {
+      drawers: "Usa el frente del cajón para guardar la pila que llevas en la mano. Interactúa dos veces seguidas para guardar las pilas del mismo objeto que tengas en el inventario. Golpea el frente para sacar una unidad o agáchate y golpea para sacar una pila. Una tolva que apunte al cajón introduce objetos y otra justo debajo los extrae. El cajón conserva su contenido al moverlo.",
+      chests: "Coloca dos cofres individuales del mismo material uno junto al otro y orientados en la misma dirección. Abre cualquiera de las dos mitades para acceder al inventario compartido. La capacidad del cofre doble aparece arriba.",
+      barrels: "Coloca el barril y ábrelo para usar sus espacios. Cada barril tiene su propio inventario. Al romperlo, los objetos almacenados caen donde estaba el bloque.",
+      shulkers: "Rompe la caja llena para llevarte los objetos. Su descripción muestra una vista previa de hasta cinco entradas. Vuelve a colocarla para acceder a todo el contenido.",
+    },
     lead: 'Compara la capacidad y las recetas de cajones, cofres, barriles y cajas de shulker.',
     families: 'Familias de contenedores', compare: 'Comparar variantes', recipe: 'Receta en la mesa de trabajo',
     stacks: n => n + ' pilas por tipo', types: (n, formatNumber) => formatNumber(n) + (n === 1 ? ' tipo de objeto' : ' tipos de objeto'),
@@ -112,6 +130,7 @@ export default function BetterContainersWiki({routeData = {}}) {
                   {secondary(container.capacity) && <p>{secondary(container.capacity)}</p>}
                 </div>
               </header>
+              <p>{labels.usage[family]}</p>
               <Recipe container={container} locale={locale} labels={labels} formatNumber={formatNumber}/>
             </article>
             <section className={styles.panel + ' ' + styles.compare} aria-labelledby="container-compare">

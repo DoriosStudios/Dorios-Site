@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 0,
+    "error": 3
+  },
+  "coverage": {
+    "entitiesFound": 1,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 0,
+    "renderFailure": 3
+  },
+  "results": [
+    {
+      "entity": "dorios:excavate_outline",
+      "format": "fullBody",
+      "status": "error",
+      "code": "renderFailure",
+      "message": "pngload_buffer: libspng read error"
+    },
+    {
+      "entity": "dorios:excavate_outline",
+      "format": "portrait",
+      "status": "error",
+      "code": "renderFailure",
+      "message": "pngload_buffer: libspng read error"
+    },
+    {
+      "entity": "dorios:excavate_outline",
+      "format": "face",
+      "status": "error",
+      "code": "renderFailure",
+      "message": "pngload_buffer: libspng read error"
+    }
+  ],
+  "resourceIssues": []
+}

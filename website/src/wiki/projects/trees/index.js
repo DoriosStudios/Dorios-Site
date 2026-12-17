@@ -7,7 +7,7 @@ export default createGeneratedProject({
   name: "Bountiful Trees",
   repository: "https://github.com/DoriosStudios/Bountiful-Trees",
   overview: {
-    description: "Craft an ore sapling from materials you already have, then grow it to harvest more of that resource. Breaking the leaves can return saplings for replanting.",
+    description: "Craft an ore sapling around an oak sapling and give the canopy room to grow. Bone meal has a 20% chance per application to grow it immediately. Harvest the logs with an axe or pickaxe for the resource. Break the leaves for a chance to recover a matching sapling.",
     heroImage: "/img/addons/trees/MCPEDL.png",
     heroImageAlt: "Bountiful Trees",
   },

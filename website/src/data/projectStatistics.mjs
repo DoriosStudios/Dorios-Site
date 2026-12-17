@@ -47,7 +47,7 @@ export function withProjectStatistics(project, statistics) {
   });
   const totals = aggregateSources(sources);
   const versionSource = totals.sources.find(source => source.enabled && typeof source.metadata?.version === 'string');
-  return {...project, version: versionSource?.metadata.version ?? project.version,
+  return {...project, version: project.source?.releaseTag?.replace(/^v/, '') ?? versionSource?.metadata.version ?? project.version,
     downloadStats: {...totals, display: totals.available ? formatDownloadCount(totals.total) : '—'},
     metrics: {...project.metrics, downloads: totals.available ? totals.total : null}};
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T16:16:58.703487+00:00",
+  "generatedAt": "2026-12-06T02:41:20.392179+00:00",
   "project": {
     "id": "dummy",
     "name": "Training Dummy",
@@ -8,25 +8,138 @@
   },
   "source": {
     "bridgeProject": "Training-Dummy",
-    "revision": "18d49e80fec5",
-    "dirty": false
+    "revision": "e7c34b7c1ae1",
+    "dirty": true
   },
   "counts": {
-    "items": 0,
-    "catalogItems": 0,
-    "blocks": 0,
+    "items": 1,
+    "catalogItems": 1,
+    "blocks": 1,
     "entities": 0,
-    "recipes": 0,
+    "recipes": 2,
     "variantGroups": 0
   },
   "content": {
-    "items": [],
-    "blocks": [],
+    "items": [
+      {
+        "id": "dummy_settings",
+        "slug": "dummy-settings",
+        "identifier": "dorios:dummy_settings",
+        "name": "§eTraining Dummy Settings",
+        "category": "General",
+        "image": "textures/items/dummy_guide.png",
+        "source": "BP/items/dummy_settings.json"
+      }
+    ],
+    "blocks": [
+      {
+        "id": "dummy_block",
+        "slug": "dummy-block",
+        "identifier": "dorios:dummy_block",
+        "name": "Dummy",
+        "category": "General",
+        "render": "auto-renders/dorios_dummy_block-e7efb515512b-e0ed5c50aa9a61f117ae8240.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/dummy.png",
+          "left": "textures/blocks/dummy.png",
+          "right": "textures/blocks/dummy.png"
+        },
+        "componentKeys": [
+          "dorios:dummy_base",
+          "minecraft:collision_box",
+          "minecraft:geometry",
+          "minecraft:item_visual",
+          "minecraft:material_instances",
+          "minecraft:selection_box"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/dummy_block.json",
+        "blockData": {
+          "directional": true
+        }
+      }
+    ],
     "entities": [],
-    "recipes": []
+    "recipes": [
+      {
+        "id": "dummy_block",
+        "identifier": "dorios:dummy_block",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          null,
+          {
+            "id": "minecraft:hay_block",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:logs",
+            "count": 1
+          },
+          {
+            "id": "minecraft:logs",
+            "count": 1
+          },
+          {
+            "id": "minecraft:logs",
+            "count": 1
+          },
+          null,
+          null,
+          null
+        ],
+        "slotCount": 4,
+        "result": {
+          "id": "dorios:dummy_block",
+          "count": 1
+        },
+        "source": "BP/recipes/dummy_block.json"
+      },
+      {
+        "id": "dummy_settings",
+        "identifier": "dorios:dummy_settings",
+        "kind": "shapeless",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:book",
+            "count": 1
+          },
+          {
+            "id": "minecraft:hay_block",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "dorios:dummy_settings",
+          "count": 1
+        },
+        "source": "BP/recipes/dummy_settings.json"
+      }
+    ]
   },
   "catalog": {
-    "items": []
+    "items": [
+      {
+        "id": "dummy_settings",
+        "slug": "dummy-settings",
+        "identifier": "dorios:dummy_settings",
+        "name": "§eTraining Dummy Settings",
+        "category": "General",
+        "image": "textures/items/dummy_guide.png",
+        "source": "BP/items/dummy_settings.json"
+      }
+    ]
   },
   "variantGroups": []
 }

@@ -7,7 +7,7 @@ const project = createGeneratedProject({
   name: "Bountiful Bonsais",
   repository: undefined,
   overview: {
-    description: 'Plant a sapling or seed in a Bonsai Pot. Soil and plant type determine the growth time and resources it produces.',
+    description: "Place a Bonsai Pot above a chest or barrel and add soil before planting. Grass and red sand shorten the normal 60-second cycle by 10 seconds for plants that accept the bonus. Use shears to recover the plant and keep its soil for the next planting.",
     heroImage: '/img/addons/bonsais/bonsai_on_barrel_and_chest.jpg',
     heroImageAlt: 'Bonsai Pots on a barrel and a chest',
   },

@@ -34,7 +34,7 @@ const project = createGeneratedProject({
   machineFilter: (block) => block.componentKeys?.includes('tag:dorios:machine'),
   overview: {
     eyebrow: 'Storage networks',
-    description: 'Build a network around a Storage Center, install storage cells, and access its inventory from terminals or linked wireless panels.',
+    description: "Keep your Storage Center online to deposit and retrieve items through a paired wireless panel. Its base range is 64 blocks from the center. Each of up to eight Range Upgrades adds 128 blocks. A Dimensional Range Upgrade also allows access from other dimensions.",
     stepsTitle: 'Set up a storage network',
     steps: [
       {title: 'Install storage cells', copy: 'Use Storage Cells to add capacity to the network. The item catalog lists each cell with its own capacity and recipe.'},

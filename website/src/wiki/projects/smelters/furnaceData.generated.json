@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T00:11:42.287Z",
+  "generatedAt": "2026-12-06T02:42:16.886Z",
   "source": "Better-Smelters/BP",
   "machineProfiles": {
     "amethyst_furnace": {
@@ -2427,6 +2427,54 @@
       "originId": "smelters"
     },
     {
+      "id": "better-smelters-furnace-minecraft-red-sand",
+      "identifier": "better_smelters:process/furnace/minecraft-red-sand",
+      "type": "machine",
+      "station": "better_smelters_furnace",
+      "category": "Furnace recipes",
+      "recipeKind": "processing",
+      "slotCount": 1,
+      "slots": [
+        {
+          "id": "minecraft:red_sand",
+          "count": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "inputs": [
+        {
+          "id": "minecraft:red_sand",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "minecraft:glass",
+        "count": 1
+      },
+      "results": [
+        {
+          "id": "minecraft:glass",
+          "count": 1
+        }
+      ],
+      "output": "1× minecraft:glass",
+      "input": "1× minecraft:red_sand",
+      "origin": {
+        "id": "smelters",
+        "label": "Better Smelters",
+        "accent": "#d78c55",
+        "category": "Base"
+      },
+      "originId": "smelters"
+    },
+    {
       "id": "better-smelters-furnace-minecraft-cobblestone",
       "identifier": "better_smelters:process/furnace/minecraft-cobblestone",
       "type": "machine",
@@ -2647,16 +2695,16 @@
         }
       ],
       "result": {
-        "id": "minecraft:quartz_block",
+        "id": "minecraft:smooth_quartz",
         "count": 1
       },
       "results": [
         {
-          "id": "minecraft:quartz_block",
+          "id": "minecraft:smooth_quartz",
           "count": 1
         }
       ],
-      "output": "1× minecraft:quartz_block",
+      "output": "1× minecraft:smooth_quartz",
       "input": "1× minecraft:quartz_block",
       "origin": {
         "id": "smelters",
@@ -2907,8 +2955,8 @@
       "originId": "smelters"
     },
     {
-      "id": "better-smelters-furnace-minecraft-stonebrick",
-      "identifier": "better_smelters:process/furnace/minecraft-stonebrick",
+      "id": "better-smelters-furnace-minecraft-stone-bricks",
+      "identifier": "better_smelters:process/furnace/minecraft-stone-bricks",
       "type": "machine",
       "station": "better_smelters_furnace",
       "category": "Furnace recipes",
@@ -2916,7 +2964,7 @@
       "slotCount": 1,
       "slots": [
         {
-          "id": "minecraft:stonebrick",
+          "id": "minecraft:stone_bricks",
           "count": 1
         },
         null,
@@ -2930,22 +2978,22 @@
       ],
       "inputs": [
         {
-          "id": "minecraft:stonebrick",
+          "id": "minecraft:stone_bricks",
           "count": 1
         }
       ],
       "result": {
-        "id": "minecraft:stonebrick",
+        "id": "minecraft:cracked_stone_bricks",
         "count": 1
       },
       "results": [
         {
-          "id": "minecraft:stonebrick",
+          "id": "minecraft:cracked_stone_bricks",
           "count": 1
         }
       ],
-      "output": "1× minecraft:stonebrick",
-      "input": "1× minecraft:stonebrick",
+      "output": "1× minecraft:cracked_stone_bricks",
+      "input": "1× minecraft:stone_bricks",
       "origin": {
         "id": "smelters",
         "label": "Better Smelters",
@@ -3003,8 +3051,8 @@
       "originId": "smelters"
     },
     {
-      "id": "better-smelters-furnace-minecraft-coobled-deepslate",
-      "identifier": "better_smelters:process/furnace/minecraft-coobled-deepslate",
+      "id": "better-smelters-furnace-minecraft-cobbled-deepslate",
+      "identifier": "better_smelters:process/furnace/minecraft-cobbled-deepslate",
       "type": "machine",
       "station": "better_smelters_furnace",
       "category": "Furnace recipes",
@@ -3012,7 +3060,7 @@
       "slotCount": 1,
       "slots": [
         {
-          "id": "minecraft:coobled_deepslate",
+          "id": "minecraft:cobbled_deepslate",
           "count": 1
         },
         null,
@@ -3026,7 +3074,7 @@
       ],
       "inputs": [
         {
-          "id": "minecraft:coobled_deepslate",
+          "id": "minecraft:cobbled_deepslate",
           "count": 1
         }
       ],
@@ -3041,7 +3089,7 @@
         }
       ],
       "output": "1× minecraft:deepslate",
-      "input": "1× minecraft:coobled_deepslate",
+      "input": "1× minecraft:cobbled_deepslate",
       "origin": {
         "id": "smelters",
         "label": "Better Smelters",
@@ -3147,6 +3195,102 @@
       "originId": "smelters"
     },
     {
+      "id": "better-smelters-furnace-minecraft-wet-sponge",
+      "identifier": "better_smelters:process/furnace/minecraft-wet-sponge",
+      "type": "machine",
+      "station": "better_smelters_furnace",
+      "category": "Furnace recipes",
+      "recipeKind": "processing",
+      "slotCount": 1,
+      "slots": [
+        {
+          "id": "minecraft:wet_sponge",
+          "count": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "inputs": [
+        {
+          "id": "minecraft:wet_sponge",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "minecraft:sponge",
+        "count": 1
+      },
+      "results": [
+        {
+          "id": "minecraft:sponge",
+          "count": 1
+        }
+      ],
+      "output": "1× minecraft:sponge",
+      "input": "1× minecraft:wet_sponge",
+      "origin": {
+        "id": "smelters",
+        "label": "Better Smelters",
+        "accent": "#d78c55",
+        "category": "Base"
+      },
+      "originId": "smelters"
+    },
+    {
+      "id": "better-smelters-furnace-minecraft-resin-clump",
+      "identifier": "better_smelters:process/furnace/minecraft-resin-clump",
+      "type": "machine",
+      "station": "better_smelters_furnace",
+      "category": "Furnace recipes",
+      "recipeKind": "processing",
+      "slotCount": 1,
+      "slots": [
+        {
+          "id": "minecraft:resin_clump",
+          "count": 1
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "inputs": [
+        {
+          "id": "minecraft:resin_clump",
+          "count": 1
+        }
+      ],
+      "result": {
+        "id": "minecraft:resin_brick",
+        "count": 1
+      },
+      "results": [
+        {
+          "id": "minecraft:resin_brick",
+          "count": 1
+        }
+      ],
+      "output": "1× minecraft:resin_brick",
+      "input": "1× minecraft:resin_clump",
+      "origin": {
+        "id": "smelters",
+        "label": "Better Smelters",
+        "accent": "#d78c55",
+        "category": "Base"
+      },
+      "originId": "smelters"
+    },
+    {
       "id": "better-smelters-furnace-minecraft-cactus",
       "identifier": "better_smelters:process/furnace/minecraft-cactus",
       "type": "machine",
@@ -3186,822 +3330,6 @@
       ],
       "output": "1× minecraft:green_dye",
       "input": "1× minecraft:cactus",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-oak-log",
-      "identifier": "better_smelters:process/furnace/minecraft-oak-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:oak_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:oak_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:oak_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-spruce-log",
-      "identifier": "better_smelters:process/furnace/minecraft-spruce-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:spruce_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:spruce_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:spruce_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-birch-log",
-      "identifier": "better_smelters:process/furnace/minecraft-birch-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:birch_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:birch_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:birch_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-jungle-log",
-      "identifier": "better_smelters:process/furnace/minecraft-jungle-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:jungle_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:jungle_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:jungle_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-acacia-log",
-      "identifier": "better_smelters:process/furnace/minecraft-acacia-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:acacia_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:acacia_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:acacia_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-dark-oak-log",
-      "identifier": "better_smelters:process/furnace/minecraft-dark-oak-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:dark_oak_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:dark_oak_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:dark_oak_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-cherry-log",
-      "identifier": "better_smelters:process/furnace/minecraft-cherry-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:cherry_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:cherry_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:cherry_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-mangrove-log",
-      "identifier": "better_smelters:process/furnace/minecraft-mangrove-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:mangrove_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:mangrove_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:mangrove_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-oak-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-oak-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_oak_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_oak_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_oak_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-spruce-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-spruce-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_spruce_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_spruce_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_spruce_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-birch-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-birch-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_birch_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_birch_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_birch_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-jungle-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-jungle-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_jungle_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_jungle_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_jungle_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-acacia-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-acacia-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_acacia_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_acacia_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_acacia_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-dark-oak-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-dark-oak-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_dark_oak_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_dark_oak_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_dark_oak_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-cherry-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-cherry-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_cherry_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_cherry_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_cherry_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-stripped-mangrove-log",
-      "identifier": "better_smelters:process/furnace/minecraft-stripped-mangrove-log",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:stripped_mangrove_log",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:stripped_mangrove_log",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:stripped_mangrove_log",
-      "origin": {
-        "id": "smelters",
-        "label": "Better Smelters",
-        "accent": "#d78c55",
-        "category": "Base"
-      },
-      "originId": "smelters"
-    },
-    {
-      "id": "better-smelters-furnace-minecraft-wood",
-      "identifier": "better_smelters:process/furnace/minecraft-wood",
-      "type": "machine",
-      "station": "better_smelters_furnace",
-      "category": "Furnace recipes",
-      "recipeKind": "processing",
-      "slotCount": 1,
-      "slots": [
-        {
-          "id": "minecraft:wood",
-          "count": 1
-        },
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ],
-      "inputs": [
-        {
-          "id": "minecraft:wood",
-          "count": 1
-        }
-      ],
-      "result": {
-        "id": "minecraft:charcoal",
-        "count": 1
-      },
-      "results": [
-        {
-          "id": "minecraft:charcoal",
-          "count": 1
-        }
-      ],
-      "output": "1× minecraft:charcoal",
-      "input": "1× minecraft:wood",
       "origin": {
         "id": "smelters",
         "label": "Better Smelters",

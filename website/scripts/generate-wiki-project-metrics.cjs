@@ -18,6 +18,7 @@ const {wikiProjects} = require('../src/wiki/projects');
 const catalogPath = path.resolve(__dirname, '../src/data/projectCatalog.json');
 const catalog = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 for (const record of catalog.projects) {
+  if (process.argv.includes('--releases-only') && !['utilitycraft', 'ascendant-technology'].includes(record.id)) continue;
   const project = wikiProjects[record.id];
   if (!project) continue;
   if (project.machines.length || record.metrics.machines !== undefined) record.metrics.machines = project.machines.length;

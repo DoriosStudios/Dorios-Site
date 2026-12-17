@@ -3,16 +3,16 @@
     "id": "ascendant-technology",
     "repository": "DoriosStudios/Ascendant-Technology",
     "endpoint": "https://api.github.com/repos/DoriosStudios/Ascendant-Technology/releases",
-    "downloads": 7695,
-    "display": "7.6K+",
-    "releases": 21,
-    "assets": 29,
+    "downloads": 8509,
+    "display": "8.5K+",
+    "releases": 24,
+    "assets": 35,
     "version": "0.9.4",
-    "latestReleaseTag": "v0.9.4-beta",
-    "latestReleaseName": "v0.9.4",
-    "latestReleaseUrl": "https://github.com/DoriosStudios/Ascendant-Technology/releases/tag/v0.9.4-beta",
-    "latestReleasePublishedAt": "2026-11-12T16:10:45Z",
-    "updatedAt": "2026-11-20T01:18:17.236Z"
+    "latestReleaseTag": "v0.9.4d-beta",
+    "latestReleaseName": "v0.9.4d",
+    "latestReleaseUrl": "https://github.com/DoriosStudios/Ascendant-Technology/releases/tag/v0.9.4d-beta",
+    "latestReleasePublishedAt": "2026-11-28T19:04:10Z",
+    "updatedAt": "2026-12-17T11:12:45.827Z"
   },
   "heavy-machinery": {
     "id": "heavy-machinery",
@@ -33,8 +33,8 @@
     "id": "utilitycraft",
     "repository": "DoriosStudios/UtilityCraft",
     "endpoint": "https://api.github.com/repos/DoriosStudios/UtilityCraft/releases",
-    "downloads": 3524,
-    "display": "3.5K+",
+    "downloads": 3752,
+    "display": "3.7K+",
     "releases": 37,
     "assets": 69,
     "version": "3.6.3",
@@ -42,7 +42,7 @@
     "latestReleaseName": "UtilityCraft v3.6.3",
     "latestReleaseUrl": "https://github.com/DoriosStudios/UtilityCraft/releases/tag/v3.6.3",
     "latestReleasePublishedAt": "2026-11-13T16:06:03Z",
-    "updatedAt": "2026-11-20T01:18:16.383Z"
+    "updatedAt": "2026-12-17T11:12:47.017Z"
   },
   "better-containers": {
     "id": "better-containers",

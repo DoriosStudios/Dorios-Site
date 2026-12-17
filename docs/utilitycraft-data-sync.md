@@ -1,41 +1,34 @@
 # Atualização dos dados da wiki
 
-## Fontes atuais
+## Versões publicadas
 
-A sincronização de 19/11/2026 usa os checkouts em `Documents/Projects/projects`.
-O UtilityCraft usa o clone separado em `Dorios Site/wiki-sources/UtilityCraft`,
-atualizado por fast-forward até a revisão `d02253ea` (manifest 3.6.3).
-O Ascendant Technology foi importado da revisão `21294c82` (manifest 0.9.4).
-
-A versão do manifest identifica a fonte importada; a disponibilidade de downloads
-continua sendo obtida separadamente pelo cache de releases. Alterações locais
-nos packs são identificadas pelo campo `source.dirty` dos manifests da wiki.
+A sincronização de 17/12/2026 usa o UtilityCraft v3.6.3 (d02253eab305)
+e o Ascendant Technology v0.9.4d-beta (ee59ea8d82c6). A versão exibida
+acompanha os dados importados mesmo quando o contador de downloads recebe
+uma versão mais recente.
 
 ## Sincronização
 
-Na pasta `website`, execute:
+Na pasta website, prepare os clones uma vez e sincronize os dois projetos.
 
 ```powershell
-npm run sync:wiki
+$config = Get-Content -Raw scripts/wiki-visual-sources.config.json | ConvertFrom-Json
+foreach ($p in $config.projects) {
+    $dest = "../../wiki-sources/$($p.tag)/$($p.bridgeProject)"
+    if (!(Test-Path -LiteralPath $dest)) {
+        git clone --depth 1 --branch $p.tag $p.repository $dest
+    }
+}
+npm run sync:wiki -- --releases-only
 ```
 
-O comando atualiza as nove wikis existentes: UtilityCraft, Ascendant Technology,
-Heavy Machinery, Digital Storage, Better Smelters, Bountiful Bonsais, Excavate,
-Tiered Machinery e Trinkets. Atualiza também as versões, requisitos, ícones,
-revisões e métricas dos projetos locais já presentes no catálogo, preservando
-as decisões de publicação e os textos editoriais. Fontes ausentes são preservadas.
-Não cria wikis nem altera os projetos de origem.
-
-Para escolher as fontes explicitamente:
-
-```powershell
-$env:BRIDGE_PROJECTS_PATH = 'C:/caminho/para/projects'
-$env:UTILITYCRAFT_PROJECT_PATH = 'C:/caminho/para/UtilityCraft'
-npm run sync:wiki
-```
-
-Antes de sincronizar, mantenha o clone separado do UtilityCraft na revisão
-desejada. O comando não faz fetch, merge, commit, push ou publicação.
+Ao atualizar uma release, altere a tag e o SHA completo do commit na configuração
+e repita o procedimento. Revise as descrições nos três idiomas. Os caminhos
+UTILITYCRAFT_PROJECT_PATH e ASCENDANT_TECHNOLOGY_PROJECT_PATH também aceitam
+clones limpos da revisão fixada. A sincronização exige os dois clones.
+Sem os clones, os geradores de build preservam os dados existentes.
+A sincronização geral sem a opção --releases-only também importa outros
+projetos locais. As receitas compartilhadas podem incluir integrações do Heavy Machinery.
 
 ## Dados e conteúdo
 

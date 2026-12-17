@@ -160,3 +160,22 @@ test('editorial translation leaves semantic fields stable and translates support
   assert.equal(wikiText('es-MX', '20% chance'), '20% de probabilidad');
   for (const [key, translations] of Object.entries(copy)) assert.ok(translations.length === 2 && translations.every((value) => typeof value === 'string'), key);
 });
+
+test('published wiki sources match the release pins and exclude development entries', async () => {
+  const {projects} = require('./wiki-visual-sources.config.json');
+  const catalog = require('../src/data/projectCatalog.json');
+  const {withProjectStatistics} = await import('../src/data/projectStatistics.mjs');
+  for (const {id, revision, tag} of projects) {
+    const manifest = require('../src/wiki/projects/' + id + '/manifest.json');
+    const project = catalog.projects.find(p => p.id === id);
+    assert.equal(manifest.source.revision, revision.slice(0, 12));
+    assert.equal(manifest.source.dirty, false);
+    assert.equal(project.source.releaseTag, tag);
+    assert.equal(withProjectStatistics(project, {githubReleaseStats: {[id]: {downloads: 1, version: '1.0.0'}}, curseForgeStats: {}}).version, tag.slice(1));
+    if (tag === 'v0.9.4d-beta') {
+      assert.ok(!manifest.content.blocks.some(b => b.id === 'kyarium_matrix'));
+      assert.ok(require('../src/wiki/projects/ascendant-technology/processingRecipes.json')
+        .some(r => r.station === 'singularity_fabricator' && r.recipeKind === 'cloning'));
+    }
+  }
+});

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T00:11:35.054648+00:00",
+  "generatedAt": "2026-12-06T02:41:15.527319+00:00",
   "project": {
     "id": "trinkets",
     "name": "Dorios' Trinkets",
-    "version": "2.1.2"
+    "version": "2.2.2"
   },
   "source": {
     "bridgeProject": "Dorios-Trinkets",
-    "revision": "b8edd7c6eb33",
-    "dirty": false
+    "revision": "e7d3b2fe3df9",
+    "dirty": true
   },
   "counts": {
     "items": 91,
@@ -103,42 +103,6 @@
         "source": "BP/items/gauntlet/fire_claw.json"
       },
       {
-        "id": "paladin_boots",
-        "slug": "paladin-boots",
-        "identifier": "dorios:paladin_boots",
-        "name": "Blessed Boots",
-        "category": "General",
-        "image": "textures/items/paladin_boots.png",
-        "source": "BP/items/paladin_boots.json"
-      },
-      {
-        "id": "paladin_chestplate",
-        "slug": "paladin-chestplate",
-        "identifier": "dorios:paladin_chestplate",
-        "name": "Blessed Chestplate",
-        "category": "General",
-        "image": "textures/items/paladin_chestplate.png",
-        "source": "BP/items/paladin_chestplate.json"
-      },
-      {
-        "id": "paladin_helmet",
-        "slug": "paladin-helmet",
-        "identifier": "dorios:paladin_helmet",
-        "name": "Blessed Helmet",
-        "category": "General",
-        "image": "textures/items/paladin_helmet.png",
-        "source": "BP/items/paladin_helmet.json"
-      },
-      {
-        "id": "paladin_leggings",
-        "slug": "paladin-leggings",
-        "identifier": "dorios:paladin_leggings",
-        "name": "Blessed Leggings",
-        "category": "General",
-        "image": "textures/items/paladin_leggings.png",
-        "source": "BP/items/paladin_leggings.json"
-      },
-      {
         "id": "blood_pact",
         "slug": "blood-pact",
         "identifier": "dorios:blood_pact",
@@ -173,42 +137,6 @@
         "category": "General",
         "image": "textures/items/bloodbound_emblem.png",
         "source": "BP/items/bloodbound_emblem.json"
-      },
-      {
-        "id": "blood_boots",
-        "slug": "blood-boots",
-        "identifier": "dorios:blood_boots",
-        "name": "Bloodforged Boots",
-        "category": "General",
-        "image": "textures/items/blood_boots.png",
-        "source": "BP/items/blood_boots.json"
-      },
-      {
-        "id": "blood_chestplate",
-        "slug": "blood-chestplate",
-        "identifier": "dorios:blood_chestplate",
-        "name": "Bloodforged Chestguard",
-        "category": "General",
-        "image": "textures/items/blood_chestplate.png",
-        "source": "BP/items/blood_chestplace.json"
-      },
-      {
-        "id": "blood_leggings",
-        "slug": "blood-leggings",
-        "identifier": "dorios:blood_leggings",
-        "name": "Bloodforged Greaves",
-        "category": "General",
-        "image": "textures/items/blood_leggings.png",
-        "source": "BP/items/blood_leggings.json"
-      },
-      {
-        "id": "blood_helmet",
-        "slug": "blood-helmet",
-        "identifier": "dorios:blood_helmet",
-        "name": "Bloodforged Helm",
-        "category": "General",
-        "image": "textures/items/blood_helmet.png",
-        "source": "BP/items/blood_helmet.json"
       },
       {
         "id": "bloodgem",
@@ -571,15 +499,6 @@
         "source": "BP/items/hearts/sacred_heart.json"
       },
       {
-        "id": "scroll",
-        "slug": "scroll",
-        "identifier": "dorios:scroll",
-        "name": "Scroll",
-        "category": "Core",
-        "image": "textures/items/scroll.png",
-        "source": "BP/items/core/scroll.json"
-      },
-      {
         "id": "soul_heart",
         "slug": "soul-heart",
         "identifier": "dorios:soul_heart",
@@ -839,6 +758,87 @@
         "category": "Hearts",
         "image": "textures/items/wither_heart.png",
         "source": "BP/items/hearts/wither_heart.json"
+      },
+      {
+        "id": "paladin_boots",
+        "slug": "paladin-boots",
+        "identifier": "dorios:paladin_boots",
+        "name": "§6Blessed Boots",
+        "category": "General",
+        "image": "textures/items/paladin_boots.png",
+        "source": "BP/items/paladin_boots.json"
+      },
+      {
+        "id": "paladin_chestplate",
+        "slug": "paladin-chestplate",
+        "identifier": "dorios:paladin_chestplate",
+        "name": "§6Blessed Chestplate",
+        "category": "General",
+        "image": "textures/items/paladin_chestplate.png",
+        "source": "BP/items/paladin_chestplate.json"
+      },
+      {
+        "id": "paladin_helmet",
+        "slug": "paladin-helmet",
+        "identifier": "dorios:paladin_helmet",
+        "name": "§6Blessed Helmet",
+        "category": "General",
+        "image": "textures/items/paladin_helmet.png",
+        "source": "BP/items/paladin_helmet.json"
+      },
+      {
+        "id": "paladin_leggings",
+        "slug": "paladin-leggings",
+        "identifier": "dorios:paladin_leggings",
+        "name": "§6Blessed Leggings",
+        "category": "General",
+        "image": "textures/items/paladin_leggings.png",
+        "source": "BP/items/paladin_leggings.json"
+      },
+      {
+        "id": "blood_boots",
+        "slug": "blood-boots",
+        "identifier": "dorios:blood_boots",
+        "name": "§cBloodforged Boots",
+        "category": "General",
+        "image": "textures/items/blood_boots.png",
+        "source": "BP/items/blood_boots.json"
+      },
+      {
+        "id": "blood_chestplate",
+        "slug": "blood-chestplate",
+        "identifier": "dorios:blood_chestplate",
+        "name": "§cBloodforged Chestguard",
+        "category": "General",
+        "image": "textures/items/blood_chestplate.png",
+        "source": "BP/items/blood_chestplace.json"
+      },
+      {
+        "id": "blood_leggings",
+        "slug": "blood-leggings",
+        "identifier": "dorios:blood_leggings",
+        "name": "§cBloodforged Greaves",
+        "category": "General",
+        "image": "textures/items/blood_leggings.png",
+        "source": "BP/items/blood_leggings.json"
+      },
+      {
+        "id": "blood_helmet",
+        "slug": "blood-helmet",
+        "identifier": "dorios:blood_helmet",
+        "name": "§cBloodforged Helm",
+        "category": "General",
+        "image": "textures/items/blood_helmet.png",
+        "source": "BP/items/blood_helmet.json"
+      },
+      {
+        "id": "scroll",
+        "slug": "scroll",
+        "identifier": "dorios:scroll",
+        "name": "§rScroll",
+        "category": "Core",
+        "image": "textures/items/scroll.png",
+        "source": "BP/items/core/scroll.json"
       }
     ],
     "blocks": [
@@ -848,7 +848,7 @@
         "identifier": "dorios:lava_flow_0",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_flow_0-1f15fab968d2-66fff8770474b5f8bf9dcbf5.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_0.png",
@@ -871,7 +871,7 @@
         "identifier": "dorios:lava_flow_1",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_flow_1-4d401a2aa52f-f697d9ea8438cbef6bf69198.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_1.png",
@@ -894,7 +894,7 @@
         "identifier": "dorios:lava_flow_2",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_flow_2-6400245d9772-9a5ac34281afadf9b6cf5bd3.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_2.png",
@@ -917,7 +917,7 @@
         "identifier": "dorios:lava_solid_0",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_solid_0-fe89cc5a8ef5-f89f2e6fde79d7dfc12af02c.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_0.png",
@@ -940,7 +940,7 @@
         "identifier": "dorios:lava_solid_1",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_solid_1-510ce9841636-d737e29952e353989db49bb7.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_1.png",
@@ -963,7 +963,7 @@
         "identifier": "dorios:lava_solid_2",
         "name": "Solid Lava",
         "category": "General",
-        "render": null,
+        "render": "auto-renders/dorios_lava_solid_2-89e4cce719e2-cbf5f0578ec83ad3c3ee0cd6.png",
         "itemImage": null,
         "faces": {
           "top": "textures/blocks/lava_solid_2.png",
@@ -989,6 +989,8 @@
         "name": "Player",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/player.json"
       },
       {
@@ -998,6 +1000,8 @@
         "name": "Trinkets Inv",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/trinkets_inv.json"
       }
     ],
@@ -1537,42 +1541,6 @@
         "source": "BP/items/gauntlet/fire_claw.json"
       },
       {
-        "id": "paladin_boots",
-        "slug": "paladin-boots",
-        "identifier": "dorios:paladin_boots",
-        "name": "Blessed Boots",
-        "category": "General",
-        "image": "textures/items/paladin_boots.png",
-        "source": "BP/items/paladin_boots.json"
-      },
-      {
-        "id": "paladin_chestplate",
-        "slug": "paladin-chestplate",
-        "identifier": "dorios:paladin_chestplate",
-        "name": "Blessed Chestplate",
-        "category": "General",
-        "image": "textures/items/paladin_chestplate.png",
-        "source": "BP/items/paladin_chestplate.json"
-      },
-      {
-        "id": "paladin_helmet",
-        "slug": "paladin-helmet",
-        "identifier": "dorios:paladin_helmet",
-        "name": "Blessed Helmet",
-        "category": "General",
-        "image": "textures/items/paladin_helmet.png",
-        "source": "BP/items/paladin_helmet.json"
-      },
-      {
-        "id": "paladin_leggings",
-        "slug": "paladin-leggings",
-        "identifier": "dorios:paladin_leggings",
-        "name": "Blessed Leggings",
-        "category": "General",
-        "image": "textures/items/paladin_leggings.png",
-        "source": "BP/items/paladin_leggings.json"
-      },
-      {
         "id": "blood_pact",
         "slug": "blood-pact",
         "identifier": "dorios:blood_pact",
@@ -1607,42 +1575,6 @@
         "category": "General",
         "image": "textures/items/bloodbound_emblem.png",
         "source": "BP/items/bloodbound_emblem.json"
-      },
-      {
-        "id": "blood_boots",
-        "slug": "blood-boots",
-        "identifier": "dorios:blood_boots",
-        "name": "Bloodforged Boots",
-        "category": "General",
-        "image": "textures/items/blood_boots.png",
-        "source": "BP/items/blood_boots.json"
-      },
-      {
-        "id": "blood_chestplate",
-        "slug": "blood-chestplate",
-        "identifier": "dorios:blood_chestplate",
-        "name": "Bloodforged Chestguard",
-        "category": "General",
-        "image": "textures/items/blood_chestplate.png",
-        "source": "BP/items/blood_chestplace.json"
-      },
-      {
-        "id": "blood_leggings",
-        "slug": "blood-leggings",
-        "identifier": "dorios:blood_leggings",
-        "name": "Bloodforged Greaves",
-        "category": "General",
-        "image": "textures/items/blood_leggings.png",
-        "source": "BP/items/blood_leggings.json"
-      },
-      {
-        "id": "blood_helmet",
-        "slug": "blood-helmet",
-        "identifier": "dorios:blood_helmet",
-        "name": "Bloodforged Helm",
-        "category": "General",
-        "image": "textures/items/blood_helmet.png",
-        "source": "BP/items/blood_helmet.json"
       },
       {
         "id": "bloodgem",
@@ -2005,15 +1937,6 @@
         "source": "BP/items/hearts/sacred_heart.json"
       },
       {
-        "id": "scroll",
-        "slug": "scroll",
-        "identifier": "dorios:scroll",
-        "name": "Scroll",
-        "category": "Core",
-        "image": "textures/items/scroll.png",
-        "source": "BP/items/core/scroll.json"
-      },
-      {
         "id": "soul_heart",
         "slug": "soul-heart",
         "identifier": "dorios:soul_heart",
@@ -2273,6 +2196,87 @@
         "category": "Hearts",
         "image": "textures/items/wither_heart.png",
         "source": "BP/items/hearts/wither_heart.json"
+      },
+      {
+        "id": "paladin_boots",
+        "slug": "paladin-boots",
+        "identifier": "dorios:paladin_boots",
+        "name": "§6Blessed Boots",
+        "category": "General",
+        "image": "textures/items/paladin_boots.png",
+        "source": "BP/items/paladin_boots.json"
+      },
+      {
+        "id": "paladin_chestplate",
+        "slug": "paladin-chestplate",
+        "identifier": "dorios:paladin_chestplate",
+        "name": "§6Blessed Chestplate",
+        "category": "General",
+        "image": "textures/items/paladin_chestplate.png",
+        "source": "BP/items/paladin_chestplate.json"
+      },
+      {
+        "id": "paladin_helmet",
+        "slug": "paladin-helmet",
+        "identifier": "dorios:paladin_helmet",
+        "name": "§6Blessed Helmet",
+        "category": "General",
+        "image": "textures/items/paladin_helmet.png",
+        "source": "BP/items/paladin_helmet.json"
+      },
+      {
+        "id": "paladin_leggings",
+        "slug": "paladin-leggings",
+        "identifier": "dorios:paladin_leggings",
+        "name": "§6Blessed Leggings",
+        "category": "General",
+        "image": "textures/items/paladin_leggings.png",
+        "source": "BP/items/paladin_leggings.json"
+      },
+      {
+        "id": "blood_boots",
+        "slug": "blood-boots",
+        "identifier": "dorios:blood_boots",
+        "name": "§cBloodforged Boots",
+        "category": "General",
+        "image": "textures/items/blood_boots.png",
+        "source": "BP/items/blood_boots.json"
+      },
+      {
+        "id": "blood_chestplate",
+        "slug": "blood-chestplate",
+        "identifier": "dorios:blood_chestplate",
+        "name": "§cBloodforged Chestguard",
+        "category": "General",
+        "image": "textures/items/blood_chestplate.png",
+        "source": "BP/items/blood_chestplace.json"
+      },
+      {
+        "id": "blood_leggings",
+        "slug": "blood-leggings",
+        "identifier": "dorios:blood_leggings",
+        "name": "§cBloodforged Greaves",
+        "category": "General",
+        "image": "textures/items/blood_leggings.png",
+        "source": "BP/items/blood_leggings.json"
+      },
+      {
+        "id": "blood_helmet",
+        "slug": "blood-helmet",
+        "identifier": "dorios:blood_helmet",
+        "name": "§cBloodforged Helm",
+        "category": "General",
+        "image": "textures/items/blood_helmet.png",
+        "source": "BP/items/blood_helmet.json"
+      },
+      {
+        "id": "scroll",
+        "slug": "scroll",
+        "identifier": "dorios:scroll",
+        "name": "§rScroll",
+        "category": "Core",
+        "image": "textures/items/scroll.png",
+        "source": "BP/items/core/scroll.json"
       }
     ]
   },

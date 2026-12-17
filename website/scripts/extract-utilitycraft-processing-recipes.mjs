@@ -911,7 +911,11 @@ function ascendantSpecializedRecipes(baseInfuser, ascendantInfuser, heavyInfuser
     }));
   }
 
-  const energizer = read('energizer.js', 'energizerRecipeDefinitions');
+  const energizerSource = readSource(root, 'energizer.js');
+  const energizerContext = /const\s+energizerNiobiumRecipe\s*=/.test(energizerSource)
+    ? {energizerNiobiumRecipe: read('energizer.js', 'energizerNiobiumRecipe')}
+    : {};
+  const energizer = read('energizer.js', 'energizerRecipeDefinitions', energizerContext);
   for (const [id, definition] of Object.entries(energizer)) {
     const input = normalizedStack(definition.input);
     const output = normalizedStack(definition.output);
@@ -1421,10 +1425,10 @@ const heavyCatalog = sourceAvailable['heavy-machinery']
 
 if (!selectedProject || selectedProject === 'utilitycraft') writeRecipes(outputPaths.utilitycraft, utilitycraftCatalog);
 if (!selectedProject || selectedProject === 'ascendant-technology') writeRecipes(outputPaths['ascendant-technology'], ascendantCatalog);
-if (!selectedProject || selectedProject === 'heavy-machinery') writeRecipes(outputPaths['heavy-machinery'], heavyCatalog);
+if (!process.argv.includes('--releases-only') && (!selectedProject || selectedProject === 'heavy-machinery')) writeRecipes(outputPaths['heavy-machinery'], heavyCatalog);
 
 process.stdout.write(
   selectedProject
     ? `Wrote ${{utilitycraft: utilitycraftCatalog, 'ascendant-technology': ascendantCatalog, 'heavy-machinery': heavyCatalog}[selectedProject].length} ${selectedProject} machine recipes.\n`
-    : `Wrote ${utilitycraftCatalog.length} UtilityCraft, ${ascendantCatalog.length} Ascendant Technology, and ${heavyCatalog.length} Heavy Machinery machine recipes.\n`,
+    : `Wrote ${utilitycraftCatalog.length} UtilityCraft, ${ascendantCatalog.length} Ascendant Technology, ${process.argv.includes('--releases-only') ? 'machine recipes.' : `and ${heavyCatalog.length} Heavy Machinery machine recipes.`}\n`,
 );

@@ -7,7 +7,7 @@ export default createGeneratedProject({
   name: "Effect Pillars",
   repository: "https://github.com/DoriosStudios/Effect-Pillars",
   overview: {
-    description: "Build an Effect Pillar to apply a status effect around a base, mine or mob farm. You choose the effect, its level and its range independently.",
+    description: "Stack the base, level block, range block and effect block in that order. Interact with the top block to switch the pillar on. Iron gives a radius of 25 blocks and a Nether Star extends it to 250. With a Levitation pillar, sneak inside its radius to rise.",
     heroImage: "/img/addons/pillars/MCPEDL.png",
     heroImageAlt: "Effect Pillars",
   },

@@ -1,16 +1,1526 @@
 {
   "schemaVersion": 1,
+  "generatedAt": "2026-12-06T02:39:33.633280+00:00",
   "project": {
     "id": "lamps",
-    "name": "Redstone Lamps Plus"
+    "name": "Redstone Lamps Plus",
+    "version": "8.8.9"
+  },
+  "source": {
+    "bridgeProject": "Redstone-Lamps-Plus",
+    "revision": null,
+    "dirty": null
+  },
+  "counts": {
+    "items": 0,
+    "catalogItems": 0,
+    "blocks": 21,
+    "entities": 0,
+    "recipes": 21,
+    "variantGroups": 0
   },
   "content": {
     "items": [],
-    "blocks": [],
+    "blocks": [
+      {
+        "id": "black_redstone_lamp",
+        "slug": "black-redstone-lamp",
+        "identifier": "redstone_lamps_plus:black_redstone_lamp",
+        "name": "Black Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_black_redstone_lamp-762728ecb870-9b5cb328dae65dc2ede8071e.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/black_redstone_lamp.png",
+          "left": "textures/blocks/black_redstone_lamp.png",
+          "right": "textures/blocks/black_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/black_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "blue_redstone_lamp",
+        "slug": "blue-redstone-lamp",
+        "identifier": "redstone_lamps_plus:blue_redstone_lamp",
+        "name": "Blue Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_blue_redstone_lamp-62292c8d607c-b37a758b37581dc433eff54f.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/blue_redstone_lamp.png",
+          "left": "textures/blocks/blue_redstone_lamp.png",
+          "right": "textures/blocks/blue_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/blue_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "brown_redstone_lamp",
+        "slug": "brown-redstone-lamp",
+        "identifier": "redstone_lamps_plus:brown_redstone_lamp",
+        "name": "Brown Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_brown_redstone_lamp-1524ebd52ab5-8c989bdb0b9889c957fa482d.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/brown_redstone_lamp.png",
+          "left": "textures/blocks/brown_redstone_lamp.png",
+          "right": "textures/blocks/brown_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/brown_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "copper_fan",
+        "slug": "copper-fan",
+        "identifier": "ubd:copper_fan",
+        "name": "Copper Fan",
+        "category": "General",
+        "render": "auto-renders/ubd_copper_fan-4426158776c9-274f6d1ab00653dadf0504e4.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/fan_block_off.png",
+          "left": "textures/blocks/fan_block_off.png",
+          "right": "textures/blocks/fan_block_off.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/copper_fan.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": 30,
+          "mapColor": "#ffffff",
+          "directional": true
+        }
+      },
+      {
+        "id": "cyan_redstone_lamp",
+        "slug": "cyan-redstone-lamp",
+        "identifier": "redstone_lamps_plus:cyan_redstone_lamp",
+        "name": "Cyan Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_cyan_redstone_lamp-f193dc1fa844-bacc21538402c73d9c639ff1.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/cyan_redstone_lamp.png",
+          "left": "textures/blocks/cyan_redstone_lamp.png",
+          "right": "textures/blocks/cyan_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/cyan_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "end_lamp",
+        "slug": "end-lamp",
+        "identifier": "redstone_lamps_plus:end_lamp",
+        "name": "End Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_end_lamp-01c10f0590c7-8519698a0cdec7bf56e3e46c.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/end_lamp.png",
+          "left": "textures/blocks/end_lamp.png",
+          "right": "textures/blocks/end_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/end_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "gray_redstone_lamp",
+        "slug": "gray-redstone-lamp",
+        "identifier": "redstone_lamps_plus:gray_redstone_lamp",
+        "name": "Gray Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_gray_redstone_lamp-13045f081302-3d5f8531a7b7df31f9005b1c.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/gray_redstone_lamp.png",
+          "left": "textures/blocks/gray_redstone_lamp.png",
+          "right": "textures/blocks/gray_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/gray_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "green_redstone_lamp",
+        "slug": "green-redstone-lamp",
+        "identifier": "redstone_lamps_plus:green_redstone_lamp",
+        "name": "Green Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_green_redstone_lamp-e65ed282dcc5-7bfa1680e1ef0417fb8766da.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/green_redstone_lamp.png",
+          "left": "textures/blocks/green_redstone_lamp.png",
+          "right": "textures/blocks/green_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/green_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "light_blue_redstone_lamp",
+        "slug": "light-blue-redstone-lamp",
+        "identifier": "redstone_lamps_plus:light_blue_redstone_lamp",
+        "name": "Light Blue Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_light_blue_redstone_lamp-f5252b098a38-1e386f450e43d804866e9df8.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/light_blue_redstone_lamp.png",
+          "left": "textures/blocks/light_blue_redstone_lamp.png",
+          "right": "textures/blocks/light_blue_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/light_blue_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "light_gray_redstone_lamp",
+        "slug": "light-gray-redstone-lamp",
+        "identifier": "redstone_lamps_plus:light_gray_redstone_lamp",
+        "name": "Light Gray Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_light_gray_redstone_lamp-6743726cf6ab-4f81f5c5607c819aa2a52b0a.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/light_gray_redstone_lamp.png",
+          "left": "textures/blocks/light_gray_redstone_lamp.png",
+          "right": "textures/blocks/light_gray_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/light_gray_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "lime_redstone_lamp",
+        "slug": "lime-redstone-lamp",
+        "identifier": "redstone_lamps_plus:lime_redstone_lamp",
+        "name": "Lime Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_lime_redstone_lamp-8ab7905fbc9f-b40b8e575b749b61c42163db.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/lime_redstone_lamp.png",
+          "left": "textures/blocks/lime_redstone_lamp.png",
+          "right": "textures/blocks/lime_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/lime_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "magenta_redstone_lamp",
+        "slug": "magenta-redstone-lamp",
+        "identifier": "redstone_lamps_plus:magenta_redstone_lamp",
+        "name": "Magenta Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_magenta_redstone_lamp-e1fc423dd545-0bc06b1c06faa099a7ea3092.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/magenta_redstone_lamp.png",
+          "left": "textures/blocks/magenta_redstone_lamp.png",
+          "right": "textures/blocks/magenta_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/magenta_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "margentlamp",
+        "slug": "margentlamp",
+        "identifier": "redstone_lamps_plus:margentlamp",
+        "name": "Margent Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_margentlamp-cd1fa04d1b40-a0038b53ced9d0040a29b0e3.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/margentlamp_off.png",
+          "left": "textures/blocks/margentlamp_off.png",
+          "right": "textures/blocks/margentlamp_off.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/margentlamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "nether_lamp",
+        "slug": "nether-lamp",
+        "identifier": "redstone_lamps_plus:nether_lamp",
+        "name": "Nether Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_nether_lamp-6ac5fdbe9144-05fa6d2615e5828c9ef50e5f.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/nether_lamp.png",
+          "left": "textures/blocks/nether_lamp.png",
+          "right": "textures/blocks/nether_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/nether_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "orange_redstone_lamp",
+        "slug": "orange-redstone-lamp",
+        "identifier": "redstone_lamps_plus:orange_redstone_lamp",
+        "name": "Orange Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_orange_redstone_lamp-739af583a790-44d556d32249087072667e84.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/orange_redstone_lamp.png",
+          "left": "textures/blocks/orange_redstone_lamp.png",
+          "right": "textures/blocks/orange_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/orange_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "pink_redstone_lamp",
+        "slug": "pink-redstone-lamp",
+        "identifier": "redstone_lamps_plus:pink_redstone_lamp",
+        "name": "Pink Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_pink_redstone_lamp-e7ce0f95349f-7e1335e887aab4bfc8659038.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/pink_redstone_lamp.png",
+          "left": "textures/blocks/pink_redstone_lamp.png",
+          "right": "textures/blocks/pink_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/pink_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "purple_redstone_lamp",
+        "slug": "purple-redstone-lamp",
+        "identifier": "redstone_lamps_plus:purple_redstone_lamp",
+        "name": "Purple Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_purple_redstone_lamp-0b1c6e52aab3-23d5cedbce8a8c7900f276a6.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/purple_redstone_lamp.png",
+          "left": "textures/blocks/purple_redstone_lamp.png",
+          "right": "textures/blocks/purple_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/purple_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "red_redstone_lamp",
+        "slug": "red-redstone-lamp",
+        "identifier": "redstone_lamps_plus:red_redstone_lamp",
+        "name": "Red Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_red_redstone_lamp-4d60fd95909d-2fe56b3306e01ca178d7b32c.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/red_redstone_lamp.png",
+          "left": "textures/blocks/red_redstone_lamp.png",
+          "right": "textures/blocks/red_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/red_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "soul_lamp",
+        "slug": "soul-lamp",
+        "identifier": "redstone_lamps_plus:soul_lamp",
+        "name": "Soul Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_soul_lamp-83197fc922fb-35035ac519f37c4baf3b867c.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/soul_lamp_off.png",
+          "left": "textures/blocks/soul_lamp_off.png",
+          "right": "textures/blocks/soul_lamp_off.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/soul_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "white_redstone_lamp",
+        "slug": "white-redstone-lamp",
+        "identifier": "redstone_lamps_plus:white_redstone_lamp",
+        "name": "White Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_white_redstone_lamp-442251198669-729e2ad0b3ccf618b167ba0d.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/white_redstone_lamp.png",
+          "left": "textures/blocks/white_redstone_lamp.png",
+          "right": "textures/blocks/white_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/white_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      },
+      {
+        "id": "yellow_redstone_lamp",
+        "slug": "yellow-redstone-lamp",
+        "identifier": "redstone_lamps_plus:yellow_redstone_lamp",
+        "name": "Yellow Redstone Lamp",
+        "category": "General",
+        "render": "auto-renders/redstone_lamps_plus_yellow_redstone_lamp-bf7d1eab5360-72852864d4fc2f04f0e490de.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/yellow_redstone_lamp.png",
+          "left": "textures/blocks/yellow_redstone_lamp.png",
+          "right": "textures/blocks/yellow_redstone_lamp.png"
+        },
+        "componentKeys": [
+          "minecraft:collision_box",
+          "minecraft:custom_components",
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:friction",
+          "minecraft:geometry",
+          "minecraft:light_dampening",
+          "minecraft:light_emission",
+          "minecraft:map_color",
+          "minecraft:redstone_conductivity",
+          "minecraft:selection_box",
+          "minecraft:tick"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/yellow_redstone_lamp.json",
+        "blockData": {
+          "breakTime": 0.3,
+          "mineable": true,
+          "explosionResistance": 0.3,
+          "lightEmission": 0,
+          "friction": 0.4,
+          "mapColor": "#FFFFFF",
+          "directional": false
+        }
+      }
+    ],
     "entities": [],
-    "recipes": []
+    "recipes": [
+      {
+        "id": "black_redstone_lamp_a5503789",
+        "identifier": "black_redstone_lamp_a5503789",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:black_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:black_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_black_redstone_lamp.json"
+      },
+      {
+        "id": "blue_redstone_lamp_3b574adf",
+        "identifier": "blue_redstone_lamp_3b574adf",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:blue_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:blue_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_blue_redstone_lamp.json"
+      },
+      {
+        "id": "brown_redstone_lamp_58a5cd33",
+        "identifier": "brown_redstone_lamp_58a5cd33",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:brown_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:brown_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_brown_redstone_lamp.json"
+      },
+      {
+        "id": "copper_fan_5d2d560c",
+        "identifier": "copper_fan_5d2d560c",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          null,
+          {
+            "id": "minecraft:copper_block",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:copper_block",
+            "count": 1
+          },
+          {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          {
+            "id": "minecraft:copper_block",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:copper_block",
+            "count": 1
+          },
+          null
+        ],
+        "slotCount": 5,
+        "result": {
+          "id": "ubd:copper_fan",
+          "count": 1
+        },
+        "source": "BP/recipes/ubd_copper_fan.json"
+      },
+      {
+        "id": "cyan_redstone_lamp_64256d3d",
+        "identifier": "cyan_redstone_lamp_64256d3d",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:cyan_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:cyan_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_cyan_redstone_lamp.json"
+      },
+      {
+        "id": "end_lamp_cd251ab2",
+        "identifier": "end_lamp_cd251ab2",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          },
+          {
+            "id": "minecraft:purple_dye",
+            "count": 1
+          },
+          {
+            "id": "minecraft:end_stone",
+            "count": 1
+          }
+        ],
+        "slotCount": 9,
+        "result": {
+          "id": "redstone_lamps_plus:end_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_end_lamp.json"
+      },
+      {
+        "id": "gray_redstone_lamp_c1954c02",
+        "identifier": "gray_redstone_lamp_c1954c02",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:gray_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:gray_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_gray_redstone_lamp.json"
+      },
+      {
+        "id": "green_redstone_lamp_8eacfa1b",
+        "identifier": "green_redstone_lamp_8eacfa1b",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:green_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:green_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_green_redstone_lamp.json"
+      },
+      {
+        "id": "light_blue_redstone_lamp_c407af58",
+        "identifier": "light_blue_redstone_lamp_c407af58",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:light_blue_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:light_blue_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_light_blue_redstone_lamp.json"
+      },
+      {
+        "id": "light_gray_redstone_lamp_6343d0cb",
+        "identifier": "light_gray_redstone_lamp_6343d0cb",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:light_gray_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:light_gray_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_light_gray_redstone_lamp.json"
+      },
+      {
+        "id": "lime_redstone_lamp_f0ce64fb",
+        "identifier": "lime_redstone_lamp_f0ce64fb",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:lime_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:lime_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_lime_redstone_lamp.json"
+      },
+      {
+        "id": "magenta_redstone_lamp_83b3c895",
+        "identifier": "magenta_redstone_lamp_83b3c895",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:magenta_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:magenta_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_magenta_redstone_lamp.json"
+      },
+      {
+        "id": "margentlamp_ae86371e",
+        "identifier": "margentlamp_ae86371e",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          null,
+          {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:magma_cream",
+            "count": 1
+          },
+          null
+        ],
+        "slotCount": 5,
+        "result": {
+          "id": "redstone_lamps_plus:margentlamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_margentlamp.json"
+      },
+      {
+        "id": "nether_lamp_7705a944",
+        "identifier": "nether_lamp_7705a944",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:netherrack",
+            "count": 1
+          },
+          {
+            "id": "minecraft:red_dye",
+            "count": 1
+          },
+          {
+            "id": "minecraft:white_dye",
+            "count": 1
+          },
+          {
+            "id": "minecraft:red_dye",
+            "count": 1
+          }
+        ],
+        "slotCount": 9,
+        "result": {
+          "id": "redstone_lamps_plus:nether_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_nether_lamp.json"
+      },
+      {
+        "id": "orange_redstone_lamp_aa1d564f",
+        "identifier": "orange_redstone_lamp_aa1d564f",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:orange_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:orange_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_orange_redstone_lamp.json"
+      },
+      {
+        "id": "pink_redstone_lamp_3a8fba62",
+        "identifier": "pink_redstone_lamp_3a8fba62",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:pink_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:pink_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_pink_redstone_lamp.json"
+      },
+      {
+        "id": "purple_redstone_lamp_9098db0f",
+        "identifier": "purple_redstone_lamp_9098db0f",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:purple_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:purple_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_purple_redstone_lamp.json"
+      },
+      {
+        "id": "red_redstone_lamp_fe2b6244",
+        "identifier": "red_redstone_lamp_fe2b6244",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:red_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:red_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_red_redstone_lamp.json"
+      },
+      {
+        "id": "soul_lamp3111aff8",
+        "identifier": "soul_lamp3111aff8",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          null,
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:soul_sand",
+            "count": 1
+          },
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          null,
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          null
+        ],
+        "slotCount": 5,
+        "result": {
+          "id": "redstone_lamps_plus:soul_lamp",
+          "count": 4
+        },
+        "source": "BP/recipes/redstone_lamps_plus_soul_lamp.json"
+      },
+      {
+        "id": "white_redstone_lamp_30ddc9e6",
+        "identifier": "white_redstone_lamp_30ddc9e6",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:white_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:white_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_white_redstone_lamp.json"
+      },
+      {
+        "id": "yellow_redstone_lamp_3002dd5a",
+        "identifier": "yellow_redstone_lamp_3002dd5a",
+        "kind": "shaped",
+        "station": "crafting_table",
+        "slots": [
+          {
+            "id": "minecraft:redstone_lamp",
+            "count": 1
+          },
+          {
+            "id": "minecraft:yellow_dye",
+            "count": 1
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "slotCount": 2,
+        "result": {
+          "id": "redstone_lamps_plus:yellow_redstone_lamp",
+          "count": 1
+        },
+        "source": "BP/recipes/redstone_lamps_plus_yellow_redstone_lamp.json"
+      }
+    ]
   },
   "catalog": {
     "items": []
-  }
+  },
+  "variantGroups": []
 }

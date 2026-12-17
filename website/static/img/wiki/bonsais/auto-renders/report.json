@@ -1,0 +1,17 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 0,
+    "reused": 1,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:bonsai",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_bonsai-33406b4dce76-780e2b8c214525df5d25ea21.png"
+    }
+  ],
+  "resourceIssues": []
+}

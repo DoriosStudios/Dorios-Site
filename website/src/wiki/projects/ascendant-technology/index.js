@@ -99,7 +99,7 @@ const ascendantTechnology = createGeneratedProject({
   additionalGeneratorIds: ['cobble_gen_6'],
   overview: {
     eyebrow: 'Official UtilityCraft end-game expansion',
-    description: 'Ascendant Technology extends UtilityCraft with absolute-tier infrastructure, superior machines, advanced materials, fluid capsules, overclock networks, and deliberate late-game optimization.',
+    description: "Use the Catalyst Weaver to refine Aetherium and route items between processors on conveyors.",
     heroImage: 'showcase/machines_render.png',
     heroImageAlt: 'Complete Ascendant Technology machine lineup',
     cardImage: 'renders/catalyst_weaver.png',
@@ -115,7 +115,7 @@ const ascendantTechnology = createGeneratedProject({
     stepsTitle: 'Progress beyond the UtilityCraft end game.',
     steps: [
       {title: 'Reach the absolute tier', copy: 'Refine Aetherium, superior components, modules, and infrastructure from the UtilityCraft progression.'},
-      {title: 'Build superior machines', copy: 'Use specialized processors for cryogenics, genetics, singularities, catalysts, fluids, and high-density production.'},
+      {title: 'Build superior machines', copy: 'Use specialized processors for cryogenics, genetics, material replication, catalysts, fluids, and high-density production.'},
       {title: 'Optimize the network', copy: 'Combine absolute generators, Power Beacons, Overclock systems, capsules, conveyors, and advanced storage.'},
     ],
   },
@@ -126,7 +126,7 @@ const ascendantTechnology = createGeneratedProject({
     {name: 'Absolute Generators', icon: 'battery', description: 'The fifth generator tier, built to supply high-output Dorios Energy for Ascendant industrial networks.'},
     {name: 'Cryogenic Branches', icon: 'droplet', description: 'Cryogenic work is split between the Cryo Freezer, Cryofluid Synthesizer, and Cryo Stabilizer so each production lane can scale independently.'},
     {name: 'Overclock Network', icon: 'network', description: 'An Overclock Tower consumes fuel, Reinforced Cable carries the network, and Overclock Relays distribute the selected boost to supported machines.'},
-    {name: 'Progression Status', icon: 'settings', description: 'Aetherium, Titanium, and Tungsten are documented current materials. Niobium, Singularities, and Kyarium remain planned progression; the Singularity Fabricator is pending rework.'},
+    {name: 'Material replication', icon: 'settings', description: "The Singularity Fabricator uses Dark Matter and energy to copy selected materials. It returns the original and the copy through separate outputs."},
   ],
   machineNotice: {
     title: 'Superior machine rule',

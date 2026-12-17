@@ -8,7 +8,7 @@ export default createGeneratedProject({
   repository: "https://github.com/DoriosStudios/Paxels-and-AIOTs",
   itemProfiles: toolProfiles,
   overview: {
-    description: "A Paxel combines a pickaxe, axe and shovel. An AIOT (All-In-One Tool) adds the sword and hoe functions, including a 3×3 farming action. This guide uses the item definitions from version 1.0.5.",
+    description: "Combine a pickaxe, shovel and axe into a Paxel, then add a sword and hoe to make an AIOT of the same material. Use the AIOT while standing to till soil and harvest supported crops in a 3×3 area. Sneak to turn eligible soil into paths over the same area.",
     heroImage: "/img/projects/paxels/pack_icon.png",
     heroImageAlt: "Paxels & AIOTs",
   },

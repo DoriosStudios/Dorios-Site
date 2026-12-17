@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 4,
+    "reused": 0,
+    "ignored": 0,
+    "error": 23
+  },
+  "coverage": {
+    "entitiesFound": 9,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 3,
+    "unsupportedVariant": 0,
+    "renderFailure": 0,
+    "missingClient": 18,
+    "headNotResolved": 2
+  },
+  "results": [
+    {
+      "entity": "utilitycraft:combustion_chamber",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:combustion_chamber"
+    },
+    {
+      "entity": "utilitycraft:combustion_chamber",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:combustion_chamber"
+    },
+    {
+      "entity": "utilitycraft:combustion_chamber",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:combustion_chamber"
+    },
+    {
+      "entity": "utilitycraft:fluid_tank_nether_star_essence",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/fullBody-490f8b0825ac5277d7a696d7.png",
+      "warnings": []
+    },
+    {
+      "entity": "utilitycraft:fluid_tank_nether_star_essence",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/portrait-a7efa10180c3d16bb92dc415.png",
+      "warnings": []
+    },
+    {
+      "entity": "utilitycraft:fluid_tank_nether_star_essence",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_fluid_tank_entity; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:gas_turbine",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:gas_turbine"
+    },
+    {
+      "entity": "utilitycraft:gas_turbine",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:gas_turbine"
+    },
+    {
+      "entity": "utilitycraft:gas_turbine",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:gas_turbine"
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_gas",
+      "format": "fullBody",
+      "status": "error",
+      "code": "unresolvedController",
+      "message": "Unsupported Molang: v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64); Unsupported Molang token: v in v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64). Supply queries/expressions or explicit layers."
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_gas",
+      "format": "portrait",
+      "status": "error",
+      "code": "unresolvedController",
+      "message": "Unsupported Molang: v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64); Unsupported Molang token: v in v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64). Supply queries/expressions or explicit layers."
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_gas",
+      "format": "face",
+      "status": "error",
+      "code": "unresolvedController",
+      "message": "Unsupported Molang: v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64); Unsupported Molang token: v in v.gas_type * 65 + math.ceil(math.clamp(v.gas_opacity, 0.0, 1.0) * 64). Supply queries/expressions or explicit layers."
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_rotor",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/fullBody-b0dc96556cf859d6cfee9115.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_rotor",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/portrait-35eec6a399aa4b94d850c132.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:gas_turbine_rotor",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft.gas_turbine_rotor; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:multiblock_machine",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:multiblock_machine"
+    },
+    {
+      "entity": "utilitycraft:multiblock_machine",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:multiblock_machine"
+    },
+    {
+      "entity": "utilitycraft:multiblock_machine",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:multiblock_machine"
+    },
+    {
+      "entity": "utilitycraft:nuclear_reactor",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:nuclear_reactor"
+    },
+    {
+      "entity": "utilitycraft:nuclear_reactor",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:nuclear_reactor"
+    },
+    {
+      "entity": "utilitycraft:nuclear_reactor",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:nuclear_reactor"
+    },
+    {
+      "entity": "utilitycraft:power_condenser",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:power_condenser"
+    },
+    {
+      "entity": "utilitycraft:power_condenser",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:power_condenser"
+    },
+    {
+      "entity": "utilitycraft:power_condenser",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:power_condenser"
+    },
+    {
+      "entity": "utilitycraft:thermo_reactor",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:thermo_reactor"
+    },
+    {
+      "entity": "utilitycraft:thermo_reactor",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:thermo_reactor"
+    },
+    {
+      "entity": "utilitycraft:thermo_reactor",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:thermo_reactor"
+    }
+  ],
+  "resourceIssues": []
+}

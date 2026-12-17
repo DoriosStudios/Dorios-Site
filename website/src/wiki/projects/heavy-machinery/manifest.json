@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T00:13:18.744759+00:00",
+  "generatedAt": "2026-12-06T02:39:29.199375+00:00",
   "project": {
     "id": "heavy-machinery",
     "name": "Heavy Machinery",
@@ -8,8 +8,8 @@
   },
   "source": {
     "bridgeProject": "UtilityCraft-Heavy-Machinery",
-    "revision": "cab67c0d3b4d",
-    "dirty": true
+    "revision": "d29f23ad9114",
+    "dirty": false
   },
   "counts": {
     "items": 35,
@@ -339,35 +339,6 @@
     ],
     "blocks": [
       {
-        "id": "advanced_power_condenser_unit",
-        "slug": "advanced_power_condenser_unit",
-        "identifier": "utilitycraft:advanced_power_condenser_unit",
-        "name": "Advanced Power Condenser Unit",
-        "category": "Multiblock",
-        "render": "auto-renders/utilitycraft_advanced_power_condenser_unit-8466dc71dca3-6a34d8e5937899ce4b203b4a.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/multiblock/advanced_energy_condenser_up.png",
-          "left": "textures/blocks/multiblock/advanced_energy_condenser_side.png",
-          "right": "textures/blocks/multiblock/advanced_energy_condenser_side.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "tag:dorios:multiblock_component"
-        ],
-        "machineData": null,
-        "source": "BP/blocks/multiblock/power_condenser/advanced_power_condenser_unit.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "directional": false
-        }
-      },
-      {
         "id": "autosieve_controller",
         "slug": "autosieve_controller",
         "identifier": "utilitycraft:autosieve_controller",
@@ -399,35 +370,6 @@
           "mineable": true,
           "explosionResistance": "Immune",
           "directional": true
-        }
-      },
-      {
-        "id": "basic_power_condenser_unit",
-        "slug": "basic_power_condenser_unit",
-        "identifier": "utilitycraft:basic_power_condenser_unit",
-        "name": "Basic Power Condenser Unit",
-        "category": "Multiblock",
-        "render": "auto-renders/utilitycraft_basic_power_condenser_unit-5f367aa1b1a1-ae3857607814ed1a78b92815.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/multiblock/basic_energy_condenser_up.png",
-          "left": "textures/blocks/multiblock/basic_energy_condenser_side.png",
-          "right": "textures/blocks/multiblock/basic_energy_condenser_side.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "tag:dorios:multiblock_component"
-        ],
-        "machineData": null,
-        "source": "BP/blocks/multiblock/power_condenser/basic_power_condenser_unit.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "directional": false
         }
       },
       {
@@ -999,35 +941,6 @@
           "mineable": true,
           "explosionResistance": "Immune",
           "directional": true
-        }
-      },
-      {
-        "id": "expert_power_condenser_unit",
-        "slug": "expert_power_condenser_unit",
-        "identifier": "utilitycraft:expert_power_condenser_unit",
-        "name": "Expert Power Condenser Unit",
-        "category": "Multiblock",
-        "render": "auto-renders/utilitycraft_expert_power_condenser_unit-d0d1533f6a4f-70afcc45b556ad7b998dbc63.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/multiblock/expert_energy_condenser_up.png",
-          "left": "textures/blocks/multiblock/expert_energy_condenser_side.png",
-          "right": "textures/blocks/multiblock/expert_energy_condenser_side.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "tag:dorios:multiblock_component"
-        ],
-        "machineData": null,
-        "source": "BP/blocks/multiblock/power_condenser/expert_power_condenser_unit.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "directional": false
         }
       },
       {
@@ -1893,7 +1806,7 @@
         },
         "source": "BP/blocks/machinery/machines/reinforced_induction_anvil.json",
         "blockData": {
-          "breakTime": 3.0,
+          "breakTime": 3,
           "mineable": true,
           "tool": "Pickaxe",
           "directional": true
@@ -2648,7 +2561,7 @@
         "id": "ultimate_power_condenser_unit",
         "slug": "ultimate_power_condenser_unit",
         "identifier": "utilitycraft:ultimate_power_condenser_unit",
-        "name": "Ultimate Power Condenser Unit",
+        "name": "§8Ultimate Power Condenser Unit",
         "category": "Multiblock",
         "render": "auto-renders/utilitycraft_ultimate_power_condenser_unit-5fad50c0bd79-02336c505767ad19f7e36602.png",
         "itemImage": null,
@@ -2672,6 +2585,93 @@
           "explosionResistance": "Immune",
           "directional": false
         }
+      },
+      {
+        "id": "expert_power_condenser_unit",
+        "slug": "expert_power_condenser_unit",
+        "identifier": "utilitycraft:expert_power_condenser_unit",
+        "name": "§bExpert Power Condenser Unit",
+        "category": "Multiblock",
+        "render": "auto-renders/utilitycraft_expert_power_condenser_unit-d0d1533f6a4f-70afcc45b556ad7b998dbc63.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/multiblock/expert_energy_condenser_up.png",
+          "left": "textures/blocks/multiblock/expert_energy_condenser_side.png",
+          "right": "textures/blocks/multiblock/expert_energy_condenser_side.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "tag:dorios:multiblock_component"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/multiblock/power_condenser/expert_power_condenser_unit.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "directional": false
+        }
+      },
+      {
+        "id": "advanced_power_condenser_unit",
+        "slug": "advanced_power_condenser_unit",
+        "identifier": "utilitycraft:advanced_power_condenser_unit",
+        "name": "§cAdvanced Power Condenser Unit",
+        "category": "Multiblock",
+        "render": "auto-renders/utilitycraft_advanced_power_condenser_unit-8466dc71dca3-6a34d8e5937899ce4b203b4a.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/multiblock/advanced_energy_condenser_up.png",
+          "left": "textures/blocks/multiblock/advanced_energy_condenser_side.png",
+          "right": "textures/blocks/multiblock/advanced_energy_condenser_side.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "tag:dorios:multiblock_component"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/multiblock/power_condenser/advanced_power_condenser_unit.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "directional": false
+        }
+      },
+      {
+        "id": "basic_power_condenser_unit",
+        "slug": "basic_power_condenser_unit",
+        "identifier": "utilitycraft:basic_power_condenser_unit",
+        "name": "§eBasic Power Condenser Unit",
+        "category": "Multiblock",
+        "render": "auto-renders/utilitycraft_basic_power_condenser_unit-5f367aa1b1a1-ae3857607814ed1a78b92815.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/multiblock/basic_energy_condenser_up.png",
+          "left": "textures/blocks/multiblock/basic_energy_condenser_side.png",
+          "right": "textures/blocks/multiblock/basic_energy_condenser_side.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "tag:dorios:multiblock_component"
+        ],
+        "machineData": null,
+        "source": "BP/blocks/multiblock/power_condenser/basic_power_condenser_unit.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "directional": false
+        }
       }
     ],
     "entities": [
@@ -2682,6 +2682,8 @@
         "name": "Combustion Chamber",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/combustion_chamber.json"
       },
       {
@@ -2691,7 +2693,10 @@
         "name": "Fluid Tank Nether Star Essence",
         "category": "Fluids",
         "image": "textures/entity/nether_star_essence_fluid.png",
-        "source": "BP/entities/fluids/fluid_tank_nether_star_essence.json"
+        "imageKind": "texture",
+        "render": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/fullBody-490f8b0825ac5277d7a696d7.png",
+        "source": "BP/entities/fluids/fluid_tank_nether_star_essence.json",
+        "portrait": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/portrait-a7efa10180c3d16bb92dc415.png"
       },
       {
         "id": "gas_turbine",
@@ -2700,6 +2705,8 @@
         "name": "Gas Turbine",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/gas_turbine.json"
       },
       {
@@ -2708,7 +2715,9 @@
         "identifier": "utilitycraft:gas_turbine_gas",
         "name": "Gas Turbine Gas",
         "category": "General",
-        "image": "textures/entity/gas_turbine_gas/steam_0.png",
+        "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/gas_turbine_gas.json"
       },
       {
@@ -2718,7 +2727,10 @@
         "name": "Gas Turbine Rotor",
         "category": "General",
         "image": "textures/entity/gas_turbine_rotor.png",
-        "source": "BP/entities/gas_turbine_rotor.json"
+        "imageKind": "texture",
+        "render": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/fullBody-b0dc96556cf859d6cfee9115.png",
+        "source": "BP/entities/gas_turbine_rotor.json",
+        "portrait": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/portrait-35eec6a399aa4b94d850c132.png"
       },
       {
         "id": "multiblock_machine",
@@ -2727,6 +2739,8 @@
         "name": "Multiblock Machine",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/multiblock_machine.json"
       },
       {
@@ -2736,6 +2750,8 @@
         "name": "Nuclear Reactor",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/nuclear_reactor.json"
       },
       {
@@ -2745,6 +2761,8 @@
         "name": "Power Condenser Matrix",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/power_condenser.json"
       },
       {
@@ -2754,6 +2772,8 @@
         "name": "Thermal Reactor",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/thermo_reactor.json"
       }
     ],

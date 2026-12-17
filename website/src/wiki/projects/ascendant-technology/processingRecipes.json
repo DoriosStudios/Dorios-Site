@@ -21242,7 +21242,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       },
       null,
       null,
@@ -21257,19 +21257,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Drink · 180 s"
+      "label": "Soul Collector 2 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -21287,8 +21287,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Drink · 180 s",
-    "output": "Soul Collector 2 · Long · Drink · 180 s"
+    "input": "Soul Collector 1 · Long · Drink · 60 s",
+    "output": "Soul Collector 2 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-long-lingering-default",
@@ -21302,7 +21302,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       },
       null,
       null,
@@ -21317,19 +21317,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Lingering · 45 s"
+      "label": "Soul Collector 2 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -21347,8 +21347,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Lingering · 45 s",
-    "output": "Soul Collector 2 · Long · Lingering · 45 s"
+    "input": "Soul Collector 1 · Long · Lingering · 15 s",
+    "output": "Soul Collector 2 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-long-splash-default",
@@ -21362,7 +21362,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       },
       null,
       null,
@@ -21377,19 +21377,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Splash · 180 s"
+      "label": "Soul Collector 2 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -21407,8 +21407,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Splash · 180 s",
-    "output": "Soul Collector 2 · Long · Splash · 180 s"
+    "input": "Soul Collector 1 · Long · Splash · 60 s",
+    "output": "Soul Collector 2 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-maximum-drink-default",
@@ -21422,7 +21422,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 1 · Maximum · Drink · 120 s"
       },
       null,
       null,
@@ -21437,19 +21437,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 1 · Maximum · Drink · 120 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+      "label": "Soul Collector 2 · Maximum · Drink · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       }
     ],
     "fluid": {
@@ -21467,8 +21467,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Maximum · Drink · 720 s",
-    "output": "Soul Collector 2 · Maximum · Drink · 720 s"
+    "input": "Soul Collector 1 · Maximum · Drink · 120 s",
+    "output": "Soul Collector 2 · Maximum · Drink · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-maximum-lingering-default",
@@ -21482,7 +21482,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
       },
       null,
       null,
@@ -21497,19 +21497,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
       }
     ],
     "fluid": {
@@ -21527,8 +21527,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Maximum · Lingering · 180 s",
-    "output": "Soul Collector 2 · Maximum · Lingering · 180 s"
+    "input": "Soul Collector 1 · Maximum · Lingering · 30 s",
+    "output": "Soul Collector 2 · Maximum · Lingering · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-maximum-splash-default",
@@ -21542,7 +21542,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       },
       null,
       null,
@@ -21557,19 +21557,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 2 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -21587,8 +21587,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Maximum · Splash · 720 s",
-    "output": "Soul Collector 2 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 1 · Maximum · Splash · 120 s",
+    "output": "Soul Collector 2 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-normal-drink-default",
@@ -21602,7 +21602,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       null,
       null,
@@ -21617,19 +21617,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Drink · 60 s"
+      "label": "Soul Collector 2 · Normal · Drink · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       }
     ],
     "fluid": {
@@ -21647,8 +21647,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Drink · 60 s",
-    "output": "Soul Collector 2 · Normal · Drink · 60 s"
+    "input": "Soul Collector 1 · Normal · Drink · 30 s",
+    "output": "Soul Collector 2 · Normal · Drink · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-normal-lingering-default",
@@ -21662,7 +21662,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       null,
       null,
@@ -21677,19 +21677,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       }
     ],
     "fluid": {
@@ -21707,8 +21707,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Lingering · 15 s",
-    "output": "Soul Collector 2 · Normal · Lingering · 15 s"
+    "input": "Soul Collector 1 · Normal · Lingering · 7.5 s",
+    "output": "Soul Collector 2 · Normal · Lingering · 7.5 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-1-normal-splash-default",
@@ -21722,7 +21722,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       null,
       null,
@@ -21737,19 +21737,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Splash · 60 s"
+      "label": "Soul Collector 2 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -21767,8 +21767,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Splash · 60 s",
-    "output": "Soul Collector 2 · Normal · Splash · 60 s"
+    "input": "Soul Collector 1 · Normal · Splash · 30 s",
+    "output": "Soul Collector 2 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-long-drink-default",
@@ -21782,7 +21782,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       },
       null,
       null,
@@ -21797,19 +21797,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Drink · 180 s"
+      "label": "Soul Collector 3 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -21827,8 +21827,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Drink · 180 s",
-    "output": "Soul Collector 3 · Long · Drink · 180 s"
+    "input": "Soul Collector 2 · Long · Drink · 60 s",
+    "output": "Soul Collector 3 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-long-lingering-default",
@@ -21842,7 +21842,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       },
       null,
       null,
@@ -21857,19 +21857,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Lingering · 45 s"
+      "label": "Soul Collector 3 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Lingering · 45 s"
+        "label": "Soul Collector 3 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -21887,8 +21887,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Lingering · 45 s",
-    "output": "Soul Collector 3 · Long · Lingering · 45 s"
+    "input": "Soul Collector 2 · Long · Lingering · 15 s",
+    "output": "Soul Collector 3 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-long-splash-default",
@@ -21902,7 +21902,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       },
       null,
       null,
@@ -21917,19 +21917,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Splash · 180 s"
+      "label": "Soul Collector 3 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -21947,8 +21947,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Splash · 180 s",
-    "output": "Soul Collector 3 · Long · Splash · 180 s"
+    "input": "Soul Collector 2 · Long · Splash · 60 s",
+    "output": "Soul Collector 3 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-maximum-drink-default",
@@ -21962,7 +21962,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       },
       null,
       null,
@@ -21977,19 +21977,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+      "label": "Soul Collector 3 · Maximum · Drink · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 3 · Maximum · Drink · 120 s"
       }
     ],
     "fluid": {
@@ -22007,8 +22007,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Maximum · Drink · 720 s",
-    "output": "Soul Collector 3 · Maximum · Drink · 720 s"
+    "input": "Soul Collector 2 · Maximum · Drink · 120 s",
+    "output": "Soul Collector 3 · Maximum · Drink · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-maximum-lingering-default",
@@ -22022,7 +22022,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
       },
       null,
       null,
@@ -22037,19 +22037,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
       }
     ],
     "fluid": {
@@ -22067,8 +22067,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Maximum · Lingering · 180 s",
-    "output": "Soul Collector 3 · Maximum · Lingering · 180 s"
+    "input": "Soul Collector 2 · Maximum · Lingering · 30 s",
+    "output": "Soul Collector 3 · Maximum · Lingering · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-maximum-splash-default",
@@ -22082,7 +22082,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       },
       null,
       null,
@@ -22097,19 +22097,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 3 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 3 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -22127,8 +22127,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Maximum · Splash · 720 s",
-    "output": "Soul Collector 3 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 2 · Maximum · Splash · 120 s",
+    "output": "Soul Collector 3 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-normal-drink-default",
@@ -22142,7 +22142,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       },
       null,
       null,
@@ -22157,19 +22157,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
       "count": 1,
-      "label": "Soul Collector 3 · Normal · Drink · 60 s"
+      "label": "Soul Collector 3 · Normal · Drink · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Drink · 60 s"
+        "label": "Soul Collector 3 · Normal · Drink · 30 s"
       }
     ],
     "fluid": {
@@ -22187,8 +22187,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Drink · 60 s",
-    "output": "Soul Collector 3 · Normal · Drink · 60 s"
+    "input": "Soul Collector 2 · Normal · Drink · 30 s",
+    "output": "Soul Collector 3 · Normal · Drink · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-normal-lingering-default",
@@ -22202,7 +22202,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       },
       null,
       null,
@@ -22217,19 +22217,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
       }
     ],
     "fluid": {
@@ -22247,8 +22247,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Lingering · 15 s",
-    "output": "Soul Collector 3 · Normal · Lingering · 15 s"
+    "input": "Soul Collector 2 · Normal · Lingering · 7.5 s",
+    "output": "Soul Collector 3 · Normal · Lingering · 7.5 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-soul-collector-2-normal-splash-default",
@@ -22262,7 +22262,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       },
       null,
       null,
@@ -22277,19 +22277,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Normal · Splash · 60 s"
+      "label": "Soul Collector 3 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -22307,8 +22307,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Splash · 60 s",
-    "output": "Soul Collector 3 · Normal · Splash · 60 s"
+    "input": "Soul Collector 2 · Normal · Splash · 30 s",
+    "output": "Soul Collector 3 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-amplify-strength-1-long-drink-default",
@@ -32636,13 +32636,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
       "count": 1,
-      "label": "Soul Collector 1 · Normal · Drink · 60 s"
+      "label": "Soul Collector 1 · Normal · Drink · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       }
     ],
     "fluid": {
@@ -32661,7 +32661,7 @@
     },
     "originId": "ascendant-technology",
     "input": "Awkward 1 · Normal · Drink + utilitycraft:enderling_tear",
-    "output": "Soul Collector 1 · Normal · Drink · 60 s"
+    "output": "Soul Collector 1 · Normal · Drink · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-awkward-1-normal-drink-default-utilitycraft-refined-aetherium-crystal",
@@ -34579,13 +34579,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       }
     ],
     "fluid": {
@@ -34604,7 +34604,7 @@
     },
     "originId": "ascendant-technology",
     "input": "Awkward 1 · Normal · Lingering + utilitycraft:enderling_tear",
-    "output": "Soul Collector 1 · Normal · Lingering · 15 s"
+    "output": "Soul Collector 1 · Normal · Lingering · 7.5 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-awkward-1-normal-lingering-default-utilitycraft-refined-aetherium-crystal",
@@ -36595,13 +36595,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Normal · Splash · 60 s"
+      "label": "Soul Collector 1 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -36620,7 +36620,7 @@
     },
     "originId": "ascendant-technology",
     "input": "Awkward 1 · Normal · Splash + utilitycraft:enderling_tear",
-    "output": "Soul Collector 1 · Normal · Splash · 60 s"
+    "output": "Soul Collector 1 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-awkward-1-normal-splash-default-utilitycraft-refined-aetherium-crystal",
@@ -76539,7 +76539,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76557,7 +76557,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76567,13 +76567,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Splash · 180 s"
+      "label": "Soul Collector 1 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -76591,8 +76591,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Drink · 180 s + minecraft:gunpowder",
-    "output": "Soul Collector 1 · Long · Splash · 180 s"
+    "input": "Soul Collector 1 · Long · Drink · 60 s + minecraft:gunpowder",
+    "output": "Soul Collector 1 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-long-splash-default-minecraft-dragon-breath",
@@ -76606,7 +76606,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -76624,7 +76624,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -76634,13 +76634,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Lingering · 45 s"
+      "label": "Soul Collector 1 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       }
     ],
     "byproducts": [
@@ -76664,8 +76664,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Splash · 180 s + minecraft:dragon_breath",
-    "output": "Soul Collector 1 · Long · Lingering · 45 s + minecraft:glass_bottle"
+    "input": "Soul Collector 1 · Long · Splash · 60 s + minecraft:dragon_breath",
+    "output": "Soul Collector 1 · Long · Lingering · 15 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-maximum-drink-default-minecraft-gunpowder",
@@ -76679,7 +76679,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 1 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76697,7 +76697,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 1 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76707,13 +76707,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 1 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -76731,8 +76731,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Maximum · Drink · 720 s + minecraft:gunpowder",
-    "output": "Soul Collector 1 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 1 · Maximum · Drink · 120 s + minecraft:gunpowder",
+    "output": "Soul Collector 1 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-maximum-splash-default-minecraft-dragon-breath",
@@ -76746,7 +76746,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -76764,7 +76764,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -76774,13 +76774,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
       }
     ],
     "byproducts": [
@@ -76804,8 +76804,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Maximum · Splash · 720 s + minecraft:dragon_breath",
-    "output": "Soul Collector 1 · Maximum · Lingering · 180 s + minecraft:glass_bottle"
+    "input": "Soul Collector 1 · Maximum · Splash · 120 s + minecraft:dragon_breath",
+    "output": "Soul Collector 1 · Maximum · Lingering · 30 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-drink-default-minecraft-glowstone-dust",
@@ -76819,7 +76819,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -76837,7 +76837,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -76847,13 +76847,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Drink · 60 s"
+      "label": "Soul Collector 2 · Normal · Drink · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       }
     ],
     "fluid": {
@@ -76871,8 +76871,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Drink · 60 s + minecraft:glowstone_dust",
-    "output": "Soul Collector 2 · Normal · Drink · 60 s"
+    "input": "Soul Collector 1 · Normal · Drink · 30 s + minecraft:glowstone_dust",
+    "output": "Soul Collector 2 · Normal · Drink · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-drink-default-minecraft-gunpowder",
@@ -76886,7 +76886,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76904,7 +76904,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -76914,13 +76914,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Normal · Splash · 60 s"
+      "label": "Soul Collector 1 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -76938,8 +76938,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Drink · 60 s + minecraft:gunpowder",
-    "output": "Soul Collector 1 · Normal · Splash · 60 s"
+    "input": "Soul Collector 1 · Normal · Drink · 30 s + minecraft:gunpowder",
+    "output": "Soul Collector 1 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-drink-default-minecraft-redstone",
@@ -76953,7 +76953,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:redstone",
@@ -76971,7 +76971,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:redstone",
@@ -76981,13 +76981,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Drink · 180 s"
+      "label": "Soul Collector 1 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -77005,8 +77005,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Drink · 60 s + minecraft:redstone",
-    "output": "Soul Collector 1 · Long · Drink · 180 s"
+    "input": "Soul Collector 1 · Normal · Drink · 30 s + minecraft:redstone",
+    "output": "Soul Collector 1 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-lingering-default-minecraft-glowstone-dust",
@@ -77020,7 +77020,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -77038,7 +77038,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -77048,13 +77048,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       }
     ],
     "fluid": {
@@ -77072,8 +77072,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Lingering · 15 s + minecraft:glowstone_dust",
-    "output": "Soul Collector 2 · Normal · Lingering · 15 s"
+    "input": "Soul Collector 1 · Normal · Lingering · 7.5 s + minecraft:glowstone_dust",
+    "output": "Soul Collector 2 · Normal · Lingering · 7.5 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-lingering-default-minecraft-redstone",
@@ -77087,7 +77087,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       {
         "id": "minecraft:redstone",
@@ -77105,7 +77105,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       {
         "id": "minecraft:redstone",
@@ -77115,13 +77115,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Lingering · 45 s"
+      "label": "Soul Collector 1 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -77139,8 +77139,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Lingering · 15 s + minecraft:redstone",
-    "output": "Soul Collector 1 · Long · Lingering · 45 s"
+    "input": "Soul Collector 1 · Normal · Lingering · 7.5 s + minecraft:redstone",
+    "output": "Soul Collector 1 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-splash-default-minecraft-dragon-breath",
@@ -77154,7 +77154,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77172,7 +77172,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77182,13 +77182,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       }
     ],
     "byproducts": [
@@ -77212,8 +77212,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Splash · 60 s + minecraft:dragon_breath",
-    "output": "Soul Collector 1 · Normal · Lingering · 15 s + minecraft:glass_bottle"
+    "input": "Soul Collector 1 · Normal · Splash · 30 s + minecraft:dragon_breath",
+    "output": "Soul Collector 1 · Normal · Lingering · 7.5 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-splash-default-minecraft-glowstone-dust",
@@ -77227,7 +77227,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -77245,7 +77245,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:glowstone_dust",
@@ -77255,13 +77255,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Splash · 60 s"
+      "label": "Soul Collector 2 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -77279,8 +77279,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Splash · 60 s + minecraft:glowstone_dust",
-    "output": "Soul Collector 2 · Normal · Splash · 60 s"
+    "input": "Soul Collector 1 · Normal · Splash · 30 s + minecraft:glowstone_dust",
+    "output": "Soul Collector 2 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-1-normal-splash-default-minecraft-redstone",
@@ -77294,7 +77294,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:redstone",
@@ -77312,7 +77312,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:redstone",
@@ -77322,13 +77322,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Splash · 180 s"
+      "label": "Soul Collector 1 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -77346,8 +77346,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Splash · 60 s + minecraft:redstone",
-    "output": "Soul Collector 1 · Long · Splash · 180 s"
+    "input": "Soul Collector 1 · Normal · Splash · 30 s + minecraft:redstone",
+    "output": "Soul Collector 1 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-long-drink-default-minecraft-gunpowder",
@@ -77361,7 +77361,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77379,7 +77379,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77389,13 +77389,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Splash · 180 s"
+      "label": "Soul Collector 2 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -77413,8 +77413,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Drink · 180 s + minecraft:gunpowder",
-    "output": "Soul Collector 2 · Long · Splash · 180 s"
+    "input": "Soul Collector 2 · Long · Drink · 60 s + minecraft:gunpowder",
+    "output": "Soul Collector 2 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-long-splash-default-minecraft-dragon-breath",
@@ -77428,7 +77428,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77446,7 +77446,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77456,13 +77456,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Lingering · 45 s"
+      "label": "Soul Collector 2 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       }
     ],
     "byproducts": [
@@ -77486,8 +77486,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Splash · 180 s + minecraft:dragon_breath",
-    "output": "Soul Collector 2 · Long · Lingering · 45 s + minecraft:glass_bottle"
+    "input": "Soul Collector 2 · Long · Splash · 60 s + minecraft:dragon_breath",
+    "output": "Soul Collector 2 · Long · Lingering · 15 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-maximum-drink-default-minecraft-gunpowder",
@@ -77501,7 +77501,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77519,7 +77519,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77529,13 +77529,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 2 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -77553,8 +77553,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Maximum · Drink · 720 s + minecraft:gunpowder",
-    "output": "Soul Collector 2 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 2 · Maximum · Drink · 120 s + minecraft:gunpowder",
+    "output": "Soul Collector 2 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-maximum-splash-default-minecraft-dragon-breath",
@@ -77568,7 +77568,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77586,7 +77586,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77596,13 +77596,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
       }
     ],
     "byproducts": [
@@ -77626,8 +77626,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Maximum · Splash · 720 s + minecraft:dragon_breath",
-    "output": "Soul Collector 2 · Maximum · Lingering · 180 s + minecraft:glass_bottle"
+    "input": "Soul Collector 2 · Maximum · Splash · 120 s + minecraft:dragon_breath",
+    "output": "Soul Collector 2 · Maximum · Lingering · 30 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-normal-drink-default-minecraft-gunpowder",
@@ -77641,7 +77641,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77659,7 +77659,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77669,13 +77669,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Splash · 60 s"
+      "label": "Soul Collector 2 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -77693,8 +77693,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Drink · 60 s + minecraft:gunpowder",
-    "output": "Soul Collector 2 · Normal · Splash · 60 s"
+    "input": "Soul Collector 2 · Normal · Drink · 30 s + minecraft:gunpowder",
+    "output": "Soul Collector 2 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-2-normal-splash-default-minecraft-dragon-breath",
@@ -77708,7 +77708,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77726,7 +77726,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77736,13 +77736,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       }
     ],
     "byproducts": [
@@ -77766,8 +77766,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Splash · 60 s + minecraft:dragon_breath",
-    "output": "Soul Collector 2 · Normal · Lingering · 15 s + minecraft:glass_bottle"
+    "input": "Soul Collector 2 · Normal · Splash · 30 s + minecraft:dragon_breath",
+    "output": "Soul Collector 2 · Normal · Lingering · 7.5 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-long-drink-default-minecraft-gunpowder",
@@ -77781,7 +77781,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77799,7 +77799,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77809,13 +77809,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Splash · 180 s"
+      "label": "Soul Collector 3 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -77833,8 +77833,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Long · Drink · 180 s + minecraft:gunpowder",
-    "output": "Soul Collector 3 · Long · Splash · 180 s"
+    "input": "Soul Collector 3 · Long · Drink · 60 s + minecraft:gunpowder",
+    "output": "Soul Collector 3 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-long-splash-default-minecraft-dragon-breath",
@@ -77848,7 +77848,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77866,7 +77866,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -77876,13 +77876,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Lingering · 45 s"
+      "label": "Soul Collector 3 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Lingering · 45 s"
+        "label": "Soul Collector 3 · Long · Lingering · 15 s"
       }
     ],
     "byproducts": [
@@ -77906,8 +77906,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Long · Splash · 180 s + minecraft:dragon_breath",
-    "output": "Soul Collector 3 · Long · Lingering · 45 s + minecraft:glass_bottle"
+    "input": "Soul Collector 3 · Long · Splash · 60 s + minecraft:dragon_breath",
+    "output": "Soul Collector 3 · Long · Lingering · 15 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-maximum-drink-default-minecraft-gunpowder",
@@ -77921,7 +77921,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 3 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77939,7 +77939,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 3 · Maximum · Drink · 120 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -77949,13 +77949,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 3 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 3 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -77973,8 +77973,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Maximum · Drink · 720 s + minecraft:gunpowder",
-    "output": "Soul Collector 3 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 3 · Maximum · Drink · 120 s + minecraft:gunpowder",
+    "output": "Soul Collector 3 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-maximum-splash-default-minecraft-dragon-breath",
@@ -77988,7 +77988,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 3 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -78006,7 +78006,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 3 · Maximum · Splash · 120 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -78016,13 +78016,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
       }
     ],
     "byproducts": [
@@ -78046,8 +78046,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Maximum · Splash · 720 s + minecraft:dragon_breath",
-    "output": "Soul Collector 3 · Maximum · Lingering · 180 s + minecraft:glass_bottle"
+    "input": "Soul Collector 3 · Maximum · Splash · 120 s + minecraft:dragon_breath",
+    "output": "Soul Collector 3 · Maximum · Lingering · 30 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-normal-drink-default-minecraft-gunpowder",
@@ -78061,7 +78061,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Drink · 60 s"
+        "label": "Soul Collector 3 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -78079,7 +78079,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Drink · 60 s"
+        "label": "Soul Collector 3 · Normal · Drink · 30 s"
       },
       {
         "id": "minecraft:gunpowder",
@@ -78089,13 +78089,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Normal · Splash · 60 s"
+      "label": "Soul Collector 3 · Normal · Splash · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       }
     ],
     "fluid": {
@@ -78113,8 +78113,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Normal · Drink · 60 s + minecraft:gunpowder",
-    "output": "Soul Collector 3 · Normal · Splash · 60 s"
+    "input": "Soul Collector 3 · Normal · Drink · 30 s + minecraft:gunpowder",
+    "output": "Soul Collector 3 · Normal · Splash · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-soul-collector-3-normal-splash-default-minecraft-dragon-breath",
@@ -78128,7 +78128,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -78146,7 +78146,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       },
       {
         "id": "minecraft:dragon_breath",
@@ -78156,13 +78156,13 @@
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+      "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
       }
     ],
     "byproducts": [
@@ -78186,8 +78186,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Normal · Splash · 60 s + minecraft:dragon_breath",
-    "output": "Soul Collector 3 · Normal · Lingering · 15 s + minecraft:glass_bottle"
+    "input": "Soul Collector 3 · Normal · Splash · 30 s + minecraft:dragon_breath",
+    "output": "Soul Collector 3 · Normal · Lingering · 7.5 s + minecraft:glass_bottle"
   },
   {
     "id": "ascendant-technology-alchemical-station-brew-strength-1-long-drink-default-minecraft-gunpowder",
@@ -112390,7 +112390,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       },
       null,
       null,
@@ -112405,19 +112405,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
       "count": 1,
-      "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+      "label": "Soul Collector 1 · Maximum · Drink · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 1 · Maximum · Drink · 120 s"
       }
     ],
     "fluid": {
@@ -112435,8 +112435,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Drink · 180 s",
-    "output": "Soul Collector 1 · Maximum · Drink · 720 s"
+    "input": "Soul Collector 1 · Long · Drink · 60 s",
+    "output": "Soul Collector 1 · Maximum · Drink · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-1-long-lingering-default",
@@ -112450,7 +112450,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       },
       null,
       null,
@@ -112465,19 +112465,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 1 · Maximum · Lingering · 30 s"
       }
     ],
     "fluid": {
@@ -112495,8 +112495,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Lingering · 45 s",
-    "output": "Soul Collector 1 · Maximum · Lingering · 180 s"
+    "input": "Soul Collector 1 · Long · Lingering · 15 s",
+    "output": "Soul Collector 1 · Maximum · Lingering · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-1-long-splash-default",
@@ -112510,7 +112510,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       },
       null,
       null,
@@ -112525,19 +112525,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 1 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 1 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -112555,8 +112555,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Long · Splash · 180 s",
-    "output": "Soul Collector 1 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 1 · Long · Splash · 60 s",
+    "output": "Soul Collector 1 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-1-normal-drink-default",
@@ -112570,7 +112570,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       },
       null,
       null,
@@ -112585,19 +112585,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Drink · 60 s"
+        "label": "Soul Collector 1 · Normal · Drink · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Drink · 180 s"
+      "label": "Soul Collector 1 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_drink",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Drink · 180 s"
+        "label": "Soul Collector 1 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -112615,8 +112615,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Drink · 60 s",
-    "output": "Soul Collector 1 · Long · Drink · 180 s"
+    "input": "Soul Collector 1 · Normal · Drink · 30 s",
+    "output": "Soul Collector 1 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-1-normal-lingering-default",
@@ -112630,7 +112630,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       },
       null,
       null,
@@ -112645,19 +112645,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 1 · Normal · Lingering · 7.5 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Lingering · 45 s"
+      "label": "Soul Collector 1 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_lingering",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Lingering · 45 s"
+        "label": "Soul Collector 1 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -112675,8 +112675,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Lingering · 15 s",
-    "output": "Soul Collector 1 · Long · Lingering · 45 s"
+    "input": "Soul Collector 1 · Normal · Lingering · 7.5 s",
+    "output": "Soul Collector 1 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-1-normal-splash-default",
@@ -112690,7 +112690,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       },
       null,
       null,
@@ -112705,19 +112705,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_1_normal_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Normal · Splash · 60 s"
+        "label": "Soul Collector 1 · Normal · Splash · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
       "count": 1,
-      "label": "Soul Collector 1 · Long · Splash · 180 s"
+      "label": "Soul Collector 1 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_1_long_splash",
         "count": 1,
-        "label": "Soul Collector 1 · Long · Splash · 180 s"
+        "label": "Soul Collector 1 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -112735,8 +112735,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 1 · Normal · Splash · 60 s",
-    "output": "Soul Collector 1 · Long · Splash · 180 s"
+    "input": "Soul Collector 1 · Normal · Splash · 30 s",
+    "output": "Soul Collector 1 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-long-drink-default",
@@ -112750,7 +112750,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       },
       null,
       null,
@@ -112765,19 +112765,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+      "label": "Soul Collector 2 · Maximum · Drink · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 2 · Maximum · Drink · 120 s"
       }
     ],
     "fluid": {
@@ -112795,8 +112795,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Drink · 180 s",
-    "output": "Soul Collector 2 · Maximum · Drink · 720 s"
+    "input": "Soul Collector 2 · Long · Drink · 60 s",
+    "output": "Soul Collector 2 · Maximum · Drink · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-long-lingering-default",
@@ -112810,7 +112810,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       },
       null,
       null,
@@ -112825,19 +112825,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 2 · Maximum · Lingering · 30 s"
       }
     ],
     "fluid": {
@@ -112855,8 +112855,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Lingering · 45 s",
-    "output": "Soul Collector 2 · Maximum · Lingering · 180 s"
+    "input": "Soul Collector 2 · Long · Lingering · 15 s",
+    "output": "Soul Collector 2 · Maximum · Lingering · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-long-splash-default",
@@ -112870,7 +112870,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       },
       null,
       null,
@@ -112885,19 +112885,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 2 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 2 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -112915,8 +112915,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Long · Splash · 180 s",
-    "output": "Soul Collector 2 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 2 · Long · Splash · 60 s",
+    "output": "Soul Collector 2 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-normal-drink-default",
@@ -112930,7 +112930,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       },
       null,
       null,
@@ -112945,19 +112945,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Drink · 60 s"
+        "label": "Soul Collector 2 · Normal · Drink · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Drink · 180 s"
+      "label": "Soul Collector 2 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_drink",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Drink · 180 s"
+        "label": "Soul Collector 2 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -112975,8 +112975,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Drink · 60 s",
-    "output": "Soul Collector 2 · Long · Drink · 180 s"
+    "input": "Soul Collector 2 · Normal · Drink · 30 s",
+    "output": "Soul Collector 2 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-normal-lingering-default",
@@ -112990,7 +112990,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       },
       null,
       null,
@@ -113005,19 +113005,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 2 · Normal · Lingering · 7.5 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Lingering · 45 s"
+      "label": "Soul Collector 2 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_lingering",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Lingering · 45 s"
+        "label": "Soul Collector 2 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -113035,8 +113035,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Lingering · 15 s",
-    "output": "Soul Collector 2 · Long · Lingering · 45 s"
+    "input": "Soul Collector 2 · Normal · Lingering · 7.5 s",
+    "output": "Soul Collector 2 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-2-normal-splash-default",
@@ -113050,7 +113050,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       },
       null,
       null,
@@ -113065,19 +113065,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_2_normal_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Normal · Splash · 60 s"
+        "label": "Soul Collector 2 · Normal · Splash · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
       "count": 1,
-      "label": "Soul Collector 2 · Long · Splash · 180 s"
+      "label": "Soul Collector 2 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_2_long_splash",
         "count": 1,
-        "label": "Soul Collector 2 · Long · Splash · 180 s"
+        "label": "Soul Collector 2 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -113095,8 +113095,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 2 · Normal · Splash · 60 s",
-    "output": "Soul Collector 2 · Long · Splash · 180 s"
+    "input": "Soul Collector 2 · Normal · Splash · 30 s",
+    "output": "Soul Collector 2 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-long-drink-default",
@@ -113110,7 +113110,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       },
       null,
       null,
@@ -113125,19 +113125,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+      "label": "Soul Collector 3 · Maximum · Drink · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Drink · 720 s"
+        "label": "Soul Collector 3 · Maximum · Drink · 120 s"
       }
     ],
     "fluid": {
@@ -113155,8 +113155,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Long · Drink · 180 s",
-    "output": "Soul Collector 3 · Maximum · Drink · 720 s"
+    "input": "Soul Collector 3 · Long · Drink · 60 s",
+    "output": "Soul Collector 3 · Maximum · Drink · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-long-lingering-default",
@@ -113170,7 +113170,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Lingering · 45 s"
+        "label": "Soul Collector 3 · Long · Lingering · 15 s"
       },
       null,
       null,
@@ -113185,19 +113185,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Lingering · 45 s"
+        "label": "Soul Collector 3 · Long · Lingering · 15 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+      "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Lingering · 180 s"
+        "label": "Soul Collector 3 · Maximum · Lingering · 30 s"
       }
     ],
     "fluid": {
@@ -113215,8 +113215,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Long · Lingering · 45 s",
-    "output": "Soul Collector 3 · Maximum · Lingering · 180 s"
+    "input": "Soul Collector 3 · Long · Lingering · 15 s",
+    "output": "Soul Collector 3 · Maximum · Lingering · 30 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-long-splash-default",
@@ -113230,7 +113230,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       },
       null,
       null,
@@ -113245,19 +113245,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+      "label": "Soul Collector 3 · Maximum · Splash · 120 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_maximum_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Maximum · Splash · 720 s"
+        "label": "Soul Collector 3 · Maximum · Splash · 120 s"
       }
     ],
     "fluid": {
@@ -113275,8 +113275,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Long · Splash · 180 s",
-    "output": "Soul Collector 3 · Maximum · Splash · 720 s"
+    "input": "Soul Collector 3 · Long · Splash · 60 s",
+    "output": "Soul Collector 3 · Maximum · Splash · 120 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-normal-drink-default",
@@ -113290,7 +113290,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Drink · 60 s"
+        "label": "Soul Collector 3 · Normal · Drink · 30 s"
       },
       null,
       null,
@@ -113305,19 +113305,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Drink · 60 s"
+        "label": "Soul Collector 3 · Normal · Drink · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Drink · 180 s"
+      "label": "Soul Collector 3 · Long · Drink · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_drink",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Drink · 180 s"
+        "label": "Soul Collector 3 · Long · Drink · 60 s"
       }
     ],
     "fluid": {
@@ -113335,8 +113335,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Normal · Drink · 60 s",
-    "output": "Soul Collector 3 · Long · Drink · 180 s"
+    "input": "Soul Collector 3 · Normal · Drink · 30 s",
+    "output": "Soul Collector 3 · Long · Drink · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-normal-lingering-default",
@@ -113350,7 +113350,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
       },
       null,
       null,
@@ -113365,19 +113365,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Lingering · 15 s"
+        "label": "Soul Collector 3 · Normal · Lingering · 7.5 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Lingering · 45 s"
+      "label": "Soul Collector 3 · Long · Lingering · 15 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_lingering",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Lingering · 45 s"
+        "label": "Soul Collector 3 · Long · Lingering · 15 s"
       }
     ],
     "fluid": {
@@ -113395,8 +113395,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Normal · Lingering · 15 s",
-    "output": "Soul Collector 3 · Long · Lingering · 45 s"
+    "input": "Soul Collector 3 · Normal · Lingering · 7.5 s",
+    "output": "Soul Collector 3 · Long · Lingering · 15 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-soul-collector-3-normal-splash-default",
@@ -113410,7 +113410,7 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       },
       null,
       null,
@@ -113425,19 +113425,19 @@
       {
         "id": "utilitycraft:alchemical_soul_collector_3_normal_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Normal · Splash · 60 s"
+        "label": "Soul Collector 3 · Normal · Splash · 30 s"
       }
     ],
     "result": {
       "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
       "count": 1,
-      "label": "Soul Collector 3 · Long · Splash · 180 s"
+      "label": "Soul Collector 3 · Long · Splash · 60 s"
     },
     "results": [
       {
         "id": "utilitycraft:alchemical_soul_collector_3_long_splash",
         "count": 1,
-        "label": "Soul Collector 3 · Long · Splash · 180 s"
+        "label": "Soul Collector 3 · Long · Splash · 60 s"
       }
     ],
     "fluid": {
@@ -113455,8 +113455,8 @@
       "category": "Ascendant Technology"
     },
     "originId": "ascendant-technology",
-    "input": "Soul Collector 3 · Normal · Splash · 60 s",
-    "output": "Soul Collector 3 · Long · Splash · 180 s"
+    "input": "Soul Collector 3 · Normal · Splash · 30 s",
+    "output": "Soul Collector 3 · Long · Splash · 60 s"
   },
   {
     "id": "ascendant-technology-alchemical-station-extend-strength-1-long-drink-default",
@@ -234047,6 +234047,65 @@
     "output": "3000× Steam"
   },
   {
+    "id": "ascendant-technology-vaporizer-utilitycraft-heavy-water-to-steam",
+    "identifier": "ascendant-technology:process/vaporizer/utilitycraft-heavy-water-to-steam",
+    "type": "machine",
+    "station": "vaporizer",
+    "category": "Vaporizer recipe",
+    "recipeKind": "fluid-to-gas",
+    "slotCount": 0,
+    "slots": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "inputs": [],
+    "result": {
+      "id": "gas:steam",
+      "count": 2000,
+      "label": "Steam",
+      "unit": "mB",
+      "resourceType": "gas",
+      "resourceId": "steam"
+    },
+    "results": [
+      {
+        "id": "gas:steam",
+        "count": 2000,
+        "label": "Steam",
+        "unit": "mB",
+        "resourceType": "gas",
+        "resourceId": "steam"
+      }
+    ],
+    "inputFluid": {
+      "type": "heavy_water",
+      "amount": 1000
+    },
+    "outputGas": {
+      "type": "steam",
+      "amount": 2000
+    },
+    "cost": 2400,
+    "energyCost": 2400,
+    "ticks": 100,
+    "origin": {
+      "id": "ascendant-technology",
+      "label": "Ascendant Technology",
+      "accent": "#a78bfa",
+      "category": "Ascendant Technology"
+    },
+    "originId": "ascendant-technology",
+    "input": "",
+    "output": "2000× Steam"
+  },
+  {
     "id": "ascendant-technology-vaporizer-utilitycraft-saline-coolant-to-steam",
     "identifier": "ascendant-technology:process/vaporizer/utilitycraft-saline-coolant-to-steam",
     "type": "machine",
@@ -234222,6 +234281,65 @@
     "originId": "ascendant-technology",
     "input": "",
     "output": "3000× Steam"
+  },
+  {
+    "id": "ascendant-technology-vaporworks-processor-utilitycraft-heavy-water-to-steam",
+    "identifier": "ascendant-technology:process/vaporworks-processor/utilitycraft-heavy-water-to-steam",
+    "type": "machine",
+    "station": "vaporworks_processor",
+    "category": "Vaporworks Processor recipe",
+    "recipeKind": "fluid-to-gas",
+    "slotCount": 0,
+    "slots": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "inputs": [],
+    "result": {
+      "id": "gas:steam",
+      "count": 2000,
+      "label": "Steam",
+      "unit": "mB",
+      "resourceType": "gas",
+      "resourceId": "steam"
+    },
+    "results": [
+      {
+        "id": "gas:steam",
+        "count": 2000,
+        "label": "Steam",
+        "unit": "mB",
+        "resourceType": "gas",
+        "resourceId": "steam"
+      }
+    ],
+    "inputFluid": {
+      "type": "heavy_water",
+      "amount": 1000
+    },
+    "outputGas": {
+      "type": "steam",
+      "amount": 2000
+    },
+    "cost": 2400,
+    "energyCost": 2400,
+    "ticks": 100,
+    "origin": {
+      "id": "ascendant-technology",
+      "label": "Ascendant Technology",
+      "accent": "#a78bfa",
+      "category": "Ascendant Technology"
+    },
+    "originId": "ascendant-technology",
+    "input": "",
+    "output": "2000× Steam"
   },
   {
     "id": "ascendant-technology-vaporworks-processor-utilitycraft-saline-coolant-to-steam",

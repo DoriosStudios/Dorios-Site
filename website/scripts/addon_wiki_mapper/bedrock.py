@@ -12,7 +12,7 @@ from typing import Any, Iterable
 from .jsonc import load
 from .variants import group_variants
 
-FORMATTING_CODE = re.compile(r"§.")
+FORMATTING_CODE = re.compile(r"Â§.")
 DEFAULT_IDENTIFIER_EXCLUDES = ("*placeholder*", "*dummy*", "*ui_placeholder*")
 IMAGE_EXTENSIONS = {".png", ".tga", ".jpg", ".jpeg", ".webp"}
 
@@ -254,7 +254,8 @@ def _patterns(config: dict[str, Any], key: str) -> tuple[str, ...]:
 
 
 def _identifier_excluded(identifier: str, config: dict[str, Any]) -> bool:
-    identifier_patterns = DEFAULT_IDENTIFIER_EXCLUDES + _patterns(config, "identifierPatterns")
+    defaults = () if identifier in config.get("includeIdentifiers", []) else DEFAULT_IDENTIFIER_EXCLUDES
+    identifier_patterns = defaults + _patterns(config, "identifierPatterns")
     return any(fnmatch.fnmatch(identifier.lower(), pattern.lower()) for pattern in identifier_patterns)
 
 

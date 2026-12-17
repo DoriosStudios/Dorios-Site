@@ -1,0 +1,23 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 1,
+    "reused": 0,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "dorios:dummy_block",
+      "status": "generated",
+      "path": "auto-renders/dorios_dummy_block-e7efb515512b-e0ed5c50aa9a61f117ae8240.png",
+      "stats": {
+        "bones": 9,
+        "cubes": 11,
+        "planes": 4,
+        "faces": 45
+      }
+    }
+  ],
+  "resourceIssues": []
+}

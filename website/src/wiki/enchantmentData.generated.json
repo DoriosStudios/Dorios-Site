@@ -422,13 +422,13 @@
     "utilitycraft:aetherium_boots": {
       "slot": "armor_feet",
       "value": 30,
-      "durability": 1222,
+      "durability": 1125,
       "wearable": true
     },
     "utilitycraft:aetherium_chestplate": {
       "slot": "armor_torso",
       "value": 30,
-      "durability": 1504,
+      "durability": 1387,
       "wearable": true
     },
     "utilitycraft:aetherium_hammer": {
@@ -445,7 +445,7 @@
     "utilitycraft:aetherium_helmet": {
       "slot": "armor_head",
       "value": 30,
-      "durability": 1034,
+      "durability": 1276,
       "wearable": true
     },
     "utilitycraft:aetherium_hoe": {
@@ -462,7 +462,7 @@
     "utilitycraft:aetherium_leggings": {
       "slot": "armor_legs",
       "value": 30,
-      "durability": 1410,
+      "durability": 1316,
       "wearable": true
     },
     "utilitycraft:aetherium_paxel": {
@@ -534,13 +534,13 @@
     "utilitycraft:titanium_boots": {
       "slot": "armor_feet",
       "value": 18,
-      "durability": 455,
+      "durability": 363,
       "wearable": true
     },
     "utilitycraft:titanium_chestplate": {
       "slot": "armor_torso",
       "value": 18,
-      "durability": 560,
+      "durability": 561,
       "wearable": true
     },
     "utilitycraft:titanium_hammer": {
@@ -557,7 +557,7 @@
     "utilitycraft:titanium_helmet": {
       "slot": "armor_head",
       "value": 18,
-      "durability": 385,
+      "durability": 429,
       "wearable": true
     },
     "utilitycraft:titanium_hoe": {
@@ -574,7 +574,7 @@
     "utilitycraft:titanium_leggings": {
       "slot": "armor_legs",
       "value": 18,
-      "durability": 525,
+      "durability": 495,
       "wearable": true
     },
     "utilitycraft:titanium_paxel": {

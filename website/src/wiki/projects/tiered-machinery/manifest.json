@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T00:11:36.549540+00:00",
+  "generatedAt": "2026-12-06T02:41:19.304363+00:00",
   "project": {
     "id": "tiered-machinery",
     "name": "Tiered Machinery",
-    "version": "1.2.1"
+    "version": "1.2.3"
   },
   "source": {
     "bridgeProject": "UtilityCraft-Tiered-Machinery",
-    "revision": "1c636f146d1d",
+    "revision": "a848f3d85fb3",
     "dirty": false
   },
   "counts": {
@@ -23,631 +23,10 @@
     "items": [],
     "blocks": [
       {
-        "id": "advanced_crusher",
-        "slug": "advanced-crusher",
-        "identifier": "utilitycraft:advanced_crusher",
-        "name": "Advanced Crusher",
-        "category": "Crusher",
-        "render": "auto-renders/utilitycraft_advanced_crusher-0649ca85ef1b-de74736ee869ac253510e405.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/crusher/advanced_crusher_off_up.png",
-          "left": "textures/blocks/crusher/advanced_crusher_off_west.png",
-          "right": "textures/blocks/crusher/advanced_crusher_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 26,
-          "systemKind": "machine",
-          "energyCapacity": 320000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "crusher",
-          "upgradeSlots": [
-            8,
-            9
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 8
-            },
-            {
-              "type": "energy",
-              "slot": 9
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/crusher/advanced_crusher.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "advanced_electro_press",
-        "slug": "advanced-electro-press",
-        "identifier": "utilitycraft:advanced_electro_press",
-        "name": "Advanced Electro Press",
-        "category": "Electro Press",
-        "render": "auto-renders/utilitycraft_advanced_electro_press-40de471a770e-5f9f79c7ae22f6fc3b2ea8f4.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/electro_press/advanced_electro_press_off_up.png",
-          "left": "textures/blocks/electro_press/advanced_electro_press_off_west.png",
-          "right": "textures/blocks/electro_press/advanced_electro_press_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 26,
-          "systemKind": "machine",
-          "energyCapacity": 320000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "presser",
-          "upgradeSlots": [
-            8,
-            9
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 8
-            },
-            {
-              "type": "energy",
-              "slot": 9
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/electro_press/advanced_electro_press.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "advanced_incinerator",
-        "slug": "advanced-incinerator",
-        "identifier": "utilitycraft:advanced_incinerator",
-        "name": "Advanced Incinerator",
-        "category": "Incinerator",
-        "render": "auto-renders/utilitycraft_advanced_incinerator-7c0fa116fe1a-c343ee5c0b6a2d21e1bfe26d.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/incinerator/advanced_incinerator_off_up.png",
-          "left": "textures/blocks/incinerator/advanced_incinerator_off_west.png",
-          "right": "textures/blocks/incinerator/advanced_incinerator_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 26,
-          "systemKind": "machine",
-          "energyCapacity": 320000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "furnace",
-          "upgradeSlots": [
-            8,
-            9
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 8
-            },
-            {
-              "type": "energy",
-              "slot": 9
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/incinerator/advanced_incinerator.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "basic_crusher",
-        "slug": "basic-crusher",
-        "identifier": "utilitycraft:basic_crusher",
-        "name": "Basic Crusher",
-        "category": "Crusher",
-        "render": "auto-renders/utilitycraft_basic_crusher-b52443797753-eb67c27038866d2a004d54a2.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/crusher/basic_crusher_off_up.png",
-          "left": "textures/blocks/crusher/basic_crusher_off_west.png",
-          "right": "textures/blocks/crusher/basic_crusher_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 20,
-          "systemKind": "machine",
-          "energyCapacity": 192000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "crusher",
-          "upgradeSlots": [
-            6,
-            7
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 6
-            },
-            {
-              "type": "energy",
-              "slot": 7
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/crusher/basic_crusher.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "basic_electro_press",
-        "slug": "basic-electro-press",
-        "identifier": "utilitycraft:basic_electro_press",
-        "name": "Basic Electro Press",
-        "category": "Electro Press",
-        "render": "auto-renders/utilitycraft_basic_electro_press-96f5f8aac888-635d9f8d546ac1744dc3c2e4.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/electro_press/basic_electro_press_off_up.png",
-          "left": "textures/blocks/electro_press/basic_electro_press_off_west.png",
-          "right": "textures/blocks/electro_press/basic_electro_press_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 20,
-          "systemKind": "machine",
-          "energyCapacity": 192000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "presser",
-          "upgradeSlots": [
-            6,
-            7
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 6
-            },
-            {
-              "type": "energy",
-              "slot": 7
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/electro_press/basic_electro_press.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "basic_incinerator",
-        "slug": "basic-incinerator",
-        "identifier": "utilitycraft:basic_incinerator",
-        "name": "Basic Incinerator",
-        "category": "Incinerator",
-        "render": "auto-renders/utilitycraft_basic_incinerator-beb73bc08530-c0ebcd552faa0192db387159.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/incinerator/basic_incinerator_off_up.png",
-          "left": "textures/blocks/incinerator/basic_incinerator_off_west.png",
-          "right": "textures/blocks/incinerator/basic_incinerator_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 20,
-          "systemKind": "machine",
-          "energyCapacity": 192000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "furnace",
-          "upgradeSlots": [
-            6,
-            7
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 6
-            },
-            {
-              "type": "energy",
-              "slot": 7
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/incinerator/basic_incinerator.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "expert_crusher",
-        "slug": "expert-crusher",
-        "identifier": "utilitycraft:expert_crusher",
-        "name": "Expert Crusher",
-        "category": "Crusher",
-        "render": "auto-renders/utilitycraft_expert_crusher-8a22b837d99d-e51a412be5bbce05fcd4f8e8.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/crusher/expert_crusher_off_up.png",
-          "left": "textures/blocks/crusher/expert_crusher_off_west.png",
-          "right": "textures/blocks/crusher/expert_crusher_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 32,
-          "systemKind": "machine",
-          "energyCapacity": 448000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "crusher",
-          "upgradeSlots": [
-            10,
-            11
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 10
-            },
-            {
-              "type": "energy",
-              "slot": 11
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/crusher/expert_crusher.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "expert_electro_press",
-        "slug": "expert-electro-press",
-        "identifier": "utilitycraft:expert_electro_press",
-        "name": "Expert Electro Press",
-        "category": "Electro Press",
-        "render": "auto-renders/utilitycraft_expert_electro_press-f2d7d36d9ad2-8ef5b54e14cab04df9a6d5a9.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/electro_press/expert_electro_press_off_up.png",
-          "left": "textures/blocks/electro_press/expert_electro_press_off_west.png",
-          "right": "textures/blocks/electro_press/expert_electro_press_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 32,
-          "systemKind": "machine",
-          "energyCapacity": 448000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "presser",
-          "upgradeSlots": [
-            10,
-            11
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 10
-            },
-            {
-              "type": "energy",
-              "slot": 11
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/electro_press/expert_electro_press.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
-        "id": "expert_incinerator",
-        "slug": "expert-incinerator",
-        "identifier": "utilitycraft:expert_incinerator",
-        "name": "Expert Incinerator",
-        "category": "Incinerator",
-        "render": "auto-renders/utilitycraft_expert_incinerator-ef8663e071be-5cd8010ec9f4c27c259cbb01.png",
-        "itemImage": null,
-        "faces": {
-          "top": "textures/blocks/incinerator/expert_incinerator_off_up.png",
-          "left": "textures/blocks/incinerator/expert_incinerator_off_west.png",
-          "right": "textures/blocks/incinerator/expert_incinerator_off_north.png"
-        },
-        "componentKeys": [
-          "minecraft:destructible_by_explosion",
-          "minecraft:destructible_by_mining",
-          "minecraft:geometry",
-          "minecraft:material_instances",
-          "minecraft:tick",
-          "tag:dorios:energy",
-          "tag:dorios:item",
-          "tag:dorios:machine",
-          "tag:minecraft:is_pickaxe_item_destructible",
-          "utilitycraft:complex_machine",
-          "utilitycraft:machine_recipes",
-          "utilitycraft:machine_upgrades"
-        ],
-        "machineData": {
-          "component": "utilitycraft:complex_machine",
-          "entityType": "machine",
-          "inventorySize": 32,
-          "systemKind": "machine",
-          "energyCapacity": 448000,
-          "energyCost": 800,
-          "baseRate": 20,
-          "recipeType": "furnace",
-          "upgradeSlots": [
-            10,
-            11
-          ],
-          "upgrades": [
-            {
-              "type": "speed",
-              "slot": 10
-            },
-            {
-              "type": "energy",
-              "slot": 11
-            }
-          ],
-          "interfaces": [
-            "Energy",
-            "Items"
-          ],
-          "tickInterval": [
-            4,
-            4
-          ],
-          "directional": true
-        },
-        "source": "BP/blocks/incinerator/expert_incinerator.json",
-        "blockData": {
-          "breakTime": 1,
-          "mineable": true,
-          "explosionResistance": "Immune",
-          "tool": "Pickaxe",
-          "directional": true
-        }
-      },
-      {
         "id": "ultimate_crusher",
         "slug": "ultimate-crusher",
         "identifier": "utilitycraft:ultimate_crusher",
-        "name": "Ultimate Crusher",
+        "name": "§8Ultimate Crusher",
         "category": "Crusher",
         "render": "auto-renders/utilitycraft_ultimate_crusher-d2d50ba3b188-83befc06bcf36cc1b9f91d95.png",
         "itemImage": null,
@@ -716,7 +95,7 @@
         "id": "ultimate_electro_press",
         "slug": "ultimate-electro-press",
         "identifier": "utilitycraft:ultimate_electro_press",
-        "name": "Ultimate Electro Press",
+        "name": "§8Ultimate Electro Press",
         "category": "Electro Press",
         "render": "auto-renders/utilitycraft_ultimate_electro_press-c014e8c4588f-57d54e74ac6834402a656db9.png",
         "itemImage": null,
@@ -785,7 +164,7 @@
         "id": "ultimate_incinerator",
         "slug": "ultimate-incinerator",
         "identifier": "utilitycraft:ultimate_incinerator",
-        "name": "Ultimate Incinerator",
+        "name": "§8Ultimate Incinerator",
         "category": "Incinerator",
         "render": "auto-renders/utilitycraft_ultimate_incinerator-1f1966156c75-fe4b78b8f2dfd3d4f4f6c919.png",
         "itemImage": null,
@@ -842,6 +221,627 @@
           "directional": true
         },
         "source": "BP/blocks/incinerator/ultimate_incinerator.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "expert_crusher",
+        "slug": "expert-crusher",
+        "identifier": "utilitycraft:expert_crusher",
+        "name": "§bExpert Crusher",
+        "category": "Crusher",
+        "render": "auto-renders/utilitycraft_expert_crusher-8a22b837d99d-e51a412be5bbce05fcd4f8e8.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/crusher/expert_crusher_off_up.png",
+          "left": "textures/blocks/crusher/expert_crusher_off_west.png",
+          "right": "textures/blocks/crusher/expert_crusher_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 32,
+          "systemKind": "machine",
+          "energyCapacity": 448000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "crusher",
+          "upgradeSlots": [
+            10,
+            11
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 10
+            },
+            {
+              "type": "energy",
+              "slot": 11
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/crusher/expert_crusher.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "expert_electro_press",
+        "slug": "expert-electro-press",
+        "identifier": "utilitycraft:expert_electro_press",
+        "name": "§bExpert Electro Press",
+        "category": "Electro Press",
+        "render": "auto-renders/utilitycraft_expert_electro_press-f2d7d36d9ad2-8ef5b54e14cab04df9a6d5a9.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/electro_press/expert_electro_press_off_up.png",
+          "left": "textures/blocks/electro_press/expert_electro_press_off_west.png",
+          "right": "textures/blocks/electro_press/expert_electro_press_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 32,
+          "systemKind": "machine",
+          "energyCapacity": 448000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "presser",
+          "upgradeSlots": [
+            10,
+            11
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 10
+            },
+            {
+              "type": "energy",
+              "slot": 11
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/electro_press/expert_electro_press.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "expert_incinerator",
+        "slug": "expert-incinerator",
+        "identifier": "utilitycraft:expert_incinerator",
+        "name": "§bExpert Incinerator",
+        "category": "Incinerator",
+        "render": "auto-renders/utilitycraft_expert_incinerator-ef8663e071be-5cd8010ec9f4c27c259cbb01.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/incinerator/expert_incinerator_off_up.png",
+          "left": "textures/blocks/incinerator/expert_incinerator_off_west.png",
+          "right": "textures/blocks/incinerator/expert_incinerator_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 32,
+          "systemKind": "machine",
+          "energyCapacity": 448000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "furnace",
+          "upgradeSlots": [
+            10,
+            11
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 10
+            },
+            {
+              "type": "energy",
+              "slot": 11
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/incinerator/expert_incinerator.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "advanced_crusher",
+        "slug": "advanced-crusher",
+        "identifier": "utilitycraft:advanced_crusher",
+        "name": "§cAdvanced Crusher",
+        "category": "Crusher",
+        "render": "auto-renders/utilitycraft_advanced_crusher-0649ca85ef1b-de74736ee869ac253510e405.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/crusher/advanced_crusher_off_up.png",
+          "left": "textures/blocks/crusher/advanced_crusher_off_west.png",
+          "right": "textures/blocks/crusher/advanced_crusher_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 26,
+          "systemKind": "machine",
+          "energyCapacity": 320000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "crusher",
+          "upgradeSlots": [
+            8,
+            9
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 8
+            },
+            {
+              "type": "energy",
+              "slot": 9
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/crusher/advanced_crusher.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "advanced_electro_press",
+        "slug": "advanced-electro-press",
+        "identifier": "utilitycraft:advanced_electro_press",
+        "name": "§cAdvanced Electro Press",
+        "category": "Electro Press",
+        "render": "auto-renders/utilitycraft_advanced_electro_press-40de471a770e-5f9f79c7ae22f6fc3b2ea8f4.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/electro_press/advanced_electro_press_off_up.png",
+          "left": "textures/blocks/electro_press/advanced_electro_press_off_west.png",
+          "right": "textures/blocks/electro_press/advanced_electro_press_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 26,
+          "systemKind": "machine",
+          "energyCapacity": 320000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "presser",
+          "upgradeSlots": [
+            8,
+            9
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 8
+            },
+            {
+              "type": "energy",
+              "slot": 9
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/electro_press/advanced_electro_press.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "advanced_incinerator",
+        "slug": "advanced-incinerator",
+        "identifier": "utilitycraft:advanced_incinerator",
+        "name": "§cAdvanced Incinerator",
+        "category": "Incinerator",
+        "render": "auto-renders/utilitycraft_advanced_incinerator-7c0fa116fe1a-c343ee5c0b6a2d21e1bfe26d.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/incinerator/advanced_incinerator_off_up.png",
+          "left": "textures/blocks/incinerator/advanced_incinerator_off_west.png",
+          "right": "textures/blocks/incinerator/advanced_incinerator_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 26,
+          "systemKind": "machine",
+          "energyCapacity": 320000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "furnace",
+          "upgradeSlots": [
+            8,
+            9
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 8
+            },
+            {
+              "type": "energy",
+              "slot": 9
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/incinerator/advanced_incinerator.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "basic_crusher",
+        "slug": "basic-crusher",
+        "identifier": "utilitycraft:basic_crusher",
+        "name": "§eBasic Crusher",
+        "category": "Crusher",
+        "render": "auto-renders/utilitycraft_basic_crusher-b52443797753-eb67c27038866d2a004d54a2.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/crusher/basic_crusher_off_up.png",
+          "left": "textures/blocks/crusher/basic_crusher_off_west.png",
+          "right": "textures/blocks/crusher/basic_crusher_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 20,
+          "systemKind": "machine",
+          "energyCapacity": 192000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "crusher",
+          "upgradeSlots": [
+            6,
+            7
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 6
+            },
+            {
+              "type": "energy",
+              "slot": 7
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/crusher/basic_crusher.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "basic_electro_press",
+        "slug": "basic-electro-press",
+        "identifier": "utilitycraft:basic_electro_press",
+        "name": "§eBasic Electro Press",
+        "category": "Electro Press",
+        "render": "auto-renders/utilitycraft_basic_electro_press-96f5f8aac888-635d9f8d546ac1744dc3c2e4.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/electro_press/basic_electro_press_off_up.png",
+          "left": "textures/blocks/electro_press/basic_electro_press_off_west.png",
+          "right": "textures/blocks/electro_press/basic_electro_press_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 20,
+          "systemKind": "machine",
+          "energyCapacity": 192000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "presser",
+          "upgradeSlots": [
+            6,
+            7
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 6
+            },
+            {
+              "type": "energy",
+              "slot": 7
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/electro_press/basic_electro_press.json",
+        "blockData": {
+          "breakTime": 1,
+          "mineable": true,
+          "explosionResistance": "Immune",
+          "tool": "Pickaxe",
+          "directional": true
+        }
+      },
+      {
+        "id": "basic_incinerator",
+        "slug": "basic-incinerator",
+        "identifier": "utilitycraft:basic_incinerator",
+        "name": "§eBasic Incinerator",
+        "category": "Incinerator",
+        "render": "auto-renders/utilitycraft_basic_incinerator-beb73bc08530-c0ebcd552faa0192db387159.png",
+        "itemImage": null,
+        "faces": {
+          "top": "textures/blocks/incinerator/basic_incinerator_off_up.png",
+          "left": "textures/blocks/incinerator/basic_incinerator_off_west.png",
+          "right": "textures/blocks/incinerator/basic_incinerator_off_north.png"
+        },
+        "componentKeys": [
+          "minecraft:destructible_by_explosion",
+          "minecraft:destructible_by_mining",
+          "minecraft:geometry",
+          "minecraft:material_instances",
+          "minecraft:tick",
+          "tag:dorios:energy",
+          "tag:dorios:item",
+          "tag:dorios:machine",
+          "tag:minecraft:is_pickaxe_item_destructible",
+          "utilitycraft:complex_machine",
+          "utilitycraft:machine_recipes",
+          "utilitycraft:machine_upgrades"
+        ],
+        "machineData": {
+          "component": "utilitycraft:complex_machine",
+          "entityType": "machine",
+          "inventorySize": 20,
+          "systemKind": "machine",
+          "energyCapacity": 192000,
+          "energyCost": 800,
+          "baseRate": 20,
+          "recipeType": "furnace",
+          "upgradeSlots": [
+            6,
+            7
+          ],
+          "upgrades": [
+            {
+              "type": "speed",
+              "slot": 6
+            },
+            {
+              "type": "energy",
+              "slot": 7
+            }
+          ],
+          "interfaces": [
+            "Energy",
+            "Items"
+          ],
+          "tickInterval": [
+            4,
+            4
+          ],
+          "directional": true
+        },
+        "source": "BP/blocks/incinerator/basic_incinerator.json",
         "blockData": {
           "breakTime": 1,
           "mineable": true,

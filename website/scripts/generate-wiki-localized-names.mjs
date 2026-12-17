@@ -1,9 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import {bridgeProjectsPath, utilitycraftSourcePath} from './wiki-source-paths.mjs';
+import {projectSourcePath} from './wiki-source-paths.mjs';
 
 const siteRoot = path.resolve(import.meta.dirname, '..');
-const bridgeRoot = bridgeProjectsPath();
 const projectRoot = path.join(siteRoot, 'src', 'wiki', 'projects');
 const catalog = JSON.parse(fs.readFileSync(path.join(siteRoot, 'src', 'data', 'projectCatalog.json'), 'utf8'));
 const outputPath = path.join(siteRoot, 'src', 'i18n', 'wikiNames.generated.json');
@@ -38,7 +37,7 @@ function localizedName(table, identifier, entryType) {
   return candidates.map((key) => table.get(key)).find(Boolean) ?? null;
 }
 
-const previous = selectedProject && fs.existsSync(outputPath) ? JSON.parse(fs.readFileSync(outputPath, 'utf8')) : {};
+const previous = fs.existsSync(outputPath) ? JSON.parse(fs.readFileSync(outputPath, 'utf8')) : {};
 const output = {...previous, generatedAt: new Date().toISOString(), locales: {...previous.locales}};
 
 for (const [locale, fileName] of Object.entries(localeFiles)) {
@@ -49,7 +48,12 @@ for (const [locale, fileName] of Object.entries(localeFiles)) {
     const bridgeProject = catalogProject.source?.bridgeProject;
     if (!bridgeProject || !fs.existsSync(manifestPath)) continue;
 
-    const sourceRoot = catalogProject.id === 'utilitycraft' ? utilitycraftSourcePath() : path.join(bridgeRoot, bridgeProject);
+    const sourceRoot = projectSourcePath(bridgeProject);
+    if (!fs.existsSync(sourceRoot)) {
+      const stored = previous.locales?.[locale]?.[catalogProject.id];
+      if (stored) projects[catalogProject.id] = stored;
+      continue;
+    }
     const table = parseLang(path.join(sourceRoot, 'RP', 'texts', fileName));
     const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
     const names = {};

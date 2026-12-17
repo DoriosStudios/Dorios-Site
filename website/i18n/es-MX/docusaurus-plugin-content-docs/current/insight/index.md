@@ -4,7 +4,7 @@ slug: /addons/insight
 description: Cómo usar el libro de configuración, ajustar el HUD y consultar información de bloques y entidades.
 ---
 
-Dorios’ Insight muestra información del bloque o la entidad que estás mirando. El HUD también puede mostrar la durabilidad del equipo y estadísticas adicionales del jugador. Esta guía corresponde a la versión **1.2.2**.
+Dorios’ Insight muestra información del bloque o la entidad que estás mirando. El HUD también puede mostrar la durabilidad del equipo y estadísticas adicionales del jugador. Los menús descritos corresponden a la **versión de desarrollo 1.2.5**.
 
 ## Abrir la configuración {#settings}
 
@@ -12,16 +12,19 @@ Dorios’ Insight muestra información del bloque o la entidad que estás mirand
 
 El complemento te entrega el libro de configuración **Dorios' Insight Settings** la primera vez que entras en el mundo. Usa el libro o ejecuta `/utilitycraft:insightmenu` para abrir tus opciones personales. Si necesitas otro libro, combina un **pico de madera** y un **ojo de araña** en cualquier posición de la mesa de trabajo.
 
-| Menú del juego | Qué puedes ajustar |
+| Menú | Qué puedes ajustar |
 | --- | --- |
-| **Main Settings** | Activa el panel de objetivos, cambia el intervalo de actualización de 1 a 40 ticks y el alcance de 1 a 32 bloques, y muestra la durabilidad de la mano principal, la secundaria y la armadura. Los diseños móviles del panel y de la durabilidad son independientes. |
-| **HUD Features** | Barras adicionales de armadura y saturación, barra de acción secundaria, contenido de contenedores, estado de domesticación y objetos para domesticar o alimentar. |
-| **Block Settings** | Imagen del bloque, herramienta y nivel recomendados, coordenadas, identificador, etiquetas y estados. Las máquinas compatibles también pueden mostrar energía, fluidos, gas o nivel de sobreaceleración. |
-| **Entity Settings** | Imagen de la entidad, salud, armadura, oxígeno, efectos activos y detalles técnicos opcionales, como identificador, familias, etiquetas y propiedades. |
-| **Style Settings** | Apariencia del panel, tamaño de la letra y formato de las estadísticas. |
+| **Configuración general** | Activa el panel de objetivos, fija el alcance entre 1 y 32 bloques y el intervalo de actualización entre 1 y 40 ticks. Un intervalo corto permite ver antes los cambios de objetivo. |
+| **Elementos del HUD** | Elige los indicadores de durabilidad de las manos y la armadura, las barras adicionales de armadura y saturación, los avisos de bioma y la barra de acción secundaria. El panel y los indicadores de equipo tienen ajustes independientes para móvil. |
+| **Configuración de bloques** | Muestra la herramienta recomendada y su nivel, las coordenadas o el contenido de recipientes. Las máquinas compatibles también indican energía, líquidos, gas, estado de funcionamiento o nivel de overclock. |
+| **Configuración de entidades** | Consulta salud, armadura, aire, efectos y domesticación. Activa los identificadores, familias, etiquetas o propiedades para distinguir objetivos concretos. |
+| **Apariencia** | Ajusta la posición del panel y el tamaño del texto. Elige cómo mostrar las estadísticas de las entidades y las barras del jugador. |
+| **Perfiles del HUD** | Guarda hasta tres configuraciones personales con nombre. Aplica una para recuperarla o elige el perfil predeterminado. El alcance, el intervalo y la activación general se ajustan por separado. |
 
-## Mejorar la legibilidad del panel {#hud}
+## Elegir qué aparece en pantalla {#hud}
 
-En el teléfono, usa **WAILA Mobile Layout** para ajustar el panel de objetivos y **Durability Mobile Layout** para ajustar los indicadores del equipo. En **Block Settings**, activa **Preferred Tool** y **Tool Tier** para consultar cómo minar un bloque. En **HUD Features**, activa **Container Contents** para ver qué hay dentro de los contenedores compatibles.
+Para minar, activa la herramienta recomendada y su nivel en **Configuración de bloques** y apunta al bloque. En ese menú puedes habilitar la vista previa del contenido para revisar un contenedor compatible antes de abrirlo. Para explorar, activa el aviso de bioma en **Elementos del HUD**. Al entrar en otra zona verás su bioma y dimensión.
 
-[Implementación del menú](https://github.com/DoriosStudios/Dorios-Insight/blob/751a500911817370d445a12a66e29eeb045d07cb/BP/scripts/core/menu.js) · [Receta del libro de configuración](https://github.com/DoriosStudios/Dorios-Insight/blob/751a500911817370d445a12a66e29eeb045d07cb/BP/recipes/insight_settings.json)
+En **Apariencia → Barras**, elige hasta tres barras disponibles. La de experiencia siempre está disponible. La de maná requiere Dorios’ Trinkets, la de almas requiere Alylica’s Dungeons y la de locura aparece en mundos que proporcionan la puntuación `zx:insanity`. Un valor de 5,000 llena la mitad de la barra de locura.
+
+[Receta del libro de configuración](https://github.com/DoriosStudios/Dorios-Insight/blob/751a500911817370d445a12a66e29eeb045d07cb/BP/recipes/insight_settings.json)

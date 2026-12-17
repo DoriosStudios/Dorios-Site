@@ -164,7 +164,7 @@ const utilitycraft = createGeneratedProject({
   generatorFilter: (block) => block.componentKeys?.includes('tag:dorios:generator'),
   overview: {
     eyebrow: 'Core Dorios technology add-on',
-    description: 'UtilityCraft is the shared industrial foundation for Dorios automation: machines, energy networks, generators, storage, transport, resources, and scalable utility systems.',
+    description: "Start with a hammer, mesh and sieve to recover materials from loose blocks. Make steel by mixing Iron Dust with carbon in a Primitive Forge and smelting the Raw Steel. Once you have a generator, a powered Autosieve can take over the sifting work.",
     heroImage: 'showcase/machines_render.png',
     heroImageAlt: 'UtilityCraft machine lineup',
     cardImage: 'renders/assembler.png',

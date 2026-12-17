@@ -7,7 +7,7 @@ export default createGeneratedProject({
   name: "Redstone Lamps Plus",
   repository: undefined,
   overview: {
-    description: "Redstone Lamps Plus brings the lamp designs of LicitLettuce’s Java Edition project to Minecraft Bedrock. Use them for switchable lighting in builds with redstone wiring.",
+    description: "Wire a lamp to a lever for steady light or a button for a pulse. The colored lamp follows the circuit as the signal changes. On compatible devices, Vibrant Visuals and RTX provide additional lighting effects for the same lamp.",
     heroImage: "/img/addons/lamps/MCPEDL.png",
     heroImageAlt: "Redstone Lamps Plus",
   },

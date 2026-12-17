@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 52,
+    "reused": 0,
+    "ignored": 0,
+    "error": 26
+  },
+  "coverage": {
+    "entitiesFound": 26,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 0,
+    "renderFailure": 0,
+    "headNotResolved": 26
+  },
+  "results": [
+    {
+      "entity": "utilitycraft:acacia_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/fullBody-fe81daed5e46b6e712deb835.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:acacia_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/portrait-3b492ef615a00867a98de54b.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:acacia_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_acacia_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:apple_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/fullBody-516457f56e3aaeb841abc3ee.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:apple_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/portrait-df655c1493a08ac9d73f812a.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:apple_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_apple_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:bamboo",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/fullBody-885d3ea588c27d3916df6532.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:bamboo",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/portrait-a33c1a6a7415574475891f7c.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:bamboo",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_bamboo; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:beetroot",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/fullBody-65755798cdd478910b1e4f2f.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:beetroot",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/portrait-abb209cd5619ec3daf8fbec3.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:beetroot",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:birch_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/fullBody-24b85c93696677cc15b56f16.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:birch_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/portrait-b3b1d196028b872267e60ecf.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:birch_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_birch_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:cactus",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/fullBody-ca2a70bc704013bc107b7970.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:cactus",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/portrait-76dd031d201dc4aded2c2569.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:cactus",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_cactus; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:carrot",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/fullBody-138444a0acb0ee5d8f2449d4.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:carrot",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/portrait-ccab6bbca67961183f10eff3.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:carrot",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:cherry_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/fullBody-42d6ab80792d1ecf517407b7.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:cherry_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/portrait-5ca1393e6e915344305ef335.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:cherry_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_cherry_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:chorus_fruit",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/fullBody-149041464ca79b11f5290c9b.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:chorus_fruit",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/portrait-64c38d4aa21c9d7ee795c369.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:chorus_fruit",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_block_bonsai; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:crimson_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/fullBody-9c233fa153077a8d53924d42.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:crimson_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/portrait-9e919d4435480bd272887e11.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:crimson_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_nether_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:darkoak_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/fullBody-2f356f5da67479f58449e0c1.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:darkoak_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/portrait-45ac58c46c8b2e2b731138cf.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:darkoak_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_darkoak_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:jungle_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/fullBody-cfef9cf5e202d76e78bf0b1a.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:jungle_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/portrait-9918afadc9ed2a31ee3ee2f9.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:jungle_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_jungle_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:kelp",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/fullBody-b313d9a6495076c0dc6e3b0a.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:kelp",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/portrait-fe9b69372b707d943bcd378b.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:kelp",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_kelp; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:mangrove_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/fullBody-1d968308b1b0d225dc5d02bf.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:mangrove_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/portrait-326fc5c5ddafc1c69af985a7.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:mangrove_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_mangrove_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:melon",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/fullBody-8ca3b64486aba27434a9575e.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:melon",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/portrait-1b823bb167f48d7f4f609892.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:melon",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_block_bonsai; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:mushroom",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/fullBody-1a9cb6b8552fc3e1de59d06a.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:mushroom",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/portrait-11a0f1f10b7494dfb34bf319.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:mushroom",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_mushroom; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:nether_wart",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/fullBody-c4874884e8925c9d7a32a377.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:nether_wart",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/portrait-8cd3e6d53a2458b62fa35228.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:nether_wart",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:oak_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/fullBody-33c855712757287dc9aa6c83.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:oak_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/portrait-44c08bc63ee772f9ab43ca55.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:oak_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_oak_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:pale_oak_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/fullBody-8408793a889fbd1004f47140.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:pale_oak_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/portrait-a4d5bac464a269513c97dcae.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:pale_oak_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_darkoak_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:potato",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_potato-f601fa395c7b/fullBody-04e7c1fa0c43e9560c1f3586.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:potato",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_potato-f601fa395c7b/portrait-22288b1b670e1fdcb6e93880.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:potato",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:pumpkin",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/fullBody-b3d9d6c0e04e49949725b864.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:pumpkin",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/portrait-b98c5ee450b44902aed39649.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:pumpkin",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_block_bonsai; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:spruce_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/fullBody-d61d79433f896174bbcd380b.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:spruce_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/portrait-4c03de9c28e20197b5062948.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:spruce_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_spruce_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:sugarcane",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/fullBody-157097d0207e839e55fa8ac3.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:sugarcane",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/portrait-38e14280137d251f06ee0777.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:sugarcane",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:sweet_berries",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/fullBody-3affbb3f665cdb45a4852093.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:sweet_berries",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/portrait-3e02125f2dbaf7a7d8dbb079.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:sweet_berries",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:warped_tree",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/fullBody-57062699fdc4c1a38f28d6c9.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:warped_tree",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/portrait-5299b6bd5c9e16679e3994c5.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:warped_tree",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_nether_tree; configure headBones"
+    },
+    {
+      "entity": "utilitycraft:wheat",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/fullBody-8ebb81cc3df3f7bcb8827a4f.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:wheat",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/portrait-dfb1dd5c1186ccf3aec73f5a.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "utilitycraft:wheat",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_sugarcane; configure headBones"
+    }
+  ],
+  "resourceIssues": []
+}

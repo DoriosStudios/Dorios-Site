@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T00:11:31.041739+00:00",
+  "generatedAt": "2026-12-06T02:40:49.759140+00:00",
   "project": {
     "id": "digital-storage",
     "name": "Digital Storage",
@@ -8,7 +8,7 @@
   },
   "source": {
     "bridgeProject": "UtilityCraft-Digital-Storage",
-    "revision": "803d3db0d489",
+    "revision": "038f0a6ab5f4",
     "dirty": false
   },
   "counts": {
@@ -22,42 +22,6 @@
   "content": {
     "items": [
       {
-        "id": "advanced_storage_cell",
-        "slug": "advanced-storage-cell",
-        "identifier": "utilitycraft:advanced_storage_cell",
-        "name": "Advanced Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/advanced_storage_cell.png",
-        "source": "BP/items/cells/advanced_cell.json"
-      },
-      {
-        "id": "advanced_storage_part",
-        "slug": "advanced-storage-part",
-        "identifier": "utilitycraft:advanced_storage_part",
-        "name": "Advanced Storage Part",
-        "category": "Parts",
-        "image": "textures/items/parts/advanced_storage_part.png",
-        "source": "BP/items/parts/advanced_storage_part.json"
-      },
-      {
-        "id": "basic_storage_cell",
-        "slug": "basic-storage-cell",
-        "identifier": "utilitycraft:basic_storage_cell",
-        "name": "Basic Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/basic_storage_cell.png",
-        "source": "BP/items/cells/basic_cell.json"
-      },
-      {
-        "id": "basic_storage_part",
-        "slug": "basic-storage-part",
-        "identifier": "utilitycraft:basic_storage_part",
-        "name": "Basic Storage Part",
-        "category": "Parts",
-        "image": "textures/items/parts/basic_storage_part.png",
-        "source": "BP/items/parts/basic_storage_part.json"
-      },
-      {
         "id": "cell_casing",
         "slug": "cell-casing",
         "identifier": "utilitycraft:cell_casing",
@@ -65,33 +29,6 @@
         "category": "Cells",
         "image": "textures/items/cells/cell_casing.png",
         "source": "BP/items/cells/cell_casing.json"
-      },
-      {
-        "id": "dimensional_range_upgrade",
-        "slug": "dimensional-range-upgrade",
-        "identifier": "utilitycraft:dimensional_range_upgrade",
-        "name": "Dimensional Range Upgrade",
-        "category": "Wireless",
-        "image": "textures/items/dimensional_range_upgrade.png",
-        "source": "BP/items/wireless/dimensional_range_upgrade.json"
-      },
-      {
-        "id": "expert_storage_cell",
-        "slug": "expert-storage-cell",
-        "identifier": "utilitycraft:expert_storage_cell",
-        "name": "Expert Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/expert_storage_cell.png",
-        "source": "BP/items/cells/expert_cell.json"
-      },
-      {
-        "id": "expert_storage_part",
-        "slug": "expert-storage-part",
-        "identifier": "utilitycraft:expert_storage_part",
-        "name": "Expert Storage Part",
-        "category": "Parts",
-        "image": "textures/items/parts/expert_storage_part.png",
-        "source": "BP/items/parts/expert_storage_part.json"
       },
       {
         "id": "fluxite",
@@ -139,24 +76,6 @@
         "source": "BP/items/parts/storage_part.json"
       },
       {
-        "id": "ultimate_storage_cell",
-        "slug": "ultimate-storage-cell",
-        "identifier": "utilitycraft:ultimate_storage_cell",
-        "name": "Ultimate Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/ultimate_storage_cell.png",
-        "source": "BP/items/cells/ultimate_cell.json"
-      },
-      {
-        "id": "ultimate_storage_part",
-        "slug": "ultimate-storage-part",
-        "identifier": "utilitycraft:ultimate_storage_part",
-        "name": "Ultimate Storage Part",
-        "category": "Parts",
-        "image": "textures/items/parts/ultimate_storage_part.png",
-        "source": "BP/items/parts/ultimate_storage_part.json"
-      },
-      {
         "id": "wireless_crafting_panel_off",
         "slug": "wireless-crafting-panel-off",
         "identifier": "utilitycraft:wireless_crafting_panel_off",
@@ -191,6 +110,87 @@
         "category": "Wireless",
         "image": "textures/items/wireless/wireless_panel_on.png",
         "source": "BP/items/wireless/wireless_panel_on.json"
+      },
+      {
+        "id": "ultimate_storage_cell",
+        "slug": "ultimate-storage-cell",
+        "identifier": "utilitycraft:ultimate_storage_cell",
+        "name": "§8Ultimate Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/ultimate_storage_cell.png",
+        "source": "BP/items/cells/ultimate_cell.json"
+      },
+      {
+        "id": "ultimate_storage_part",
+        "slug": "ultimate-storage-part",
+        "identifier": "utilitycraft:ultimate_storage_part",
+        "name": "§8Ultimate Storage Part",
+        "category": "Parts",
+        "image": "textures/items/parts/ultimate_storage_part.png",
+        "source": "BP/items/parts/ultimate_storage_part.json"
+      },
+      {
+        "id": "dimensional_range_upgrade",
+        "slug": "dimensional-range-upgrade",
+        "identifier": "utilitycraft:dimensional_range_upgrade",
+        "name": "§9Dimensional Range Upgrade§r",
+        "category": "Wireless",
+        "image": "textures/items/dimensional_range_upgrade.png",
+        "source": "BP/items/wireless/dimensional_range_upgrade.json"
+      },
+      {
+        "id": "expert_storage_cell",
+        "slug": "expert-storage-cell",
+        "identifier": "utilitycraft:expert_storage_cell",
+        "name": "§bExpert Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/expert_storage_cell.png",
+        "source": "BP/items/cells/expert_cell.json"
+      },
+      {
+        "id": "expert_storage_part",
+        "slug": "expert-storage-part",
+        "identifier": "utilitycraft:expert_storage_part",
+        "name": "§bExpert Storage Part",
+        "category": "Parts",
+        "image": "textures/items/parts/expert_storage_part.png",
+        "source": "BP/items/parts/expert_storage_part.json"
+      },
+      {
+        "id": "advanced_storage_cell",
+        "slug": "advanced-storage-cell",
+        "identifier": "utilitycraft:advanced_storage_cell",
+        "name": "§cAdvanced Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/advanced_storage_cell.png",
+        "source": "BP/items/cells/advanced_cell.json"
+      },
+      {
+        "id": "advanced_storage_part",
+        "slug": "advanced-storage-part",
+        "identifier": "utilitycraft:advanced_storage_part",
+        "name": "§cAdvanced Storage Part",
+        "category": "Parts",
+        "image": "textures/items/parts/advanced_storage_part.png",
+        "source": "BP/items/parts/advanced_storage_part.json"
+      },
+      {
+        "id": "basic_storage_cell",
+        "slug": "basic-storage-cell",
+        "identifier": "utilitycraft:basic_storage_cell",
+        "name": "§eBasic Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/basic_storage_cell.png",
+        "source": "BP/items/cells/basic_cell.json"
+      },
+      {
+        "id": "basic_storage_part",
+        "slug": "basic-storage-part",
+        "identifier": "utilitycraft:basic_storage_part",
+        "name": "§eBasic Storage Part",
+        "category": "Parts",
+        "image": "textures/items/parts/basic_storage_part.png",
+        "source": "BP/items/parts/basic_storage_part.json"
       }
     ],
     "blocks": [
@@ -678,6 +678,8 @@
         "name": "Blueprint Terminal",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/blueprint_terminal.png",
         "source": "BP/entities/blueprint_terminal.json"
       },
       {
@@ -687,6 +689,8 @@
         "name": "Crafting Terminal",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/crafting_terminal.png",
         "source": "BP/entities/crafting_terminal.json"
       },
       {
@@ -696,6 +700,8 @@
         "name": "Export Buffer",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/export_buffer.png",
         "source": "BP/entities/export_buffer.json"
       },
       {
@@ -705,6 +711,8 @@
         "name": "Import Buffer",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/import_buffer.png",
         "source": "BP/entities/import_buffer.json"
       },
       {
@@ -714,6 +722,8 @@
         "name": "Storage Cell Drive",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/storage_cell_drive.png",
         "source": "BP/entities/storage_cell_drive.json"
       },
       {
@@ -723,6 +733,8 @@
         "name": "Storage Center",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/storage_center.png",
         "source": "BP/entities/storage_center.json"
       },
       {
@@ -732,6 +744,8 @@
         "name": "Storage Terminal",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/storage_terminal.png",
         "source": "BP/entities/storage_terminal.json"
       },
       {
@@ -741,6 +755,8 @@
         "name": "Storage Transfer Station",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": "renders/storage_transfer_station.png",
         "source": "BP/entities/storage_transfer_station.json"
       },
       {
@@ -750,6 +766,8 @@
         "name": "Storage Vault",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/storage_vault.json"
       },
       {
@@ -759,6 +777,8 @@
         "name": "Wireless Storage Terminal",
         "category": "General",
         "image": null,
+        "imageKind": null,
+        "render": null,
         "source": "BP/entities/wireless_storage_terminal.json"
       }
     ],
@@ -2244,24 +2264,6 @@
   "catalog": {
     "items": [
       {
-        "id": "advanced_storage_cell",
-        "slug": "advanced-storage-cell",
-        "identifier": "utilitycraft:advanced_storage_cell",
-        "name": "Advanced Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/advanced_storage_cell.png",
-        "source": "BP/items/cells/advanced_cell.json"
-      },
-      {
-        "id": "basic_storage_cell",
-        "slug": "basic-storage-cell",
-        "identifier": "utilitycraft:basic_storage_cell",
-        "name": "Basic Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/basic_storage_cell.png",
-        "source": "BP/items/cells/basic_cell.json"
-      },
-      {
         "id": "cell_casing",
         "slug": "cell-casing",
         "identifier": "utilitycraft:cell_casing",
@@ -2269,24 +2271,6 @@
         "category": "Cells",
         "image": "textures/items/cells/cell_casing.png",
         "source": "BP/items/cells/cell_casing.json"
-      },
-      {
-        "id": "dimensional_range_upgrade",
-        "slug": "dimensional-range-upgrade",
-        "identifier": "utilitycraft:dimensional_range_upgrade",
-        "name": "Dimensional Range Upgrade",
-        "category": "Wireless",
-        "image": "textures/items/dimensional_range_upgrade.png",
-        "source": "BP/items/wireless/dimensional_range_upgrade.json"
-      },
-      {
-        "id": "expert_storage_cell",
-        "slug": "expert-storage-cell",
-        "identifier": "utilitycraft:expert_storage_cell",
-        "name": "Expert Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/expert_storage_cell.png",
-        "source": "BP/items/cells/expert_cell.json"
       },
       {
         "id": "fluxite",
@@ -2343,41 +2327,32 @@
           {
             "id": "basic_storage_part",
             "identifier": "utilitycraft:basic_storage_part",
-            "name": "Basic Storage Part",
+            "name": "§eBasic Storage Part",
             "tier": "basic",
             "image": "textures/items/parts/basic_storage_part.png"
           },
           {
             "id": "advanced_storage_part",
             "identifier": "utilitycraft:advanced_storage_part",
-            "name": "Advanced Storage Part",
+            "name": "§cAdvanced Storage Part",
             "tier": "advanced",
             "image": "textures/items/parts/advanced_storage_part.png"
           },
           {
             "id": "expert_storage_part",
             "identifier": "utilitycraft:expert_storage_part",
-            "name": "Expert Storage Part",
+            "name": "§bExpert Storage Part",
             "tier": "expert",
             "image": "textures/items/parts/expert_storage_part.png"
           },
           {
             "id": "ultimate_storage_part",
             "identifier": "utilitycraft:ultimate_storage_part",
-            "name": "Ultimate Storage Part",
+            "name": "§8Ultimate Storage Part",
             "tier": "ultimate",
             "image": "textures/items/parts/ultimate_storage_part.png"
           }
         ]
-      },
-      {
-        "id": "ultimate_storage_cell",
-        "slug": "ultimate-storage-cell",
-        "identifier": "utilitycraft:ultimate_storage_cell",
-        "name": "Ultimate Storage Cell",
-        "category": "Cells",
-        "image": "textures/items/cells/ultimate_storage_cell.png",
-        "source": "BP/items/cells/ultimate_cell.json"
       },
       {
         "id": "wireless_crafting_panel_off",
@@ -2414,6 +2389,51 @@
         "category": "Wireless",
         "image": "textures/items/wireless/wireless_panel_on.png",
         "source": "BP/items/wireless/wireless_panel_on.json"
+      },
+      {
+        "id": "ultimate_storage_cell",
+        "slug": "ultimate-storage-cell",
+        "identifier": "utilitycraft:ultimate_storage_cell",
+        "name": "§8Ultimate Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/ultimate_storage_cell.png",
+        "source": "BP/items/cells/ultimate_cell.json"
+      },
+      {
+        "id": "dimensional_range_upgrade",
+        "slug": "dimensional-range-upgrade",
+        "identifier": "utilitycraft:dimensional_range_upgrade",
+        "name": "§9Dimensional Range Upgrade§r",
+        "category": "Wireless",
+        "image": "textures/items/dimensional_range_upgrade.png",
+        "source": "BP/items/wireless/dimensional_range_upgrade.json"
+      },
+      {
+        "id": "expert_storage_cell",
+        "slug": "expert-storage-cell",
+        "identifier": "utilitycraft:expert_storage_cell",
+        "name": "§bExpert Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/expert_storage_cell.png",
+        "source": "BP/items/cells/expert_cell.json"
+      },
+      {
+        "id": "advanced_storage_cell",
+        "slug": "advanced-storage-cell",
+        "identifier": "utilitycraft:advanced_storage_cell",
+        "name": "§cAdvanced Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/advanced_storage_cell.png",
+        "source": "BP/items/cells/advanced_cell.json"
+      },
+      {
+        "id": "basic_storage_cell",
+        "slug": "basic-storage-cell",
+        "identifier": "utilitycraft:basic_storage_cell",
+        "name": "§eBasic Storage Cell",
+        "category": "Cells",
+        "image": "textures/items/cells/basic_storage_cell.png",
+        "source": "BP/items/cells/basic_cell.json"
       }
     ]
   },
@@ -2432,28 +2452,28 @@
         {
           "id": "basic_storage_part",
           "identifier": "utilitycraft:basic_storage_part",
-          "name": "Basic Storage Part",
+          "name": "§eBasic Storage Part",
           "tier": "basic",
           "image": "textures/items/parts/basic_storage_part.png"
         },
         {
           "id": "advanced_storage_part",
           "identifier": "utilitycraft:advanced_storage_part",
-          "name": "Advanced Storage Part",
+          "name": "§cAdvanced Storage Part",
           "tier": "advanced",
           "image": "textures/items/parts/advanced_storage_part.png"
         },
         {
           "id": "expert_storage_part",
           "identifier": "utilitycraft:expert_storage_part",
-          "name": "Expert Storage Part",
+          "name": "§bExpert Storage Part",
           "tier": "expert",
           "image": "textures/items/parts/expert_storage_part.png"
         },
         {
           "id": "ultimate_storage_part",
           "identifier": "utilitycraft:ultimate_storage_part",
-          "name": "Ultimate Storage Part",
+          "name": "§8Ultimate Storage Part",
           "tier": "ultimate",
           "image": "textures/items/parts/ultimate_storage_part.png"
         }

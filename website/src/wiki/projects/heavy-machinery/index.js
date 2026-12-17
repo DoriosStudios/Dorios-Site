@@ -147,7 +147,7 @@ const heavyMachineryProject = {
   fallbackImage: 'items/control_panel.png',
   overview: {
     eyebrow: 'Official UtilityCraft extension',
-    description: 'Technical documentation for large-scale multiblock machinery, high-cost infrastructure, and complex late-game industrial processes.',
+    description: "Assemble a factory around its controller. A Crusher needs a compatible shell, an Energy Cell to hold Dorios Energy and a Processing Module inside. Leave room for the product at the output. A full output can stall an otherwise powered factory.",
     heroImage: 'guide/casings_showcase.png',
     heroImageAlt: 'Heavy Machinery multiblock casing tiers',
     cardImage: 'blocks/multiblock/crusher_controller.png',

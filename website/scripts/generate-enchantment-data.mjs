@@ -17,6 +17,7 @@ try { existing = await readJson(output); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }
 
 for (const [project, source] of Object.entries(sources)) {
+  if (process.argv.includes('--releases-only') && !['utilitycraft', 'ascendant-technology'].includes(project)) continue;
   const directory = path.join(source, 'BP', 'items');
   const files = await filesUnder(directory);
   if (!files.length) continue;

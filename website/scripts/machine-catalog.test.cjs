@@ -35,7 +35,7 @@ test('every current Ascendant machine has concise localized gallery copy without
 test('summaries retain meaningful limitations and never leak across project namespaces', async () => {
   const {machineCatalogDescription, machineCategoryDescription} = await import('../src/wiki/machineCatalog.mjs');
   for (const locale of ['en', 'pt-BR', 'es-MX']) {
-    assert.match(machineCatalogDescription('ascendant-technology', {id: 'singularity_fabricator'}, locale), /rework|reformula|rediseño/);
+    assert.match(machineCatalogDescription('ascendant-technology', {id: 'singularity_fabricator'}, locale), /Dark Matter|matéria escura|materia oscura/);
     for (const id of ['cryo_chamber', 'vaporworks_processor']) assert.match(machineCatalogDescription('ascendant-technology', {id}, locale), /Legacy|legad|heredad/);
     for (const category of ['Superior Machines', 'Unique Machines', 'Equipment Management Machines', 'Mob Grinding Machines', 'Utility']) {
       assert.ok(machineCategoryDescription('ascendant-technology', category, locale).length > 10);

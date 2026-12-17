@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T00:11:34.465584+00:00",
+  "generatedAt": "2026-12-06T02:41:06.002057+00:00",
   "project": {
     "id": "excavate",
     "name": "Dorios' Excavate",
@@ -8,8 +8,8 @@
   },
   "source": {
     "bridgeProject": "Dorios-Excavate",
-    "revision": "2ff5310769fe",
-    "dirty": false
+    "revision": "cb7cffee4492",
+    "dirty": true
   },
   "counts": {
     "items": 1,
@@ -25,7 +25,7 @@
         "id": "settings_item",
         "slug": "settings-item",
         "identifier": "dorios:settings_item",
-        "name": "Settings Item",
+        "name": "§eDorios' Excavate Settings",
         "category": "General",
         "image": "/img/wiki/vanilla/Items/book_portfolio.png",
         "source": "BP/items/settings_item.json"
@@ -40,6 +40,8 @@
         "name": "Excavate Outline",
         "category": "General",
         "image": "textures/entity/excavate_outline.png",
+        "imageKind": "texture",
+        "render": null,
         "source": "BP/entities/excavate_outline.json"
       }
     ],
@@ -81,7 +83,7 @@
         "id": "settings_item",
         "slug": "settings-item",
         "identifier": "dorios:settings_item",
-        "name": "Settings Item",
+        "name": "§eDorios' Excavate Settings",
         "category": "General",
         "image": "/img/wiki/vanilla/Items/book_portfolio.png",
         "source": "BP/items/settings_item.json"

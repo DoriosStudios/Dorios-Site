@@ -115,7 +115,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:compressed_crushed_cobbled_deepslate",
-    "output": "9× utilitycraft:deepslate_tin_chunk (5%)"
+    "output": "9Ã— utilitycraft:deepslate_tin_chunk (5%)"
   },
   {
     "id": "heavy-machinery-autosieve-utilitycraft-compressed-crushed-cobbled-deepslate-utilitycraft-deepslate-uranium-chunk-4-9-0p01-1",
@@ -174,7 +174,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:compressed_crushed_cobbled_deepslate",
-    "output": "9× utilitycraft:deepslate_uranium_chunk (1%)"
+    "output": "9Ã— utilitycraft:deepslate_uranium_chunk (1%)"
   },
   {
     "id": "heavy-machinery-autosieve-utilitycraft-compressed-crushed-cobbled-deepslate-utilitycraft-fluorite-crystal-5-9-0p015-2",
@@ -233,7 +233,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:compressed_crushed_cobbled_deepslate",
-    "output": "9× utilitycraft:fluorite_crystal (1.5%)"
+    "output": "9Ã— utilitycraft:fluorite_crystal (1.5%)"
   },
   {
     "id": "heavy-machinery-autosieve-utilitycraft-compressed-gravel-utilitycraft-tin-chunk-4-9-0p05-0",
@@ -292,7 +292,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:compressed_gravel",
-    "output": "9× utilitycraft:tin_chunk (5%)"
+    "output": "9Ã— utilitycraft:tin_chunk (5%)"
   },
   {
     "id": "heavy-machinery-autosieve-utilitycraft-crushed-cobbled-deepslate-utilitycraft-deepslate-tin-chunk-4-1-0p05-0",
@@ -542,8 +542,8 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "250× Enriched Uranium Hexafluoride Gas",
-    "output": "utilitycraft:enriched_uranium_oxide + 800× Hydrogen Fluoride Gas"
+    "input": "250Ã— Enriched Uranium Hexafluoride Gas",
+    "output": "utilitycraft:enriched_uranium_oxide + 800Ã— Hydrogen Fluoride Gas"
   },
   {
     "id": "heavy-machinery-chemical-processor-nuclear-waste-gas-water",
@@ -604,7 +604,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "1000× Nuclear Waste Gas",
+    "input": "1000Ã— Nuclear Waste Gas",
     "output": "utilitycraft:spent_uranium_pellet"
   },
   {
@@ -1166,7 +1166,7 @@
     },
     "originId": "heavy-machinery",
     "input": "bronze_plated_block",
-    "output": "4× utilitycraft:bronze_bricks"
+    "output": "4Ã— utilitycraft:bronze_bricks"
   },
   {
     "id": "heavy-machinery-crafter-10-10-utilitycraft-reinforced-steel-glass",
@@ -1305,7 +1305,7 @@
     },
     "originId": "heavy-machinery",
     "input": "steel_plated_block",
-    "output": "4× utilitycraft:steel_bricks"
+    "output": "4Ã— utilitycraft:steel_bricks"
   },
   {
     "id": "heavy-machinery-crafter-10-12-utilitycraft-steel-case",
@@ -5360,7 +5360,7 @@
     },
     "originId": "heavy-machinery",
     "input": "netherite_plated_block",
-    "output": "4× utilitycraft:netherite_bricks"
+    "output": "4Ã— utilitycraft:netherite_bricks"
   },
   {
     "id": "heavy-machinery-crafter-7-5-utilitycraft-netherite-hazard-block",
@@ -6620,7 +6620,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:bronze_block",
-    "output": "6× utilitycraft:bronze_dust"
+    "output": "6Ã— utilitycraft:bronze_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-bronze-ingot",
@@ -6764,7 +6764,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:brute_bronze",
-    "output": "2× utilitycraft:bronze_dust"
+    "output": "2Ã— utilitycraft:bronze_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-brute-bronze-block",
@@ -6812,7 +6812,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:brute_bronze_block",
-    "output": "12× utilitycraft:bronze_dust"
+    "output": "12Ã— utilitycraft:bronze_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-deepslate-tin-ore",
@@ -6860,7 +6860,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:deepslate_tin_ore",
-    "output": "2× utilitycraft:tin_dust"
+    "output": "2Ã— utilitycraft:tin_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-fluorite-crystal",
@@ -6956,7 +6956,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:raw_tin",
-    "output": "2× utilitycraft:tin_dust"
+    "output": "2Ã— utilitycraft:tin_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-raw-tin-block",
@@ -7004,7 +7004,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:raw_tin_block",
-    "output": "12× utilitycraft:tin_dust"
+    "output": "12Ã— utilitycraft:tin_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-tin-block",
@@ -7052,7 +7052,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:tin_block",
-    "output": "6× utilitycraft:tin_dust"
+    "output": "6Ã— utilitycraft:tin_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-tin-ingot",
@@ -7148,7 +7148,7 @@
     },
     "originId": "heavy-machinery",
     "input": "utilitycraft:tin_ore",
-    "output": "2× utilitycraft:tin_dust"
+    "output": "2Ã— utilitycraft:tin_dust"
   },
   {
     "id": "heavy-machinery-crusher-utilitycraft-tin-plate",
@@ -7291,7 +7291,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "4× utilitycraft:deepslate_tin_chunk",
+    "input": "4Ã— utilitycraft:deepslate_tin_chunk",
     "output": "utilitycraft:deepslate_tin_ore"
   },
   {
@@ -7387,7 +7387,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "4× utilitycraft:tin_chunk",
+    "input": "4Ã— utilitycraft:tin_chunk",
     "output": "utilitycraft:tin_ore"
   },
   {
@@ -7935,7 +7935,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "minecraft:glass + 8× utilitycraft:bronze_dust",
+    "input": "minecraft:glass + 8Ã— utilitycraft:bronze_dust",
     "output": "utilitycraft:tempered_bronze_glass"
   },
   {
@@ -7994,7 +7994,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "utilitycraft:darloonite_crystal + 8× utilitycraft:diamond_dust",
+    "input": "utilitycraft:darloonite_crystal + 8Ã— utilitycraft:diamond_dust",
     "output": "utilitycraft:charged_darloonite_crystal"
   },
   {
@@ -8051,7 +8051,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "utilitycraft:compressed_glass + 8× utilitycraft:netherite_dust",
+    "input": "utilitycraft:compressed_glass + 8Ã— utilitycraft:netherite_dust",
     "output": "utilitycraft:tempered_netherite_glass"
   },
   {
@@ -8108,7 +8108,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "minecraft:glass + 8× utilitycraft:steel_dust",
+    "input": "minecraft:glass + 8Ã— utilitycraft:steel_dust",
     "output": "utilitycraft:tempered_steel_glass"
   },
   {
@@ -8167,7 +8167,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "2× minecraft:copper_ingot + 5× utilitycraft:tin_dust",
+    "input": "2Ã— minecraft:copper_ingot + 5Ã— utilitycraft:tin_dust",
     "output": "utilitycraft:brute_bronze"
   },
   {
@@ -8224,7 +8224,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "minecraft:glass + 8× utilitycraft:tin_dust",
+    "input": "minecraft:glass + 8Ã— utilitycraft:tin_dust",
     "output": "utilitycraft:tempered_tin_glass"
   },
   {
@@ -8283,7 +8283,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "2× utilitycraft:copper_dust + 5× utilitycraft:tin_dust",
+    "input": "2Ã— utilitycraft:copper_dust + 5Ã— utilitycraft:tin_dust",
     "output": "utilitycraft:brute_bronze"
   },
   {
@@ -8358,8 +8358,8 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "1000× Natural Uranium Hexafluoride Gas",
-    "output": "250× Enriched Uranium Hexafluoride Gas + 750× Depleted Uranium Hexafluoride Gas"
+    "input": "1000Ã— Natural Uranium Hexafluoride Gas",
+    "output": "250Ã— Enriched Uranium Hexafluoride Gas + 750Ã— Depleted Uranium Hexafluoride Gas"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-blackstone",
@@ -8420,7 +8420,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:blackstone",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-cobblestone",
@@ -8481,7 +8481,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:cobblestone",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-diorite",
@@ -8542,7 +8542,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:diorite",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-granite",
@@ -8603,7 +8603,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:granite",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-magma",
@@ -8664,7 +8664,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:magma",
-    "output": "1000× Lava"
+    "output": "1000Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-magma-cream",
@@ -8725,7 +8725,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:magma_cream",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-netherrack",
@@ -8786,7 +8786,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:netherrack",
-    "output": "1000× Lava"
+    "output": "1000Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-minecraft-stone",
@@ -8847,7 +8847,7 @@
     },
     "originId": "utilitycraft",
     "input": "minecraft:stone",
-    "output": "250× Lava"
+    "output": "250Ã— Lava"
   },
   {
     "id": "utilitycraft-magmatic-chamber-utilitycraft-lava-ball",
@@ -8910,7 +8910,7 @@
     },
     "originId": "utilitycraft",
     "input": "utilitycraft:lava_ball",
-    "output": "1000× Lava"
+    "output": "1000Ã— Lava"
   },
   {
     "id": "heavy-machinery-reaction-chamber-minecraft-lapis-lazuli-water",
@@ -8975,8 +8975,8 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "4× minecraft:lapis_lazuli",
-    "output": "1000× Heavy Water"
+    "input": "4Ã— minecraft:lapis_lazuli",
+    "output": "1000Ã— Heavy Water"
   },
   {
     "id": "heavy-machinery-reaction-chamber-minecraft-nether-star-sulfuric-acid",
@@ -9042,7 +9042,7 @@
     },
     "originId": "heavy-machinery",
     "input": "minecraft:nether_star",
-    "output": "125× Nether Star Essence"
+    "output": "125Ã— Nether Star Essence"
   },
   {
     "id": "heavy-machinery-reaction-chamber-minecraft-slime-ball-sulfuric-acid",
@@ -9095,7 +9095,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "4× minecraft:slime_ball",
+    "input": "4Ã— minecraft:slime_ball",
     "output": "utilitycraft:rubber_sheet"
   },
   {
@@ -9161,8 +9161,8 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "4× minecraft:sulfur_spike",
-    "output": "1000× Sulfuric Acid"
+    "input": "4Ã— minecraft:sulfur_spike",
+    "output": "1000Ã— Sulfuric Acid"
   },
   {
     "id": "heavy-machinery-reaction-chamber-utilitycraft-calcite-pebble-water",
@@ -9227,8 +9227,8 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "2× utilitycraft:calcite_pebble",
-    "output": "2× utilitycraft:stone_pebble + 1000× Saline Coolant"
+    "input": "2Ã— utilitycraft:calcite_pebble",
+    "output": "2Ã— utilitycraft:stone_pebble + 1000Ã— Saline Coolant"
   },
   {
     "id": "heavy-machinery-reaction-chamber-utilitycraft-spent-uranium-pellet-nether-star-essence",
@@ -9281,7 +9281,7 @@
       "category": "Heavy Machinery"
     },
     "originId": "heavy-machinery",
-    "input": "2× utilitycraft:spent_uranium_pellet",
+    "input": "2Ã— utilitycraft:spent_uranium_pellet",
     "output": "utilitycraft:stabilized_nuclear_matter"
   },
   {

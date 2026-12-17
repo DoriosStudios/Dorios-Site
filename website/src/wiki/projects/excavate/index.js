@@ -8,7 +8,7 @@ const project = createGeneratedProject({
   repository: 'https://github.com/DoriosStudios/Dorios-Excavate',
   overview: {
     eyebrow: 'Vein mining',
-    description: 'Sneak and break an eligible block to mine matching blocks in one action. Choose how the extra blocks are selected in the Excavate Settings book.',
+    description: "Sneak and break a selected block to excavate. Choose a connected vein, tree, straight tunnel or staircase in your settings book. Your personal limit starts at 64 blocks and the world limit starts at 128. The lower limit determines how many blocks one operation can affect.",
     stepsTitle: 'Configure vein mining',
     steps: [
       {title: 'Mine a vein', copy: 'Hold sneak while breaking a block that is enabled for vein mining.'},

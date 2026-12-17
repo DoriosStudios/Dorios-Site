@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 8,
+    "error": 22
+  },
+  "coverage": {
+    "entitiesFound": 10,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 0,
+    "renderFailure": 0,
+    "missingClient": 22
+  },
+  "results": [
+    {
+      "entity": "utilitycraft:blueprint_terminal",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/blueprint_terminal.png"
+    },
+    {
+      "entity": "utilitycraft:blueprint_terminal",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:blueprint_terminal"
+    },
+    {
+      "entity": "utilitycraft:blueprint_terminal",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:blueprint_terminal"
+    },
+    {
+      "entity": "utilitycraft:crafting_terminal",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/crafting_terminal.png"
+    },
+    {
+      "entity": "utilitycraft:crafting_terminal",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:crafting_terminal"
+    },
+    {
+      "entity": "utilitycraft:crafting_terminal",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:crafting_terminal"
+    },
+    {
+      "entity": "utilitycraft:export_buffer",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/export_buffer.png"
+    },
+    {
+      "entity": "utilitycraft:export_buffer",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:export_buffer"
+    },
+    {
+      "entity": "utilitycraft:export_buffer",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:export_buffer"
+    },
+    {
+      "entity": "utilitycraft:import_buffer",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/import_buffer.png"
+    },
+    {
+      "entity": "utilitycraft:import_buffer",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:import_buffer"
+    },
+    {
+      "entity": "utilitycraft:import_buffer",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:import_buffer"
+    },
+    {
+      "entity": "utilitycraft:storage_cell_drive",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_cell_drive.png"
+    },
+    {
+      "entity": "utilitycraft:storage_cell_drive",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_cell_drive"
+    },
+    {
+      "entity": "utilitycraft:storage_cell_drive",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_cell_drive"
+    },
+    {
+      "entity": "utilitycraft:storage_center",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_center.png"
+    },
+    {
+      "entity": "utilitycraft:storage_center",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_center"
+    },
+    {
+      "entity": "utilitycraft:storage_center",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_center"
+    },
+    {
+      "entity": "utilitycraft:storage_terminal",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_terminal.png"
+    },
+    {
+      "entity": "utilitycraft:storage_terminal",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_terminal"
+    },
+    {
+      "entity": "utilitycraft:storage_terminal",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_terminal"
+    },
+    {
+      "entity": "utilitycraft:storage_transfer_station",
+      "format": "fullBody",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_transfer_station.png"
+    },
+    {
+      "entity": "utilitycraft:storage_transfer_station",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_transfer_station"
+    },
+    {
+      "entity": "utilitycraft:storage_transfer_station",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_transfer_station"
+    },
+    {
+      "entity": "utilitycraft:storage_vault",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_vault"
+    },
+    {
+      "entity": "utilitycraft:storage_vault",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_vault"
+    },
+    {
+      "entity": "utilitycraft:storage_vault",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:storage_vault"
+    },
+    {
+      "entity": "utilitycraft:wireless_storage_terminal",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:wireless_storage_terminal"
+    },
+    {
+      "entity": "utilitycraft:wireless_storage_terminal",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:wireless_storage_terminal"
+    },
+    {
+      "entity": "utilitycraft:wireless_storage_terminal",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier utilitycraft:wireless_storage_terminal"
+    }
+  ],
+  "resourceIssues": []
+}

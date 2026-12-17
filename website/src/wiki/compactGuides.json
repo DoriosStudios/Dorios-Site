@@ -442,6 +442,13 @@
               "paragraphs": [
                 "Both readings update automatically. Wait for the DPS display to return to zero before trying another weapon or loadout. If a projectile or scripted ability registers no reading, check whether Bedrock credits the hit to the player."
               ]
+            },
+            {
+              "id": "floating-precision",
+              "title": "Floating damage precision",
+              "paragraphs": [
+                "Craft a book and a hay bale together. Use the settings book to choose zero to six decimal places for single hits across the world. The default is two. The DPS label always shows one decimal place."
+              ]
             }
           ]
         }
@@ -462,14 +469,17 @@
           "sections": [
             {
               "id": "how-it-works",
-              "title": "How It Works",
-              "steps": [
-                "Place a lamp and connect a redstone source. A lever next to the lamp is a simple way to test it.",
-                "Power the lamp to light it.",
-                "Break or switch off the signal to put the lamp out."
-              ],
+              "title": "Crafting and powering lamps",
               "paragraphs": [
-                "For a timed pulse, use a button. For a lamp that stays on until you switch it off, use a lever or a redstone torch circuit."
+                "At a crafting table, put red dye immediately to the right of a redstone lamp for one red lamp. For four Soul Lamps, place soul sand in the center with one redstone lamp on each of its four sides.",
+                "The red lamp checks all six neighboring blocks for redstone power. Any positive signal switches its emitted light from 0 to 15. A lever keeps it on, while a button gives a pulse."
+              ]
+            },
+            {
+              "id": "copper-fan",
+              "title": "Copper Fan",
+              "paragraphs": [
+                "Aim the Copper Fan along the path you want to clear. While powered, it pushes dropped items and entities in front of it. Signals of strength 1–2 reach one block, and strength 15 reaches eight blocks."
               ]
             },
             {
@@ -489,7 +499,7 @@
                 }
               ],
               "paragraphs": [
-                "Use the behavior and resource packs from the same addon release. Check the version listed for the file you plan to import. Redstone Lamps Plus downloads"
+                "Use the behavior and resource packs from the same addon release."
               ]
             },
             {
@@ -1827,14 +1837,15 @@
               "id": "available-commands",
               "title": "Available Commands",
               "code": [
-                "excavateadd              – Adds a block to your personal excavate whitelist.\r\nexcavateblacklistadd     – Adds a block to the global blacklist. (Admin only)\r\nexcavateblacklistremove  – Removes a block from the global blacklist. (Admin only)\r\nexcavatedefaultadd       – Adds a block to the global default list. (Admin only)\r\nexcavatedefaultremove    – Removes a block from the global default list. (Admin only)\r\nexcavatelimit            – Sets your personal block limit for excavate.\r\nexcavateopenmenu         – Opens your personal excavate configuration menu.\r\nexcavateremove           – Removes a block from your personal excavate whitelist.\r\nexcavateshape            – Changes your current excavate shape or pattern.\r\nexcavatetoggle           – Toggles your excavate ability on or off."
+                "/dorios:excavatemenu\n/dorios:excavatetoggle\n/dorios:excavatelimit <quantity>\n/dorios:excavateadd <block>\n/dorios:excavateremove <block>\n/dorios:excavateshape <shape>",
+                "/dorios:excavatemaxlimit <quantity>\n/dorios:excavatedefaultadd <block>\n/dorios:excavatedefaultremove <block>\n/dorios:excavateblacklistadd <block>\n/dorios:excavateblacklistremove <block>"
               ]
             },
             {
               "id": "fully-configurable",
-              "title": "Fully Configurable",
+              "title": "Personal and world limits",
               "paragraphs": [
-                "Every player can personalize their excavation behavior using the in-game menu or commands.You can choose what blocks are excavatable, how far the ability reaches, and which shape defines your digging pattern."
+                "The lower of your personal limit and the world limit applies. Tool protection is enabled by default. Administrators can set durability costs, food costs and pauses between groups of blocks."
               ]
             },
             {
@@ -1842,29 +1853,23 @@
               "title": "Available Shapes",
               "subsection": true,
               "code": [
-                "Line          – Mines straight forward, ideal for quick tunnels.\r\nSmall Tunnel  – Perfect 1×2 tunnels for easy exploration.\r\nLarge Tunnel  – Instantly clears a 3×3 path.\r\nVein          – Classic ore or tree vein mining mode (shapeless)."
+                "shapeless\ntree_capitator\nvein_miner\ntunnel_1x1\ntunnel_1x2\ntunnel_3x3\nstair_tunnel_up\nstair_tunnel_down"
+              ],
+              "paragraphs": [
+                "Use the shape command with a preset below. Straight tunnels follow the selected dimensions. Stair tunnels step upward or downward as you advance."
               ]
             },
             {
               "id": "configuration-menu",
               "title": "Configuration Menu",
               "paragraphs": [
-                "The configuration menu allows you to:",
-                "Everything is designed for simplicity — quick setup, no command knowledge required."
+                "Use the settings book or the menu command to change your personal list and mining shape. Preview outlines appear only when both your personal preview and the world administrator’s outline setting are enabled."
               ],
               "bullets": [
                 "Add or remove blocks from your personal whitelist",
                 "Change your current Shape Mode",
                 "Adjust your Block Limit",
                 "Enable or disable excavation on demand"
-              ]
-            },
-            {
-              "id": "notes",
-              "title": "Notes",
-              "bullets": [
-                "Works seamlessly with achievements enabled worlds.",
-                "Optimized to minimize lag on large operations."
               ]
             },
             {
@@ -1879,12 +1884,6 @@
                   "label": "https://www.curseforge.com/minecraft-bedrock/addons/dorios-excavate/files/all",
                   "href": "https://www.curseforge.com/minecraft-bedrock/addons/dorios-excavate/files/all"
                 }
-              ],
-              "paragraphs": [
-                "",
-                "MCPEDL",
-                "",
-                "CurseForge"
               ]
             }
           ]
@@ -1907,21 +1906,15 @@
             {
               "id": "overview",
               "title": "Overview",
-              "bullets": [
-                "🌳 Grow trees and crops automatically",
-                "🪴 Use different soils to adjust growth time",
-                "⚙️ Integrate with UtilityCraft containers for full automation",
-                "💎 Discover 26 unique bonsai types covering every tree and crop from Minecraft"
-              ],
               "paragraphs": [
-                "Each bonsai grows over time and drops its resources directly into the container below (such as a chest or barrel).No hoppers are required — making early automation simple and efficient."
+                "Place the pot directly above a chest or barrel. Its harvest goes into the inventory below, so a hopper between the pot and chest is optional."
               ]
             },
             {
               "id": "getting-started",
               "title": "Getting Started",
               "paragraphs": [
-                "To start using bonsais, you’ll need to craft a Bonsai Pot, place it over a container, and plant a sapling or seed along with a compatible soil.Once placed, it will automatically begin producing items every growth cycle."
+                "Use soil on the empty pot, then use a sapling or seed that grows on that soil. Leave space in the container below for each type of drop."
               ],
               "links": [
                 {
@@ -1943,25 +1936,17 @@
               "id": "crafting-the-bonsai-pot",
               "title": "Crafting the Bonsai Pot",
               "paragraphs": [
-                "The Bonsai Pot is the core block of the addon.It acts as the growing platform where all bonsais are planted.",
-                "Recipe:",
-                "Once crafted, it’s ready to be placed anywhere."
+                "Use three stone slabs, one hopper and two planks to craft the pot at a crafting table."
               ],
               "images": [
                 "/img/addons/bonsais/recipe_bonsai.jpg"
-              ],
-              "bullets": [
-                "3 × Stone Slabs",
-                "1 × Hopper",
-                "2 × Planks"
               ]
             },
             {
               "id": "placing-and-using-the-bonsai",
               "title": "Placing and Using the Bonsai",
               "paragraphs": [
-                "Place your bonsai on top of a container, such as a Chest or Barrel.This allows it to automatically store all generated items — no hopper is required.",
-                "Each bonsai collects its drops directly in the block beneath it.You can use any container that supports item storage, including UtilityCraft blocks."
+                "Place the pot directly above a chest or barrel. Its harvest goes into the inventory below, so a hopper between the pot and chest is optional."
               ],
               "images": [
                 "/img/addons/bonsais/bonsai_on_barrel_and_chest.jpg"
@@ -1971,7 +1956,7 @@
               "id": "soil-setup",
               "title": "Soil Setup",
               "paragraphs": [
-                "Every bonsai requires a soil to grow.Different soils affect growth speed and compatibility with plants."
+                "Use soil on the empty pot, then use a sapling or seed that grows on that soil. Leave space in the container below for each type of drop."
               ],
               "images": [
                 "/img/addons/bonsais/soils_row.jpg"
@@ -1981,28 +1966,9 @@
               "id": "growth-speed-modifiers",
               "title": "Growth Speed Modifiers",
               "subsection": true,
-              "table": {
-                "headers": [
-                  "Soil Type",
-                  "Effect"
-                ],
-                "rows": [
-                  [
-                    "Dirt / Grass",
-                    "Normal growth"
-                  ],
-                  [
-                    "Red Sand / Sand",
-                    "10s faster"
-                  ],
-                  [
-                    "Hoed Soil",
-                    "Additional 10s faster"
-                  ]
-                ]
-              },
               "paragraphs": [
-                "Using a hoe on soil increases growth speed — except on special soils from UtilityCraft or Bountiful Crops, which already have unique properties."
+                "Grass blocks and red sand shorten the cycle by 10 seconds for plants that accept soil bonuses. Dirt and regular sand use the 60-second base cycle.",
+                "After planting on ordinary soil, use a hoe on the pot to shorten a compatible plant’s cycle by another 10 seconds. Special colored soils use their own timing."
               ],
               "images": [
                 "/img/addons/bonsais/soils_row_farmed.jpg"
@@ -2051,9 +2017,7 @@
               "id": "planting-a-tree",
               "title": "Planting a Tree",
               "paragraphs": [
-                "Once you’ve added soil, take a sapling or seed and interact with the bonsai to plant it.If placed correctly, a miniature version of the plant will appear.",
-                "Your bonsai will now begin to grow and automatically produce resources.",
-                "💡 Tip: You don’t need a hopper below the bonsai.It will automatically transfer items to the container beneath it."
+                "Use soil on the empty pot, then use a sapling or seed that grows on that soil. Leave space in the container below for each type of drop."
               ],
               "images": [
                 "/img/addons/bonsais/planting_sapling.jpg"
@@ -2063,23 +2027,16 @@
               "id": "removing-or-resetting",
               "title": "Removing or Resetting",
               "paragraphs": [
-                "You can remove:"
-              ],
-              "bullets": [
-                "Only the bonsai using shears (keeps the soil)",
-                "Both bonsai and soil by sneaking and breaking it with your hand"
+                "Use shears on the pot to recover the plant and keep the soil. Sneak and interact with an empty hand to recover both the plant and soil."
               ]
             },
             {
               "id": "next-steps",
               "title": "Next Steps",
-              "paragraphs": [
-                "Now that your bonsai is producing items, it’s time to understand how growth mechanics and loot work —including drop rates, special soils, and how to fully automate your setup."
-              ],
               "links": [
                 {
                   "label": "Continue to Growth & Drops →",
-                  "href": "/docs/bountiful_bonsais/growth"
+                  "href": "/wiki/bonsais/how-to-play/growing"
                 }
               ]
             }
@@ -2096,26 +2053,22 @@
               "id": "growth-time",
               "title": "Growth Time",
               "paragraphs": [
-                "By default, each bonsai takes 60 seconds to complete a full growth cycle.However, this time can be reduced with better soils or certain actions.",
-                "Some soils can multiply the output or cut the growth time in half, depending on their tier."
+                "Grass blocks and red sand shorten the cycle by 10 seconds for plants that accept soil bonuses. Dirt and regular sand use the 60-second base cycle.",
+                "After planting on ordinary soil, use a hoe on the pot to shorten a compatible plant’s cycle by another 10 seconds. Special colored soils use their own timing."
               ],
               "table": {
                 "headers": [
-                  "Modifier",
-                  "Effect on Growth"
+                  "Soil",
+                  "Base cycle"
                 ],
                 "rows": [
                   [
-                    "Sand / Red Sand",
-                    "-10 seconds"
+                    "Dirt or sand",
+                    "60 s"
                   ],
                   [
-                    "Hoed Soil",
-                    "-10 seconds"
-                  ],
-                  [
-                    "Special Soils (UtilityCraft)",
-                    "Varies per type"
+                    "Grass block or red sand",
+                    "50 s"
                   ]
                 ]
               }
@@ -2124,35 +2077,29 @@
               "id": "special-soils",
               "title": "Special Soils",
               "paragraphs": [
-                "When combined with UtilityCraft or Bountiful Crops, you gain access to special soils that greatly boost bonsai performance.These soils cannot be hoed and each offers unique benefits.",
-                "💡 Tip: Higher-tier soils not only shorten growth time,but also multiply the amount of drops produced by your bonsais."
+                "These base cycle times apply to plants that accept the soil’s time bonus. A plant can also have its own growth delay."
               ],
               "table": {
                 "headers": [
                   "Soil",
-                  "Bonus",
-                  "Loot Multiplier"
+                  "Base cycle"
                 ],
                 "rows": [
                   [
-                    "🟡 Yellow Soil",
-                    "Faster growth",
-                    "×1.5"
+                    "Yellow Soil",
+                    "45 s"
                   ],
                   [
-                    "🔴 Red Soil",
-                    "Even faster growth",
-                    "×2"
+                    "Red Soil",
+                    "30 s"
                   ],
                   [
-                    "🔵 Blue Soil",
-                    "Double output",
-                    "×2"
+                    "Blue Soil",
+                    "30 s"
                   ],
                   [
-                    "⚫ Black Soil",
-                    "Maximum output",
-                    "×4"
+                    "Black Soil",
+                    "10 s"
                   ]
                 ]
               }
@@ -2161,62 +2108,7 @@
               "id": "drop-mechanics",
               "title": "Drop Mechanics",
               "paragraphs": [
-                "Each bonsai generates resources once its growth cycle completes.The type and amount of loot depend on the bonsai type, soil, and RNG.",
-                "All drops are automatically inserted into the container below the bonsai (Barrel, Chest, or compatible block).You can chain multiple containers or connect them with UtilityCraft hoppers or uppers for transport."
-              ],
-              "table": {
-                "headers": [
-                  "Bonsai Type",
-                  "Main Drop",
-                  "Side Drops",
-                  "Special Notes"
-                ],
-                "rows": [
-                  [
-                    "Trees",
-                    "Logs",
-                    "Leaves, Sticks, Saplings",
-                    "Most common bonsai type"
-                  ],
-                  [
-                    "Crops",
-                    "Crops / Seeds",
-                    "—",
-                    "Simple and fast-growing"
-                  ],
-                  [
-                    "Mushrooms",
-                    "Mushrooms",
-                    "—",
-                    "Grows faster in dark"
-                  ],
-                  [
-                    "Bamboo / Cactus",
-                    "Plant Items",
-                    "—",
-                    "Best for bulk farming"
-                  ],
-                  [
-                    "Chorus / Nether Plants",
-                    "Rare materials",
-                    "—",
-                    "Longer growth time"
-                  ]
-                ]
-              }
-            },
-            {
-              "id": "multipliers-efficiency",
-              "title": "Multipliers & Efficiency",
-              "paragraphs": [
-                "Every bonsai calculates its total output like this:",
-                "Base Drops × Soil Multiplier",
-                "For example:"
-              ],
-              "bullets": [
-                "A Dirt Bonsai might yield 6–10 logs.",
-                "The same bonsai on Blue Soil could yield up to 20.",
-                "On Black Soil, it can reach 40 or more per cycle."
+                "At harvest, each entry in the plant’s drop table rolls independently. An oak bonsai rolls 6–10 logs per cycle and can also produce leaves, sticks and saplings. Keep room for those extra items."
               ]
             }
           ]

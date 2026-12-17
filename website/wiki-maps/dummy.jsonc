@@ -1,4 +1,5 @@
 {
   // This pack uses entity actors only to implement its block or HUD behavior.
+  "includeIdentifiers": ["dorios:dummy_block", "dorios:dummy_settings"],
   "exclude": {"entityIdentifierPatterns": ["*"]}
 }
