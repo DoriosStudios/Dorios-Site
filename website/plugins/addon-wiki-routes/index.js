@@ -142,7 +142,7 @@ module.exports = function doriosGeneratedRoutesPlugin(context) {
             'absolute-generators',
             'cryogenic-branches',
             'overclock-network',
-            'progression-status',
+            'material-replication',
           ],
         },
         ...genericProjectIds

@@ -70,6 +70,7 @@ test('the actual project catalogs generate direct sector pages without per-entry
   await plugin({siteConfig: {baseUrl: '/pt-BR/'}}).contentLoaded({actions: recorded.actions});
   const leaves = leafRoutes(recorded.routes);
   const byPath = new Map(leaves.map((route) => [route.path.replace(/\/$/, ''), route]));
+  assert.ok(byPath.has('/pt-BR/wiki/ascendant-technology/mechanics/material-replication'));
   assert.equal(byPath.size, leaves.length, 'public routes must be unique');
   for (const [path, params] of [
     ['/wiki/atelier', {}],
