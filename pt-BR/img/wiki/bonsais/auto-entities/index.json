@@ -1,0 +1,1982 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "entities": {
+    "utilitycraft:acacia_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:acacia_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/fullBody-fe81daed5e46b6e712deb835.png",
+        "hash": "fe81daed5e46b6e712deb8354813ce56eaf0fe66724bac3ab25460a0a16f0072",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 85,
+            "planes": 0,
+            "faces": 255
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_acacia_tree"
+        ],
+        "textures": [
+          "textures/entity/acacia_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:acacia_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_acacia_tree-68f2b666a13c/portrait-3b492ef615a00867a98de54b.png",
+        "hash": "3b492ef615a00867a98de54bee96faaad44f85d7b37f218dbf845999f9b40a4d",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 85,
+            "planes": 0,
+            "faces": 255
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_acacia_tree"
+        ],
+        "textures": [
+          "textures/entity/acacia_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:apple_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:apple_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/fullBody-516457f56e3aaeb841abc3ee.png",
+        "hash": "516457f56e3aaeb841abc3eeecdf7412dccc870d04d623b25e984da9e95d91d2",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_apple_tree"
+        ],
+        "textures": [
+          "textures/entity/apple_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:apple_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_apple_tree-dbdfd3488561/portrait-df655c1493a08ac9d73f812a.png",
+        "hash": "df655c1493a08ac9d73f812aebeeab5d5f7c28e3999a12c6a3eb669e660aa3e3",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_apple_tree"
+        ],
+        "textures": [
+          "textures/entity/apple_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:bamboo": {
+      "fullBody": {
+        "identifier": "utilitycraft:bamboo",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/fullBody-885d3ea588c27d3916df6532.png",
+        "hash": "885d3ea588c27d3916df6532eb883e17cf63df272e3721523122962302139e70",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_bamboo"
+        ],
+        "textures": [
+          "textures/entity/bamboo_stem"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:bamboo",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_bamboo-dcbf3794b72b/portrait-a33c1a6a7415574475891f7c.png",
+        "hash": "a33c1a6a7415574475891f7c30f29f7f53685003bfcf3d30566b3332c69e66b1",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_bamboo"
+        ],
+        "textures": [
+          "textures/entity/bamboo_stem"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:beetroot": {
+      "fullBody": {
+        "identifier": "utilitycraft:beetroot",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/fullBody-65755798cdd478910b1e4f2f.png",
+        "hash": "65755798cdd478910b1e4f2f3566a1cd2105172d1ee331d3600d319a63f74d58",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/beetroots_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:beetroot",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_beetroot-e7c9df477159/portrait-abb209cd5619ec3daf8fbec3.png",
+        "hash": "abb209cd5619ec3daf8fbec306e2b51817d2b2a4d81ed423bf9609b8bb3303a3",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/beetroots_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:birch_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:birch_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/fullBody-24b85c93696677cc15b56f16.png",
+        "hash": "24b85c93696677cc15b56f16d7cb4cf0455cd31aced1db36256172aaf61766f3",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_birch_tree"
+        ],
+        "textures": [
+          "textures/entity/birch_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:birch_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_birch_tree-05572bed7736/portrait-b3b1d196028b872267e60ecf.png",
+        "hash": "b3b1d196028b872267e60ecf68758e854e867dd49b29faa92260531af27deb8b",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_birch_tree"
+        ],
+        "textures": [
+          "textures/entity/birch_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:cactus": {
+      "fullBody": {
+        "identifier": "utilitycraft:cactus",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/fullBody-ca2a70bc704013bc107b7970.png",
+        "hash": "ca2a70bc704013bc107b79709f937f86d72f8bd27ce434f03223d85bd928c715",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 3,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_cactus"
+        ],
+        "textures": [
+          "textures/entity/cactus"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:cactus",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_cactus-fb7ce9e599d0/portrait-76dd031d201dc4aded2c2569.png",
+        "hash": "76dd031d201dc4aded2c25695dfc762afe71b181682a2b578a16a5eaf595cb82",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 3,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_cactus"
+        ],
+        "textures": [
+          "textures/entity/cactus"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:carrot": {
+      "fullBody": {
+        "identifier": "utilitycraft:carrot",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/fullBody-138444a0acb0ee5d8f2449d4.png",
+        "hash": "138444a0acb0ee5d8f2449d4a391d47358636091e2a05c92dc4871bc33dcdb39",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/carrots_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:carrot",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_carrot-d461b2fbdd32/portrait-ccab6bbca67961183f10eff3.png",
+        "hash": "ccab6bbca67961183f10eff371f6cae09eef9cfc2eba51d054280ae7c4a5c6a9",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/carrots_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:cherry_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:cherry_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/fullBody-42d6ab80792d1ecf517407b7.png",
+        "hash": "42d6ab80792d1ecf517407b78e452a86a7a2556acb929aa0223a750ef6d898d9",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 120,
+            "planes": 0,
+            "faces": 360
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_cherry_tree"
+        ],
+        "textures": [
+          "textures/entity/cherry_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:cherry_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_cherry_tree-873f5a48130d/portrait-5ca1393e6e915344305ef335.png",
+        "hash": "5ca1393e6e915344305ef3354b852fc24834f7a8d20abdc884d2b28cfc83a08a",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 120,
+            "planes": 0,
+            "faces": 360
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_cherry_tree"
+        ],
+        "textures": [
+          "textures/entity/cherry_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:chorus_fruit": {
+      "fullBody": {
+        "identifier": "utilitycraft:chorus_fruit",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/fullBody-149041464ca79b11f5290c9b.png",
+        "hash": "149041464ca79b11f5290c9b7c6e006bd5c0213d9a76ff676be923c0be1045d2",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/chorus_flower"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:chorus_fruit",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_chorus_fruit-f0c13c5df5fa/portrait-64c38d4aa21c9d7ee795c369.png",
+        "hash": "64c38d4aa21c9d7ee795c3691e31f311f6385ce6cf4ed1a7420e9a7eeb5de100",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/chorus_flower"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:crimson_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:crimson_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/fullBody-9c233fa153077a8d53924d42.png",
+        "hash": "9c233fa153077a8d53924d42357461c7287c64a2ff3a656b6d954f834aa6a25e",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 71,
+            "planes": 0,
+            "faces": 213
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_nether_tree"
+        ],
+        "textures": [
+          "textures/entity/crimson_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:crimson_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_crimson_tree-7fae989dfa5f/portrait-9e919d4435480bd272887e11.png",
+        "hash": "9e919d4435480bd272887e11c4d140b590da5f8ae95e5cc9d681faba86ecc852",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 71,
+            "planes": 0,
+            "faces": 213
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_nether_tree"
+        ],
+        "textures": [
+          "textures/entity/crimson_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:darkoak_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:darkoak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/fullBody-2f356f5da67479f58449e0c1.png",
+        "hash": "2f356f5da67479f58449e0c1a729024a53f89a50b3404aaac0de5579cbe2a994",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 137,
+            "planes": 0,
+            "faces": 411
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_darkoak_tree"
+        ],
+        "textures": [
+          "textures/entity/dark_oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:darkoak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_darkoak_tree-818f271ca3eb/portrait-45ac58c46c8b2e2b731138cf.png",
+        "hash": "45ac58c46c8b2e2b731138cf20c5f558191682b6bd4ca68340f83c8c9391bd6c",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 137,
+            "planes": 0,
+            "faces": 411
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_darkoak_tree"
+        ],
+        "textures": [
+          "textures/entity/dark_oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:jungle_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:jungle_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/fullBody-cfef9cf5e202d76e78bf0b1a.png",
+        "hash": "cfef9cf5e202d76e78bf0b1a520ed4e242686adcf10651effce2a0a142a1508d",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 59,
+            "planes": 0,
+            "faces": 171
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_jungle_tree"
+        ],
+        "textures": [
+          "textures/entity/jungle_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:jungle_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_jungle_tree-b6823623f055/portrait-9918afadc9ed2a31ee3ee2f9.png",
+        "hash": "9918afadc9ed2a31ee3ee2f943a515d7f9a6cd6726e07ec65d89003463cacd36",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 59,
+            "planes": 0,
+            "faces": 171
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_jungle_tree"
+        ],
+        "textures": [
+          "textures/entity/jungle_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:kelp": {
+      "fullBody": {
+        "identifier": "utilitycraft:kelp",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/fullBody-b313d9a6495076c0dc6e3b0a.png",
+        "hash": "b313d9a6495076c0dc6e3b0a3f4c2593b49dbc2d631a847762783efb88a5a800",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 3,
+            "planes": 2,
+            "faces": 4
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_kelp"
+        ],
+        "textures": [
+          "textures/entity/kelp"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:kelp",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_kelp-885915d5ddcd/portrait-fe9b69372b707d943bcd378b.png",
+        "hash": "fe9b69372b707d943bcd378b873bf6a3430101ae34ba7cb9df96890be89ec88e",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 3,
+            "planes": 2,
+            "faces": 4
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_kelp"
+        ],
+        "textures": [
+          "textures/entity/kelp"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:mangrove_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:mangrove_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/fullBody-1d968308b1b0d225dc5d02bf.png",
+        "hash": "1d968308b1b0d225dc5d02bfb7eab8cc9a436bb96c7836507e83abf30995ad21",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 67,
+            "planes": 0,
+            "faces": 201
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_mangrove_tree"
+        ],
+        "textures": [
+          "textures/entity/mangrove_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:mangrove_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_mangrove_tree-82d25908870b/portrait-326fc5c5ddafc1c69af985a7.png",
+        "hash": "326fc5c5ddafc1c69af985a7f45e509b60e94539cdfead934cd9baf43ebaae00",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 67,
+            "planes": 0,
+            "faces": 201
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_mangrove_tree"
+        ],
+        "textures": [
+          "textures/entity/mangrove_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:melon": {
+      "fullBody": {
+        "identifier": "utilitycraft:melon",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/fullBody-8ca3b64486aba27434a9575e.png",
+        "hash": "8ca3b64486aba27434a9575e8b53cd8d39a2e69507eccd55a967ad2af36a338d",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/melon_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:melon",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_melon-32377dbdc8ef/portrait-1b823bb167f48d7f4f609892.png",
+        "hash": "1b823bb167f48d7f4f609892ea76cfd1a4ae72f88000619194eb4645ecf2d8cf",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/melon_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:mushroom": {
+      "fullBody": {
+        "identifier": "utilitycraft:mushroom",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/fullBody-1a9cb6b8552fc3e1de59d06a.png",
+        "hash": "1a9cb6b8552fc3e1de59d06abbc33b115e3d757b949329dd7712088757a22ea6",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_mushroom"
+        ],
+        "textures": [
+          "textures/entity/mushroom_red"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:mushroom",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_mushroom-33931e82ae63/portrait-11a0f1f10b7494dfb34bf319.png",
+        "hash": "11a0f1f10b7494dfb34bf3196f0aaef3d0f66a63edf11d9604edd3f661b6b865",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_mushroom"
+        ],
+        "textures": [
+          "textures/entity/mushroom_red"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:nether_wart": {
+      "fullBody": {
+        "identifier": "utilitycraft:nether_wart",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/fullBody-c4874884e8925c9d7a32a377.png",
+        "hash": "c4874884e8925c9d7a32a3777d6d96936a347a5e91cef568ec19bfcf5fb0d314",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/nether_wart_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:nether_wart",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_nether_wart-f0e72156910b/portrait-8cd3e6d53a2458b62fa35228.png",
+        "hash": "8cd3e6d53a2458b62fa35228769f36564fbaf808870f3a3c6adf38a9bacfdb40",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/nether_wart_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:oak_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:oak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/fullBody-33c855712757287dc9aa6c83.png",
+        "hash": "33c855712757287dc9aa6c8386043815cc0f165c82b0599a8b9ae03442a64c2f",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_oak_tree"
+        ],
+        "textures": [
+          "textures/entity/oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:oak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_oak_tree-2f4ebf2d9925/portrait-44c08bc63ee772f9ab43ca55.png",
+        "hash": "44c08bc63ee772f9ab43ca557ee20930d516a1d2f4f50f202317568964bd619c",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 58,
+            "planes": 0,
+            "faces": 169
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_oak_tree"
+        ],
+        "textures": [
+          "textures/entity/oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:pale_oak_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:pale_oak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/fullBody-8408793a889fbd1004f47140.png",
+        "hash": "8408793a889fbd1004f47140cc336f47a45d19c1c8ef1db6edff8b7ba261c7b3",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 137,
+            "planes": 0,
+            "faces": 411
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_darkoak_tree"
+        ],
+        "textures": [
+          "textures/entity/pale_oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:pale_oak_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_pale_oak_tree-715955812bd1/portrait-a4d5bac464a269513c97dcae.png",
+        "hash": "a4d5bac464a269513c97dcae78dd48a075669956cf14861b397235434dc5f6ee",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 137,
+            "planes": 0,
+            "faces": 411
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_darkoak_tree"
+        ],
+        "textures": [
+          "textures/entity/pale_oak_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:potato": {
+      "fullBody": {
+        "identifier": "utilitycraft:potato",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/fullBody-04e7c1fa0c43e9560c1f3586.png",
+        "hash": "04e7c1fa0c43e9560c1f3586acf70742f49578996888e5e5e7679ac5c3f0c857",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/potatoes_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:potato",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_potato-f601fa395c7b/portrait-22288b1b670e1fdcb6e93880.png",
+        "hash": "22288b1b670e1fdcb6e93880a1a48e73340faff585f9c76ec4610e0a7bf60ce2",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/potatoes_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:pumpkin": {
+      "fullBody": {
+        "identifier": "utilitycraft:pumpkin",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/fullBody-b3d9d6c0e04e49949725b864.png",
+        "hash": "b3d9d6c0e04e49949725b864e8cf1f51dc5e19cf7e333d28eda13365d26d630b",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/pumpkin_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:pumpkin",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_pumpkin-b408b8706285/portrait-b98c5ee450b44902aed39649.png",
+        "hash": "b98c5ee450b44902aed396496910d486fc11c20a98a39b5582288dacad9e3cb3",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_block_bonsai"
+        ],
+        "textures": [
+          "textures/entity/pumpkin_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:spruce_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:spruce_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/fullBody-d61d79433f896174bbcd380b.png",
+        "hash": "d61d79433f896174bbcd380b4eb2468528c1aed6c945eb86c94fa88cba3abaa8",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 35,
+            "planes": 0,
+            "faces": 99
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_spruce_tree"
+        ],
+        "textures": [
+          "textures/entity/spruce_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:spruce_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_spruce_tree-40ffe0aae724/portrait-4c03de9c28e20197b5062948.png",
+        "hash": "4c03de9c28e20197b5062948a44cc4bb90ae3504988749c804eb1fb2241abfbf",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 2,
+            "cubes": 35,
+            "planes": 0,
+            "faces": 99
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_spruce_tree"
+        ],
+        "textures": [
+          "textures/entity/spruce_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:sugarcane": {
+      "fullBody": {
+        "identifier": "utilitycraft:sugarcane",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/fullBody-157097d0207e839e55fa8ac3.png",
+        "hash": "157097d0207e839e55fa8ac3efcd40c653b65fbeadd96c1c138041f04909ad28",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/reeds"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:sugarcane",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_sugarcane-da33aa080b76/portrait-38e14280137d251f06ee0777.png",
+        "hash": "38e14280137d251f06ee077761fbd3a107cb9f09d1cd3264dfb14e0b1d18a7cf",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/reeds"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:sweet_berries": {
+      "fullBody": {
+        "identifier": "utilitycraft:sweet_berries",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/fullBody-3affbb3f665cdb45a4852093.png",
+        "hash": "3affbb3f665cdb45a4852093814947c26fcb76b05632a29581294331d01c4b3f",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/sweet_berry_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:sweet_berries",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_sweet_berries-dd9be603bb82/portrait-3e02125f2dbaf7a7d8dbb079.png",
+        "hash": "3e02125f2dbaf7a7d8dbb079cdb0655ce165d2a4390ac019e5a7db1ba7328b18",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/sweet_berry_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:warped_tree": {
+      "fullBody": {
+        "identifier": "utilitycraft:warped_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/fullBody-57062699fdc4c1a38f28d6c9.png",
+        "hash": "57062699fdc4c1a38f28d6c973ca16cdd4e9026882ab25c37af26faf0f0a4e62",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 71,
+            "planes": 0,
+            "faces": 213
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_nether_tree"
+        ],
+        "textures": [
+          "textures/entity/warped_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:warped_tree",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_warped_tree-b99f6cb502a3/portrait-5299b6bd5c9e16679e3994c5.png",
+        "hash": "5299b6bd5c9e16679e3994c54234cef5edff4bca1a335a99c6f3fb84884db6b5",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 71,
+            "planes": 0,
+            "faces": 213
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_nether_tree"
+        ],
+        "textures": [
+          "textures/entity/warped_tree"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    },
+    "utilitycraft:wheat": {
+      "fullBody": {
+        "identifier": "utilitycraft:wheat",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/fullBody-8ebb81cc3df3f7bcb8827a4f.png",
+        "hash": "8ebb81cc3df3f7bcb8827a4f03b085d9ce5e8e6b679318ff9f0fac248e154dfb",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/wheat_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:wheat",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_wheat-d12f911ba55c/portrait-dfb1dd5c1186ccf3aec73f5a.png",
+        "hash": "dfb1dd5c1186ccf3aec73f5a7ce5e0eed42df83334aafcb0be32f6de065c0221",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 2,
+            "planes": 2,
+            "faces": 1
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_sugarcane"
+        ],
+        "textures": [
+          "textures/entity/wheat_bonsai"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    }
+  }
+}

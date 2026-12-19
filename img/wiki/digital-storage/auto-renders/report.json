@@ -1,0 +1,72 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 10,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:fluxite_block",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/fluxite_block.png"
+    },
+    {
+      "block": "utilitycraft:blueprint_terminal",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/blueprint_terminal.png"
+    },
+    {
+      "block": "utilitycraft:crafting_terminal",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/crafting_terminal.png"
+    },
+    {
+      "block": "utilitycraft:export_buffer",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/export_buffer.png"
+    },
+    {
+      "block": "utilitycraft:import_buffer",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/import_buffer.png"
+    },
+    {
+      "block": "utilitycraft:network_cable",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/network_cable.png"
+    },
+    {
+      "block": "utilitycraft:storage_cell_drive",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_cell_drive.png"
+    },
+    {
+      "block": "utilitycraft:storage_center",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_center.png"
+    },
+    {
+      "block": "utilitycraft:storage_terminal",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_terminal.png"
+    },
+    {
+      "block": "utilitycraft:storage_transfer_station",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/storage_transfer_station.png"
+    }
+  ],
+  "resourceIssues": []
+}

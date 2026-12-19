@@ -1,22 +1,77 @@
 {
   "rendererVersion": 4,
   "counts": {
-    "generated": 1,
+    "generated": 0,
     "reused": 0,
-    "ignored": 0,
+    "ignored": 11,
     "error": 0
   },
   "results": [
     {
-      "block": "better_smelters:oak_wood_furnace@10ddb4392361",
-      "status": "generated",
-      "path": "auto-renders/better_smelters_oak_wood_furnace_10ddb4392361-93c7ee2081e1-fe4b442ffc518145405a257f.png",
-      "stats": {
-        "bones": 1,
-        "cubes": 1,
-        "planes": 0,
-        "faces": 6
-      }
+      "block": "better_smelters:amethyst_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/amethyst_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:blazing_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/blazing_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:copper_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/copper_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:diamond_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/diamond_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:emerald_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/emerald_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:gold_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/gold_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:iron_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/iron_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:nether_star_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/nether_star_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:netherite_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/netherite_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:netherrack_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/netherrack_furnace_off.png"
+    },
+    {
+      "block": "better_smelters:oak_wood_furnace",
+      "status": "ignored",
+      "reason": "valid manual render",
+      "path": "renders/oak_wood_furnace_off.png"
     }
   ],
   "resourceIssues": []

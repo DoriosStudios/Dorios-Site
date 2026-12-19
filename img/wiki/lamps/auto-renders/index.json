@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 1,
+  "rendererVersion": 4,
+  "blocks": {
+    "redstone_lamps_plus:black_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:black_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_black_redstone_lamp-762728ecb870-9b5cb328dae65dc2ede8071e.png",
+      "hash": "9b5cb328dae65dc2ede8071ecb4987521db896260f20b8724311863777436784",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:blue_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:blue_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_blue_redstone_lamp-62292c8d607c-b37a758b37581dc433eff54f.png",
+      "hash": "b37a758b37581dc433eff54f6d72d8d4564e5927f16ae21323ea462c168bbdd5",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:brown_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:brown_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_brown_redstone_lamp-1524ebd52ab5-8c989bdb0b9889c957fa482d.png",
+      "hash": "8c989bdb0b9889c957fa482d6e74450f9e8a84783f3984e15efbcceb0c147a96",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "ubd:copper_fan": {
+      "identifier": "ubd:copper_fan",
+      "kind": "generated",
+      "path": "auto-renders/ubd_copper_fan-4426158776c9-274f6d1ab00653dadf0504e4.png",
+      "hash": "274f6d1ab00653dadf0504e4f79a17dd841639e36e9f837d35d9ab64a5dfb332",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0,
+        "minecraft:facing_direction": "north"
+      },
+      "geometry": "geometry.fan",
+      "stats": {
+        "bones": 1,
+        "cubes": 5,
+        "planes": 0,
+        "faces": 30
+      }
+    },
+    "redstone_lamps_plus:cyan_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:cyan_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_cyan_redstone_lamp-f193dc1fa844-bacc21538402c73d9c639ff1.png",
+      "hash": "bacc21538402c73d9c639ff1b68209863c6130bb4576bb29ae5aba536f4b21d5",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:end_lamp": {
+      "identifier": "redstone_lamps_plus:end_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_end_lamp-01c10f0590c7-8519698a0cdec7bf56e3e46c.png",
+      "hash": "8519698a0cdec7bf56e3e46c3225a10889432db7e2a8792ea4fe390d64194244",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:gray_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:gray_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_gray_redstone_lamp-13045f081302-3d5f8531a7b7df31f9005b1c.png",
+      "hash": "3d5f8531a7b7df31f9005b1cba700ab344012da6bb87d72a6f6aac40eb199c0f",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:green_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:green_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_green_redstone_lamp-e65ed282dcc5-7bfa1680e1ef0417fb8766da.png",
+      "hash": "7bfa1680e1ef0417fb8766daab74a592a227803e7303f741d23c37d7775e8a09",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:light_blue_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:light_blue_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_light_blue_redstone_lamp-f5252b098a38-1e386f450e43d804866e9df8.png",
+      "hash": "1e386f450e43d804866e9df896dbb505366c7a65436a495237638aef07af23b0",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:light_gray_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:light_gray_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_light_gray_redstone_lamp-6743726cf6ab-4f81f5c5607c819aa2a52b0a.png",
+      "hash": "4f81f5c5607c819aa2a52b0a914b377bfb6a41d680defb33992b69b8db36daaa",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:lime_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:lime_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_lime_redstone_lamp-8ab7905fbc9f-b40b8e575b749b61c42163db.png",
+      "hash": "b40b8e575b749b61c42163dbf1e237bcaae5433a89f9b3c53f1254720a16e57a",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:magenta_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:magenta_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_magenta_redstone_lamp-e1fc423dd545-0bc06b1c06faa099a7ea3092.png",
+      "hash": "0bc06b1c06faa099a7ea309274401baf86c15a18b9227eb50c11c7318daaf4d8",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:margentlamp": {
+      "identifier": "redstone_lamps_plus:margentlamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_margentlamp-cd1fa04d1b40-a0038b53ced9d0040a29b0e3.png",
+      "hash": "a0038b53ced9d0040a29b0e3b0d09f9bd148e0e24ab819975f5d7bc2359a3d49",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:nether_lamp": {
+      "identifier": "redstone_lamps_plus:nether_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_nether_lamp-6ac5fdbe9144-05fa6d2615e5828c9ef50e5f.png",
+      "hash": "05fa6d2615e5828c9ef50e5f42465dfa3859c33201180f093b0e8adfd688ac46",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:orange_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:orange_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_orange_redstone_lamp-739af583a790-44d556d32249087072667e84.png",
+      "hash": "44d556d32249087072667e845a5e56a461ef256b358a039d6095a30c32a2b8d9",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:pink_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:pink_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_pink_redstone_lamp-e7ce0f95349f-7e1335e887aab4bfc8659038.png",
+      "hash": "7e1335e887aab4bfc86590382a18c4e7ed99b00e2a3c0fb6b46a5fbc45129706",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:purple_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:purple_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_purple_redstone_lamp-0b1c6e52aab3-23d5cedbce8a8c7900f276a6.png",
+      "hash": "23d5cedbce8a8c7900f276a6a9500014f5a604494d21bb950e75d9b18120902d",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:red_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:red_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_red_redstone_lamp-4d60fd95909d-2fe56b3306e01ca178d7b32c.png",
+      "hash": "2fe56b3306e01ca178d7b32ccef172fcf6f1d3a09ca873090bda90c94d75fa5c",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:soul_lamp": {
+      "identifier": "redstone_lamps_plus:soul_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_soul_lamp-83197fc922fb-35035ac519f37c4baf3b867c.png",
+      "hash": "35035ac519f37c4baf3b867c7b4d6c23a007dac5e17829624d1158bbba1c9ccc",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:white_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:white_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_white_redstone_lamp-442251198669-729e2ad0b3ccf618b167ba0d.png",
+      "hash": "729e2ad0b3ccf618b167ba0d1be2780770c11e3a57009da19ef6d0cecf0aa84a",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    "redstone_lamps_plus:yellow_redstone_lamp": {
+      "identifier": "redstone_lamps_plus:yellow_redstone_lamp",
+      "kind": "generated",
+      "path": "auto-renders/redstone_lamps_plus_yellow_redstone_lamp-bf7d1eab5360-72852864d4fc2f04f0e490de.png",
+      "hash": "72852864d4fc2f04f0e490de3149727fb8124228342793f07ace6052af534a3e",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "ubd:powered": 0
+      },
+      "geometry": "geometry.purple_redstone_lamp",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    }
+  }
+}

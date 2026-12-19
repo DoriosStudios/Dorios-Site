@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 2,
+    "reused": 0,
+    "ignored": 0,
+    "error": 4
+  },
+  "coverage": {
+    "entitiesFound": 2,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 0,
+    "renderFailure": 0,
+    "headNotResolved": 1,
+    "missingClient": 3
+  },
+  "results": [
+    {
+      "entity": "better_smelters:block_container_outline",
+      "format": "fullBody",
+      "status": "generated",
+      "path": "auto-entities/better_smelters_block_container_outline-69c0922197a1/fullBody-28a29415a4a2bd76a4b6d627.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "better_smelters:block_container_outline",
+      "format": "portrait",
+      "status": "generated",
+      "path": "auto-entities/better_smelters_block_container_outline-69c0922197a1/portrait-f60129662ff4476fcd1f8b3c.png",
+      "warnings": [
+        "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+      ]
+    },
+    {
+      "entity": "better_smelters:block_container_outline",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.better_smelters_block_container_outline; configure headBones"
+    },
+    {
+      "entity": "better_smelters:furnace",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier better_smelters:furnace"
+    },
+    {
+      "entity": "better_smelters:furnace",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier better_smelters:furnace"
+    },
+    {
+      "entity": "better_smelters:furnace",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier better_smelters:furnace"
+    }
+  ],
+  "resourceIssues": []
+}

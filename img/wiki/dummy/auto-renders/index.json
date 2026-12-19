@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "rendererVersion": 4,
+  "blocks": {
+    "dorios:dummy_block": {
+      "identifier": "dorios:dummy_block",
+      "kind": "generated",
+      "path": "auto-renders/dorios_dummy_block-e7efb515512b-e0ed5c50aa9a61f117ae8240.png",
+      "hash": "e0ed5c50aa9a61f117ae82402fade92a34b9f2e3af2d14a21710386d855cbce7",
+      "configuration": "22df03604cc37201d76d2360255f282b10bc2719efcda054240563ca7c777a05",
+      "states": {
+        "minecraft:cardinal_direction": "north"
+      },
+      "geometry": "geometry.dummy_block_item",
+      "stats": {
+        "bones": 9,
+        "cubes": 11,
+        "planes": 4,
+        "faces": 45
+      }
+    }
+  }
+}

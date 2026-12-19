@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[5351],{66523:(e,s,t)=>{t.r(s),t.d(s,{default:()=>i});t(96540);var c=t(87871),r=t(74848);function i(){return(0,r.jsx)(c.A,{projectId:"heavy-machinery",section:"recipes"})}}}]);

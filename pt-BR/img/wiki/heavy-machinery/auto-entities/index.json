@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "entities": {
+    "utilitycraft:fluid_tank_nether_star_essence": {
+      "fullBody": {
+        "identifier": "utilitycraft:fluid_tank_nether_star_essence",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/fullBody-490f8b0825ac5277d7a696d7.png",
+        "hash": "490f8b0825ac5277d7a696d766f99def8a2571554a8d8ee8efab576d7b82de6d",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_fluid_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/nether_star_essence_fluid"
+        ],
+        "warnings": []
+      },
+      "portrait": {
+        "identifier": "utilitycraft:fluid_tank_nether_star_essence",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_fluid_tank_nether_star_essence-03a98d05e9f6/portrait-a7efa10180c3d16bb92dc415.png",
+        "hash": "a7efa10180c3d16bb92dc41554da4efcc14c4b1153fc8e6ecfd57bb1e7dac85f",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_fluid_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/nether_star_essence_fluid"
+        ],
+        "warnings": []
+      }
+    },
+    "utilitycraft:gas_turbine_rotor": {
+      "fullBody": {
+        "identifier": "utilitycraft:gas_turbine_rotor",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/fullBody-b0dc96556cf859d6cfee9115.png",
+        "hash": "b0dc96556cf859d6cfee9115cc9a07de10eb154adf784eedaed225ce28a19c48",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 7,
+            "cubes": 19,
+            "planes": 0,
+            "faces": 57
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft.gas_turbine_rotor"
+        ],
+        "textures": [
+          "textures/entity/gas_turbine_rotor"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "utilitycraft:gas_turbine_rotor",
+        "kind": "generated",
+        "path": "auto-entities/utilitycraft_gas_turbine_rotor-716b5a43c818/portrait-35eec6a399aa4b94d850c132.png",
+        "hash": "35eec6a399aa4b94d850c13249d5b24cf4815de7287a0b673a8d3d8edfdb8fa7",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 7,
+            "cubes": 19,
+            "planes": 0,
+            "faces": 57
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft.gas_turbine_rotor"
+        ],
+        "textures": [
+          "textures/entity/gas_turbine_rotor"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    }
+  }
+}

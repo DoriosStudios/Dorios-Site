@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[6595],{58128:(e,s,t)=>{t.r(s),t.d(s,{default:()=>a});t(96540);var r=t(87871),n=t(74848);function a(){return(0,n.jsx)(r.A,{projectId:"heavy-machinery",section:"generators"})}}}]);

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[7627],{50502:(e,t,s)=>{s.r(t),s.d(t,{default:()=>r});s(96540);var u=s(87871),a=s(74848);function r({routeData:e,...t}){return(0,a.jsx)(u.A,{...t,...e})}}}]);

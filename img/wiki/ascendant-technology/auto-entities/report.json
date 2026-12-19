@@ -3,21 +3,63 @@
   "entityRendererVersion": 2,
   "counts": {
     "generated": 0,
-    "reused": 8,
+    "reused": 12,
     "ignored": 0,
-    "error": 16
+    "error": 18
   },
   "coverage": {
-    "entitiesFound": 8,
+    "entitiesFound": 10,
     "missingGeometry": 0,
     "missingTexture": 0,
     "unresolvedController": 0,
     "unsupportedVariant": 0,
     "renderFailure": 2,
-    "headNotResolved": 5,
+    "headNotResolved": 7,
     "missingClient": 9
   },
   "results": [
+    {
+      "entity": "ascendant:absolute_fluid_tank",
+      "format": "fullBody",
+      "status": "reused",
+      "path": "auto-entities/ascendant_absolute_fluid_tank-ad4428ae17dc/fullBody-eb68fd232fa828e9c8403f36.png",
+      "warnings": []
+    },
+    {
+      "entity": "ascendant:absolute_fluid_tank",
+      "format": "portrait",
+      "status": "reused",
+      "path": "auto-entities/ascendant_absolute_fluid_tank-ad4428ae17dc/portrait-78f86fc2697c4803e4f985d1.png",
+      "warnings": []
+    },
+    {
+      "entity": "ascendant:absolute_fluid_tank",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_fluid_tank_entity; configure headBones"
+    },
+    {
+      "entity": "ascendant:absolute_gas_tank",
+      "format": "fullBody",
+      "status": "reused",
+      "path": "auto-entities/ascendant_absolute_gas_tank-bc4375b7c687/fullBody-4659e11fe7962c1a26d91411.png",
+      "warnings": []
+    },
+    {
+      "entity": "ascendant:absolute_gas_tank",
+      "format": "portrait",
+      "status": "reused",
+      "path": "auto-entities/ascendant_absolute_gas_tank-bc4375b7c687/portrait-d8dbc63f956cc4e582013798.png",
+      "warnings": []
+    },
+    {
+      "entity": "ascendant:absolute_gas_tank",
+      "format": "face",
+      "status": "error",
+      "code": "headNotResolved",
+      "message": "Cannot identify a unique head in geometry.utilitycraft_gas_tank_entity; configure headBones"
+    },
     {
       "entity": "utilitycraft:alchemical_potion_cloud",
       "format": "fullBody",

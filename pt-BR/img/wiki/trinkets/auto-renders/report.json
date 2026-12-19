@@ -1,0 +1,78 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 6,
+    "reused": 0,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "dorios:lava_flow_0",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_flow_0-1f15fab968d2-66fff8770474b5f8bf9dcbf5.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "dorios:lava_flow_1",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_flow_1-4d401a2aa52f-f697d9ea8438cbef6bf69198.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "dorios:lava_flow_2",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_flow_2-6400245d9772-9a5ac34281afadf9b6cf5bd3.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "dorios:lava_solid_0",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_solid_0-fe89cc5a8ef5-f89f2e6fde79d7dfc12af02c.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "dorios:lava_solid_1",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_solid_1-510ce9841636-d737e29952e353989db49bb7.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    },
+    {
+      "block": "dorios:lava_solid_2",
+      "status": "generated",
+      "path": "auto-renders/dorios_lava_solid_2-89e4cce719e2-cbf5f0578ec83ad3c3ee0cd6.png",
+      "stats": {
+        "bones": 1,
+        "cubes": 1,
+        "planes": 0,
+        "faces": 3
+      }
+    }
+  ],
+  "resourceIssues": []
+}

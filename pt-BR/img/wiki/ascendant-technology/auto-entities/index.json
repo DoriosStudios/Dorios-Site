@@ -295,6 +295,150 @@
         ],
         "warnings": []
       }
+    },
+    "ascendant:absolute_fluid_tank": {
+      "fullBody": {
+        "identifier": "ascendant:absolute_fluid_tank",
+        "kind": "generated",
+        "path": "auto-entities/ascendant_absolute_fluid_tank-ad4428ae17dc/fullBody-eb68fd232fa828e9c8403f36.png",
+        "hash": "eb68fd232fa828e9c8403f360b23288d77c665cbed2c92c1d8eb4d239333d67a",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_fluid_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/milk_fluid"
+        ],
+        "warnings": []
+      },
+      "portrait": {
+        "identifier": "ascendant:absolute_fluid_tank",
+        "kind": "generated",
+        "path": "auto-entities/ascendant_absolute_fluid_tank-ad4428ae17dc/portrait-78f86fc2697c4803e4f985d1.png",
+        "hash": "78f86fc2697c4803e4f985d191df5b308abedaca2fb8b9d43e25aad1c26bfb87",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_fluid_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/milk_fluid"
+        ],
+        "warnings": []
+      }
+    },
+    "ascendant:absolute_gas_tank": {
+      "fullBody": {
+        "identifier": "ascendant:absolute_gas_tank",
+        "kind": "generated",
+        "path": "auto-entities/ascendant_absolute_gas_tank-bc4375b7c687/fullBody-4659e11fe7962c1a26d91411.png",
+        "hash": "4659e11fe7962c1a26d91411eedf57b4fea7d51b6ab9f9f2c56ee61419671e04",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_gas_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/steam_gas"
+        ],
+        "warnings": []
+      },
+      "portrait": {
+        "identifier": "ascendant:absolute_gas_tank",
+        "kind": "generated",
+        "path": "auto-entities/ascendant_absolute_gas_tank-bc4375b7c687/portrait-d8dbc63f956cc4e582013798.png",
+        "hash": "d8dbc63f956cc4e582013798aaa39765a77975415cad14829b9b52a4ca1bcfb4",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 1,
+            "cubes": 1,
+            "planes": 0,
+            "faces": 3
+          }
+        ],
+        "geometries": [
+          "geometry.utilitycraft_gas_tank_entity"
+        ],
+        "textures": [
+          "textures/entity/steam_gas"
+        ],
+        "warnings": []
+      }
     }
   }
 }

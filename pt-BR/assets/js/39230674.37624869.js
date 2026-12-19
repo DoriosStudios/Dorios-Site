@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkwebsite=self.webpackChunkwebsite||[]).push([[7077],{47332:(e,s,t)=>{t.r(s),t.d(s,{default:()=>n});t(96540);var c=t(87871),i=t(74848);function n(){return(0,i.jsx)(c.A,{projectId:"heavy-machinery",section:"items"})}}}]);

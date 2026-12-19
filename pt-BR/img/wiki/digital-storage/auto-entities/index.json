@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "entities": {
+    "utilitycraft:blueprint_terminal": {
+      "fullBody": {
+        "identifier": "utilitycraft:blueprint_terminal",
+        "kind": "manual",
+        "path": "renders/blueprint_terminal.png"
+      }
+    },
+    "utilitycraft:crafting_terminal": {
+      "fullBody": {
+        "identifier": "utilitycraft:crafting_terminal",
+        "kind": "manual",
+        "path": "renders/crafting_terminal.png"
+      }
+    },
+    "utilitycraft:export_buffer": {
+      "fullBody": {
+        "identifier": "utilitycraft:export_buffer",
+        "kind": "manual",
+        "path": "renders/export_buffer.png"
+      }
+    },
+    "utilitycraft:import_buffer": {
+      "fullBody": {
+        "identifier": "utilitycraft:import_buffer",
+        "kind": "manual",
+        "path": "renders/import_buffer.png"
+      }
+    },
+    "utilitycraft:storage_cell_drive": {
+      "fullBody": {
+        "identifier": "utilitycraft:storage_cell_drive",
+        "kind": "manual",
+        "path": "renders/storage_cell_drive.png"
+      }
+    },
+    "utilitycraft:storage_center": {
+      "fullBody": {
+        "identifier": "utilitycraft:storage_center",
+        "kind": "manual",
+        "path": "renders/storage_center.png"
+      }
+    },
+    "utilitycraft:storage_terminal": {
+      "fullBody": {
+        "identifier": "utilitycraft:storage_terminal",
+        "kind": "manual",
+        "path": "renders/storage_terminal.png"
+      }
+    },
+    "utilitycraft:storage_transfer_station": {
+      "fullBody": {
+        "identifier": "utilitycraft:storage_transfer_station",
+        "kind": "manual",
+        "path": "renders/storage_transfer_station.png"
+      }
+    }
+  }
+}

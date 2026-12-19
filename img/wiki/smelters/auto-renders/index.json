@@ -4,22 +4,8 @@
   "blocks": {
     "better_smelters:oak_wood_furnace": {
       "identifier": "better_smelters:oak_wood_furnace",
-      "kind": "generated",
-      "path": "auto-renders/better_smelters_oak_wood_furnace-fd0440c3149d-e28c3308995068fa67989bdf.png",
-      "hash": "e28c3308995068fa67989bdfb693c79cc9e53efc9fe0b8a63d3eba6043aac997",
-      "configuration": "1f40836b413abad11f4b9bc08cf4c2d6093f1b365d66dd5c244ba1b9f511c41e",
-      "states": {
-        "better_smelters:on": false,
-        "better_smelters:ui_open": false,
-        "minecraft:cardinal_direction": "north"
-      },
-      "geometry": "minecraft:geometry.full_block",
-      "stats": {
-        "bones": 1,
-        "cubes": 1,
-        "planes": 0,
-        "faces": 6
-      }
+      "kind": "manual",
+      "path": "renders/oak_wood_furnace_off.png"
     },
     "better_smelters:oak_wood_furnace@10ddb4392361": {
       "identifier": "better_smelters:oak_wood_furnace",
@@ -39,6 +25,56 @@
         "planes": 0,
         "faces": 6
       }
+    },
+    "better_smelters:amethyst_furnace": {
+      "identifier": "better_smelters:amethyst_furnace",
+      "kind": "manual",
+      "path": "renders/amethyst_furnace_off.png"
+    },
+    "better_smelters:blazing_furnace": {
+      "identifier": "better_smelters:blazing_furnace",
+      "kind": "manual",
+      "path": "renders/blazing_furnace_off.png"
+    },
+    "better_smelters:copper_furnace": {
+      "identifier": "better_smelters:copper_furnace",
+      "kind": "manual",
+      "path": "renders/copper_furnace_off.png"
+    },
+    "better_smelters:diamond_furnace": {
+      "identifier": "better_smelters:diamond_furnace",
+      "kind": "manual",
+      "path": "renders/diamond_furnace_off.png"
+    },
+    "better_smelters:emerald_furnace": {
+      "identifier": "better_smelters:emerald_furnace",
+      "kind": "manual",
+      "path": "renders/emerald_furnace_off.png"
+    },
+    "better_smelters:gold_furnace": {
+      "identifier": "better_smelters:gold_furnace",
+      "kind": "manual",
+      "path": "renders/gold_furnace_off.png"
+    },
+    "better_smelters:iron_furnace": {
+      "identifier": "better_smelters:iron_furnace",
+      "kind": "manual",
+      "path": "renders/iron_furnace_off.png"
+    },
+    "better_smelters:nether_star_furnace": {
+      "identifier": "better_smelters:nether_star_furnace",
+      "kind": "manual",
+      "path": "renders/nether_star_furnace_off.png"
+    },
+    "better_smelters:netherite_furnace": {
+      "identifier": "better_smelters:netherite_furnace",
+      "kind": "manual",
+      "path": "renders/netherite_furnace_off.png"
+    },
+    "better_smelters:netherrack_furnace": {
+      "identifier": "better_smelters:netherrack_furnace",
+      "kind": "manual",
+      "path": "renders/netherrack_furnace_off.png"
     }
   }
 }

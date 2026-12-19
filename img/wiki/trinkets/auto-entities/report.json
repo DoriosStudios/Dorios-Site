@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "counts": {
+    "generated": 0,
+    "reused": 0,
+    "ignored": 0,
+    "error": 6
+  },
+  "coverage": {
+    "entitiesFound": 2,
+    "missingGeometry": 0,
+    "missingTexture": 0,
+    "unresolvedController": 0,
+    "unsupportedVariant": 3,
+    "renderFailure": 0,
+    "missingClient": 3
+  },
+  "results": [
+    {
+      "entity": "minecraft:player",
+      "format": "fullBody",
+      "status": "error",
+      "code": "unsupportedVariant",
+      "message": "Molang query needs an explicit value: query.is_spectator (variable.is_first_person && query.is_spectator)"
+    },
+    {
+      "entity": "minecraft:player",
+      "format": "portrait",
+      "status": "error",
+      "code": "unsupportedVariant",
+      "message": "Molang query needs an explicit value: query.is_spectator (variable.is_first_person && query.is_spectator)"
+    },
+    {
+      "entity": "minecraft:player",
+      "format": "face",
+      "status": "error",
+      "code": "unsupportedVariant",
+      "message": "Molang query needs an explicit value: query.is_spectator (variable.is_first_person && query.is_spectator)"
+    },
+    {
+      "entity": "dorios:trinkets_inv",
+      "format": "fullBody",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier dorios:trinkets_inv"
+    },
+    {
+      "entity": "dorios:trinkets_inv",
+      "format": "portrait",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier dorios:trinkets_inv"
+    },
+    {
+      "entity": "dorios:trinkets_inv",
+      "format": "face",
+      "status": "error",
+      "code": "missingClient",
+      "message": "No client entity matching full identifier dorios:trinkets_inv"
+    }
+  ],
+  "resourceIssues": []
+}

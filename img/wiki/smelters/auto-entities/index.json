@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "entityRendererVersion": 2,
+  "entities": {
+    "better_smelters:block_container_outline": {
+      "fullBody": {
+        "identifier": "better_smelters:block_container_outline",
+        "kind": "generated",
+        "path": "auto-entities/better_smelters_block_container_outline-69c0922197a1/fullBody-28a29415a4a2bd76a4b6d627.png",
+        "hash": "28a29415a4a2bd76a4b6d6273d2d7fe3a9433ff872b574a2ed21cb78f7d8c509",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "fullBody"
+        },
+        "stats": [
+          {
+            "bones": 13,
+            "cubes": 12,
+            "planes": 0,
+            "faces": 36
+          }
+        ],
+        "geometries": [
+          "geometry.better_smelters_block_container_outline"
+        ],
+        "textures": [
+          "textures/entity/better_smelters/block_container_outline"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      },
+      "portrait": {
+        "identifier": "better_smelters:block_container_outline",
+        "kind": "generated",
+        "path": "auto-entities/better_smelters_block_container_outline-69c0922197a1/portrait-f60129662ff4476fcd1f8b3c.png",
+        "hash": "f60129662ff4476fcd1f8b3c58c29ac947b5eb06656b0b24e50cfa9204c51e1d",
+        "settings": {
+          "size": 128,
+          "lighting": {
+            "ambient": 0.55,
+            "direction": [
+              0.2,
+              0.45,
+              0.15
+            ],
+            "contrast": 1.05,
+            "shadowStrength": 0.16
+          },
+          "format": "portrait"
+        },
+        "stats": [
+          {
+            "bones": 13,
+            "cubes": 12,
+            "planes": 0,
+            "faces": 36
+          }
+        ],
+        "geometries": [
+          "geometry.better_smelters_block_container_outline"
+        ],
+        "textures": [
+          "textures/entity/better_smelters/block_container_outline"
+        ],
+        "warnings": [
+          "Runtime animations/controllers are not evaluated; using deterministic bind pose unless pose/staticAnimation is configured."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "rendererVersion": 4,
+  "counts": {
+    "generated": 0,
+    "reused": 12,
+    "ignored": 0,
+    "error": 0
+  },
+  "results": [
+    {
+      "block": "utilitycraft:ultimate_crusher",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_ultimate_crusher-d2d50ba3b188-83befc06bcf36cc1b9f91d95.png"
+    },
+    {
+      "block": "utilitycraft:ultimate_electro_press",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_ultimate_electro_press-c014e8c4588f-57d54e74ac6834402a656db9.png"
+    },
+    {
+      "block": "utilitycraft:ultimate_incinerator",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_ultimate_incinerator-1f1966156c75-fe4b78b8f2dfd3d4f4f6c919.png"
+    },
+    {
+      "block": "utilitycraft:expert_crusher",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_expert_crusher-8a22b837d99d-e51a412be5bbce05fcd4f8e8.png"
+    },
+    {
+      "block": "utilitycraft:expert_electro_press",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_expert_electro_press-f2d7d36d9ad2-8ef5b54e14cab04df9a6d5a9.png"
+    },
+    {
+      "block": "utilitycraft:expert_incinerator",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_expert_incinerator-ef8663e071be-5cd8010ec9f4c27c259cbb01.png"
+    },
+    {
+      "block": "utilitycraft:advanced_crusher",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_advanced_crusher-0649ca85ef1b-de74736ee869ac253510e405.png"
+    },
+    {
+      "block": "utilitycraft:advanced_electro_press",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_advanced_electro_press-40de471a770e-5f9f79c7ae22f6fc3b2ea8f4.png"
+    },
+    {
+      "block": "utilitycraft:advanced_incinerator",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_advanced_incinerator-7c0fa116fe1a-c343ee5c0b6a2d21e1bfe26d.png"
+    },
+    {
+      "block": "utilitycraft:basic_crusher",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_basic_crusher-b52443797753-eb67c27038866d2a004d54a2.png"
+    },
+    {
+      "block": "utilitycraft:basic_electro_press",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_basic_electro_press-96f5f8aac888-635d9f8d546ac1744dc3c2e4.png"
+    },
+    {
+      "block": "utilitycraft:basic_incinerator",
+      "status": "reused",
+      "path": "auto-renders/utilitycraft_basic_incinerator-beb73bc08530-c0ebcd552faa0192db387159.png"
+    }
+  ],
+  "resourceIssues": []
+}
