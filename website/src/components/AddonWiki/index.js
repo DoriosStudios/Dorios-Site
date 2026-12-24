@@ -71,6 +71,7 @@ import {projectCardPalette} from '../../data/cardPalettes';
 import {useSiteI18n} from '../../i18n/site';
 import {wikiText} from '../../i18n/wiki';
 import {sectionsForEntry, navigationSectionsForEntry, navigationDetailSection, detailSectionPath, legacyDetailSection} from '../../wiki/detailSections';
+import {generatorFuelProfile} from '../../wiki/generatorFuels';
 import vanillaAssetIndex from '../../data/vanillaAssetIndex.json';
 import styles from './styles.module.css';
 import dropStyles from './trinketDrops.module.css';
@@ -228,7 +229,7 @@ const MINING_SECTION_IDS = ['drops', 'locations', 'modifiers'];
 const DETAIL_LABEL_KEYS = {
   details: 'overview', specs: 'detailSpecs', recipes: 'recipes', drops: 'detailDrops',
   uses: 'detailUses', related: 'detailRelated', notes: 'detailNotes',
-  locations: 'detailLocations', modifiers: 'detailModifiers', sieving: 'detailSieving',
+  locations: 'detailLocations', modifiers: 'detailModifiers', sieving: 'detailSieving', fuels: 'detailFuels',
 };
 
 function EntrySectionNavigation({sections, workshopHref, workshopOpen}) {
@@ -1457,6 +1458,25 @@ function GuideTable({table}) {
         ))}</tbody>
       </table>
     </div>
+  );
+}
+
+function GeneratorFuels({profile}) {
+  const w = useWikiText();
+  const {t} = useSiteI18n();
+  return (
+    <section className={`${styles.guideSection} ${styles.generatorFuels}`} aria-labelledby="generator-fuels">
+      <header><h2 id="generator-fuels">{t('detailFuels')}</h2></header>
+      {profile.steps.length > 1 ? (
+        <ol>{profile.steps.map((step) => <li key={step}>{w(step)}</li>)}</ol>
+      ) : <p>{w(profile.steps[0])}</p>}
+      {profile.tables.map(({headers, rows}) => (
+        <GuideTable key={headers[0]} table={{
+          headers: headers.map((header) => w(header)),
+          rows: rows.map((row) => row.map((cell) => w(cell))),
+        }} />
+      ))}
+    </section>
   );
 }
 
@@ -4009,7 +4029,7 @@ function AddonWikiEntryContent({entryType, slug}) {
               {visual}
               <div className={styles.detailHeading}><p className={styles.eyebrow}>{w(entryTypeLabel)} {w("entry")}</p><h1>{entry.name}</h1>{!entry.descriptionInOverview && entry.description && <p>{entry.description}</p>}{blockTags.length > 0 && <div className={styles.detailBlockTags}>{blockTags.map((tag) => <span key={tag}>{w(tag)}</span>)}</div>}</div>
             </article>
-            <EntrySectionNavigation sections={sectionsForEntry(entryType).filter((section) => {
+            <EntrySectionNavigation sections={sectionsForEntry(entryType, project.id, slug).filter((section) => {
               if (entryType !== 'blocks') return true;
               if (MINING_SECTION_IDS.includes(section)) return Boolean(entry.mining);
               if (section === 'sieving') return Boolean(blockSieveGroup || blockHammer);
@@ -4023,6 +4043,7 @@ function AddonWikiEntryContent({entryType, slug}) {
             {detailSection === 'specs' && (referenceGroups?.length ? <EntryReference entryType={entryType} groups={referenceGroups} /> : <DetailFacts facts={facts} />)}
             {entryType === 'blocks' && MINING_SECTION_IDS.includes(detailSection) && <MiningReference mining={entry.mining} />}
             {entryType === 'blocks' && detailSection === 'sieving' && (blockSieveGroup || blockHammer ? <SiftableBlockReference entry={entry} group={blockSieveGroup} hammer={blockHammer} /> : <EmptyDetailSection />)}
+            {detailSection === 'fuels' && <GeneratorFuels profile={generatorFuelProfile(project.id, slug)} />}
             {detailSection === 'recipes' && <RelatedRecipes entry={entry} />}
           </>
         )}

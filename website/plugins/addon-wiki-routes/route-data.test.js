@@ -91,6 +91,21 @@ test('the actual project catalogs generate direct sector pages without per-entry
     assert.equal(props.projectId, 'utilitycraft');
     assert.equal(props.slug, 'autosieve');
   }
+  for (const [projectId, slug] of [
+    ['utilitycraft', 'basic_gas_generator'],
+    ['utilitycraft', 'ultimate_gas_generator'],
+    ['ascendant-technology', 'absolute_furnator'],
+    ['heavy-machinery', 'gas-turbine'],
+    ['heavy-machinery', 'combustion-chamber'],
+  ]) {
+    const pathname = `/pt-BR/wiki/${projectId}/generators/${slug}/fuels`;
+    const route = byPath.get(pathname);
+    assert.ok(route, pathname);
+    assert.equal(route.modules?.routeData, undefined);
+    assert.deepEqual(addonWikiRouteParams(route.path), {projectId, entryType: 'generators', slug, detailSection: 'fuels'});
+  }
+  assert.ok(!byPath.has('/pt-BR/wiki/utilitycraft/generators/basic_solar_panel/fuels'));
+  assert.ok(!byPath.has('/pt-BR/wiki/heavy-machinery/generators/power-condenser/fuels'));
   for (const machine of ['ascendant-technology/machines/singularity_fabricator', 'utilitycraft/machines/primitive_forge']) {
     for (const suffix of ['', '/specs', '/recipes']) assert.ok(byPath.has('/pt-BR/wiki/' + machine + suffix), machine + suffix);
   }

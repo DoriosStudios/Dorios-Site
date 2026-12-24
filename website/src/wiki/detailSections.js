@@ -1,5 +1,7 @@
 // Shared by the route generator and React: every sector is a static page, so
 // direct links and refreshes render the requested content before hydration.
+const {generatorFuelProfile} = require('./generatorFuels');
+
 const DETAIL_SECTIONS = {
   items: ['details', 'specs', 'recipes', 'drops', 'uses', 'related', 'notes'],
   blocks: ['details', 'specs', 'recipes', 'drops', 'locations', 'modifiers', 'sieving'],
@@ -7,8 +9,12 @@ const DETAIL_SECTIONS = {
   generators: ['details', 'specs', 'recipes'],
 };
 
-function sectionsForEntry(entryType) {
-  return DETAIL_SECTIONS[entryType] ?? ['details'];
+function sectionsForEntry(entryType, projectId, slug) {
+  const sections = DETAIL_SECTIONS[entryType] ?? ['details'];
+  if (entryType === 'generators' && generatorFuelProfile(projectId, slug)) {
+    return [...sections.slice(0, 2), 'fuels', ...sections.slice(2)];
+  }
+  return sections;
 }
 
 // Items and machines share their overview and technical details. Keep /specs
