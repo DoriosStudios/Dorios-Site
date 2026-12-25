@@ -69,7 +69,7 @@ module.exports = function doriosGeneratedRoutesPlugin(context) {
       const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
       const addEntryRoutes = (projectId, routeGroups) => {
         Object.entries(routeGroups).forEach(([entryType, slugs]) => {
-          slugs.forEach((slug) => sectionsForEntry(entryType).forEach((detailSection) => addLocalizedRoute({
+          slugs.forEach((slug) => sectionsForEntry(entryType, projectId, slug).forEach((detailSection) => addLocalizedRoute({
             path: detailSectionPath(`/wiki/${projectId}/${entryType}/${slug}`, detailSection),
             component: entryComponent,
             exact: true,

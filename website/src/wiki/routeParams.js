@@ -8,11 +8,13 @@ function wikiRouteSegments(pathname) {
 function addonWikiRouteParams(pathname) {
   const [projectId, entryType, ...segments] = wikiRouteSegments(pathname);
   const last = segments.at(-1);
-  const hasDetailSection = segments.length > 1 && last !== 'details' && sectionsForEntry(entryType).includes(last);
+  const candidateSlug = segments.slice(0, -1).join('/');
+  const hasDetailSection = segments.length > 1 && last !== 'details'
+    && sectionsForEntry(entryType, projectId, candidateSlug).includes(last);
   return {
     projectId,
     entryType,
-    slug: (hasDetailSection ? segments.slice(0, -1) : segments).join('/'),
+    slug: hasDetailSection ? candidateSlug : segments.join('/'),
     detailSection: hasDetailSection ? last : 'details',
   };
 }

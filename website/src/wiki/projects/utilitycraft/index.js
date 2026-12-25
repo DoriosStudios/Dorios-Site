@@ -82,6 +82,7 @@ const meshProfiles = Object.fromEntries([
 
 const generatorFamilies = [
   {family: 'Furnator', type: 'Active (Item)', fuel: 'Burnable items', ids: GENERATOR_TIERS.map(([id]) => `${id}_furnator`)},
+  {family: 'Gas Generator', type: 'Active (Gas)', fuel: 'Hydrogen or Methane', ids: GENERATOR_TIERS.map(([id]) => `${id}_gas_generator`)},
   {family: 'Magmator', type: 'Active (Fluid)', fuel: 'Lava', ids: GENERATOR_TIERS.map(([id]) => `${id}_magmator`)},
   {family: 'Solar Panel', type: 'Passive', fuel: 'Sunlight', ids: GENERATOR_TIERS.map(([id]) => `${id}_solar_panel`)},
   {family: 'Thermo Generator', type: 'Active (Fluid + environment)', fuel: 'Water coolant and a heat source', ids: GENERATOR_TIERS.map(([id]) => `${id}_thermo_generator`)},

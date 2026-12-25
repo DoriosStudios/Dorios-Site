@@ -75,7 +75,7 @@ export function wikiHeartIcons(label, value) {
 
 export const WIKI_SECTION_ICONS = Object.freeze({
   details:'info', specs:'stats', recipes:'recipe_book', drops:'new_item', uses:'progression', related:'friends',
-  notes:'info', locations:'map', modifiers:'stats', sieving:'iron_pickaxe',
+  notes:'info', locations:'map', modifiers:'stats', sieving:'iron_pickaxe', fuels:'furnace',
 });
 export const WIKI_UPGRADE_ICONS = Object.freeze({
   speed:'speed_upgrade', energy:'energy_upgrade', hyper:'hyper_processing_upgrade', stack:'stack_upgrade',
